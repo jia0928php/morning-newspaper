@@ -2,246 +2,317 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#14213d">
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <meta http-equiv="Pragma" content="no-cache">
   <title>Morning Newspaper</title>
   <style>
-    /* ── Reset & Base ── */
+    /* ── Colours (light / dark follow the phone's setting) ── */
+    :root {
+      --bg: #f4f1ea;          /* warm paper */
+      --card: #ffffff;
+      --ink: #1b1b1f;
+      --muted: #6b6b73;
+      --faint: #9a9aa2;
+      --line: #e4dfd4;
+      --mast: #14213d;
+      --mast-ink: #ffffff;
+      --ai: #2563eb;
+      --sfdc: #059669;
+      --claude: #7c3aed;
+      --jp: #dc2626;
+      --tint: rgba(0,0,0,0.035);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111114;
+        --card: #1c1c21;
+        --ink: #f2f2f4;
+        --muted: #a4a4ad;
+        --faint: #77777f;
+        --line: #2c2c33;
+        --mast: #0b1224;
+        --ai: #60a5fa;
+        --sfdc: #34d399;
+        --claude: #a78bfa;
+        --jp: #f87171;
+        --tint: rgba(255,255,255,0.05);
+      }
+    }
+
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html, body { height: 100%; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f0f2f5; color: #1a1a2e; }
-
-    /* ── Header ── */
-    .header {
-      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
-      color: #fff;
-      padding: 20px 16px 16px;
-      text-align: center;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-    .header-row { display: flex; align-items: center; justify-content: center; gap: 10px; }
-    .header h1 { font-size: 1.25rem; font-weight: 700; letter-spacing: 0.5px; }
-    .header .date { font-size: 0.8rem; opacity: 0.7; margin-top: 4px; }
-    .refresh-btn {
-      background: rgba(255,255,255,0.15);
-      border: none; border-radius: 50%; width: 32px; height: 32px;
-      color: #fff; font-size: 1rem; cursor: pointer; flex-shrink: 0;
-      display: flex; align-items: center; justify-content: center;
-      transition: background 0.15s, transform 0.3s;
-    }
-    .refresh-btn:active { background: rgba(255,255,255,0.3); }
-    .refresh-btn.spinning { animation: spin 0.8s linear; }
-    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-
-    /* ── Tab nav ── */
-    .nav {
-      display: flex;
-      background: #fff;
-      border-bottom: 1px solid #e5e7eb;
-      position: sticky;
-      top: 68px;
-      z-index: 99;
-      overflow-x: auto;
-      -webkit-overflow-scrolling: touch;
-    }
-    .nav::-webkit-scrollbar { display: none; }
-    .tab-btn {
-      flex: 1;
-      min-width: 110px;
-      padding: 11px 8px;
-      border: none;
-      background: none;
-      cursor: pointer;
-      font-size: 0.8rem;
-      color: #6b7280;
-      border-bottom: 3px solid transparent;
-      white-space: nowrap;
-      transition: color 0.15s, border-color 0.15s;
-    }
-    .tab-btn.active { color: #1a1a2e; border-bottom-color: #1a1a2e; font-weight: 600; }
-
-    /* ── Sections ── */
-    .section { display: none; padding: 16px; max-width: 600px; margin: 0 auto; }
-    .section.active { display: block; }
-    .section-label {
-      font-size: 0.7rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 1.2px;
-      color: #9ca3af;
-      margin: 20px 0 10px;
-    }
-    .section-label:first-child { margin-top: 4px; }
-
-    /* ── Japanese cards ── */
-    .jp-card {
-      background: #fff;
-      border-radius: 14px;
-      padding: 16px;
-      margin-bottom: 10px;
-      box-shadow: 0 1px 6px rgba(0,0,0,0.07);
-    }
-    .jp-word {
-      font-size: 2.2rem;
-      font-weight: 700;
-      color: #1a1a2e;
-      line-height: 1.2;
-    }
-    .jp-sentence .jp-word { font-size: 1.3rem; }
-    .jp-sub {
-      font-size: 0.85rem;
-      color: #6b7280;
-      margin-top: 4px;
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
       line-height: 1.5;
+      padding-bottom: env(safe-area-inset-bottom);
     }
-    .jp-meaning {
-      font-size: 0.95rem;
-      color: #374151;
-      margin-top: 6px;
+
+    /* ── Masthead + tabs: one sticky block, clears the iPhone notch ── */
+    .top {
+      position: sticky; top: 0; z-index: 10;
+      background: var(--mast);
+      color: var(--mast-ink);
+      padding-top: env(safe-area-inset-top);
+      box-shadow: 0 2px 12px rgba(0,0,0,0.18);
     }
-    .audio-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      background: #ef4444;
-      color: #fff;
-      border: none;
-      border-radius: 50px;
-      padding: 7px 18px;
-      margin-top: 10px;
-      cursor: pointer;
-      font-size: 0.85rem;
-      font-weight: 600;
-      transition: background 0.15s, transform 0.1s;
+    .mast {
+      max-width: 680px; margin: 0 auto;
+      padding: 10px 16px 8px;
+      display: flex; align-items: center; gap: 12px;
+    }
+    .mast-text { flex: 1; min-width: 0; }
+    .mast-kicker { display: none; font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.65; }
+    .mast h1 {
+      font-family: "New York", "Iowan Old Style", Georgia, "Times New Roman", serif;
+      font-size: 1.2rem; font-weight: 700; line-height: 1.2; letter-spacing: -0.01em;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .mast-date { font-size: 0.76rem; opacity: 0.75; }
+    .refresh-btn {
+      width: 36px; height: 36px; flex-shrink: 0;
+      border: 1px solid rgba(255,255,255,0.25); border-radius: 50%;
+      background: rgba(255,255,255,0.08); color: #fff;
+      font-size: 1.15rem; cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
       -webkit-tap-highlight-color: transparent;
     }
-    .audio-btn:active { background: #b91c1c; transform: scale(0.97); }
-    .audio-btn.speaking { background: #16a34a; }
+    .refresh-btn:active { background: rgba(255,255,255,0.22); }
+    .refresh-btn.spinning { animation: spin 0.8s linear; }
+    @keyframes spin { to { transform: rotate(360deg); } }
 
-    /* ── News cards ── */
-    .news-card {
-      background: #fff;
-      border-radius: 14px;
-      padding: 16px;
-      margin-bottom: 10px;
-      box-shadow: 0 1px 6px rgba(0,0,0,0.07);
-      border-left: 4px solid #1A56DB;
+    .tabs {
+      max-width: 680px; margin: 0 auto;
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px;
+      padding: 0 12px 10px;
     }
-    .news-card.sfdc   { border-left-color: #00A76A; }
-    .news-card.claude { border-left-color: #7C3AED; }
-    .news-card.claude .news-link { color: #7C3AED; }
-    .news-rank { font-size: 0.7rem; font-weight: 700; color: #9ca3af; text-transform: uppercase; letter-spacing: 0.5px; }
-    .news-title { font-size: 0.97rem; font-weight: 700; margin: 5px 0 3px; line-height: 1.4; color: #1a1a2e; }
-    .news-meta { font-size: 0.78rem; color: #9ca3af; display: flex; gap: 8px; flex-wrap: wrap; }
-    .news-date { color: #6b7280; }
-    .news-summary { font-size: 0.88rem; color: #4b5563; margin: 8px 0 4px; line-height: 1.55; }
-    .news-relevance { font-size: 0.8rem; color: #6b7280; font-style: italic; margin-bottom: 6px; }
-    .news-link { font-size: 0.8rem; color: #1A56DB; text-decoration: none; font-weight: 600; }
-    .news-card.sfdc .news-link { color: #00875A; }
+    .tab {
+      border: none; border-radius: 12px;
+      background: rgba(255,255,255,0.08); color: rgba(255,255,255,0.75);
+      padding: 6px 4px 5px; cursor: pointer;
+      display: flex; flex-direction: column; align-items: center; gap: 1px;
+      font-size: 0.72rem; font-weight: 600; line-height: 1.2;
+      -webkit-tap-highlight-color: transparent;
+      transition: background 0.15s, color 0.15s;
+    }
+    .tab .ico { font-size: 1rem; }
+    .tab .count { font-size: 0.62rem; font-weight: 500; opacity: 0.7; }
+    .tab.active { background: #fff; color: var(--mast); }
+    .tab.active .count { opacity: 0.6; }
 
-    /* ── States ── */
-    .loading, .empty {
-      text-align: center;
-      padding: 50px 20px;
-      color: #9ca3af;
-      font-size: 0.95rem;
+    /* ── Content ── */
+    main { max-width: 680px; margin: 0 auto; padding: 18px 14px 40px; }
+    .section { display: none; }
+    .section.active { display: block; animation: fade 0.2s ease; }
+    @keyframes fade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+
+    .sec-head { display: flex; align-items: baseline; justify-content: space-between; margin: 4px 4px 12px; }
+    .sec-title {
+      font-family: "New York", "Iowan Old Style", Georgia, serif;
+      font-size: 1.3rem; font-weight: 700;
     }
-    .loading::before { content: "⏳ "; }
+    .sec-sub { font-size: 0.75rem; color: var(--faint); }
+    .sub-label {
+      font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--faint); margin: 22px 4px 10px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 16px 16px 14px;
+      margin-bottom: 12px;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.04), 0 4px 14px rgba(0,0,0,0.05);
+      border: 1px solid var(--line);
+    }
+
+    /* News */
+    .news { box-shadow: inset 0 4px 0 var(--accent), 0 1px 2px rgba(0,0,0,0.04), 0 4px 14px rgba(0,0,0,0.05); }
+    .news-meta {
+      display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+      font-size: 0.74rem; color: var(--muted);
+    }
+    .badge {
+      background: var(--accent); color: #fff;
+      font-weight: 700; font-size: 0.68rem;
+      border-radius: 999px; padding: 2px 8px;
+    }
+    @media (prefers-color-scheme: dark) { .badge { color: #111; } }
+    .news-source { font-weight: 600; color: var(--ink); }
+    .news-title {
+      font-family: "New York", "Iowan Old Style", Georgia, serif;
+      font-size: 1.12rem; font-weight: 700; line-height: 1.32;
+      margin: 8px 0 6px;
+    }
+    .news-summary { font-size: 0.92rem; color: var(--muted); line-height: 1.6; }
+    .why {
+      margin-top: 12px; padding: 10px 12px;
+      background: var(--tint); border-radius: 10px;
+      border-left: 3px solid var(--accent);
+      font-size: 0.84rem; line-height: 1.5;
+    }
+    .why b { display: block; font-size: 0.66rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin-bottom: 2px; }
+    .read-link {
+      display: flex; align-items: center; justify-content: center; gap: 6px;
+      margin-top: 12px; padding: 10px;
+      border-radius: 10px; border: 1px solid var(--line);
+      color: var(--accent); font-weight: 600; font-size: 0.86rem; text-decoration: none;
+    }
+    .read-link:active { background: var(--tint); }
+
+    /* Japanese */
+    .word-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .word-grid .card { margin: 0; display: flex; flex-direction: column; }
+    .jp-word { font-size: 2rem; font-weight: 700; line-height: 1.2; }
+    .jp-read { font-size: 0.85rem; color: var(--muted); margin-top: 2px; }
+    .jp-romaji { font-size: 0.78rem; color: var(--faint); font-style: italic; }
+    .jp-mean { font-size: 0.9rem; margin-top: 6px; flex: 1; }
+    .jp-sentence { font-size: 1.2rem; font-weight: 600; line-height: 1.5; }
+    .jp-en { font-size: 0.92rem; margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--line); }
+    .audio-btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      align-self: flex-start;
+      margin-top: 10px; padding: 8px 14px; min-height: 36px;
+      border: none; border-radius: 999px;
+      background: var(--jp); color: #fff;
+      font-size: 0.82rem; font-weight: 600; cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .audio-btn:active { transform: scale(0.97); }
+    .audio-btn.speaking { background: var(--sfdc); }
+
+    /* States */
+    .empty, .loading {
+      text-align: center; color: var(--faint);
+      padding: 48px 20px; font-size: 0.92rem;
+    }
+    .empty .big { font-size: 2rem; display: block; margin-bottom: 8px; }
     .error-msg {
-      background: #fef2f2;
-      border: 1px solid #fecaca;
-      border-radius: 10px;
-      padding: 16px;
-      color: #b91c1c;
-      font-size: 0.88rem;
-      margin: 12px 0;
+      background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca;
+      border-radius: 12px; padding: 14px 16px; font-size: 0.88rem;
+    }
+    .footer { text-align: center; font-size: 0.72rem; color: var(--faint); margin-top: 24px; }
+
+    @media (min-width: 560px) {
+      .mast-kicker { display: block; }
+      .mast h1 { font-size: 1.6rem; }
+      .tab { flex-direction: row; justify-content: center; gap: 6px; font-size: 0.8rem; padding: 9px 6px; }
     }
   </style>
 </head>
 <body>
 
-<div class="header">
-  <div class="header-row">
-    <h1>☀️ Ka Pin's Morning Newspaper</h1>
-    <button class="refresh-btn" id="refresh-btn" onclick="refreshData()" title="Refresh">↻</button>
+<header class="top">
+  <div class="mast">
+    <div class="mast-text">
+      <div class="mast-kicker">Daily Edition</div>
+      <h1>Ka Pin's Morning Newspaper</h1>
+      <div class="mast-date" id="date-display">Loading…</div>
+    </div>
+    <button class="refresh-btn" id="refresh-btn" onclick="refreshData()" title="Refresh" aria-label="Refresh">↻</button>
   </div>
-  <div class="date" id="date-display">Loading…</div>
-</div>
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-tab="japanese"    onclick="showTab('japanese')"><span class="ico">🇯🇵</span>Japanese<span class="count" id="c-japanese">&nbsp;</span></button>
+    <button class="tab"        data-tab="ai-news"     onclick="showTab('ai-news')"><span class="ico">🤖</span>AI<span class="count" id="c-ai-news">&nbsp;</span></button>
+    <button class="tab"        data-tab="sfdc-news"   onclick="showTab('sfdc-news')"><span class="ico">💼</span>SFDC/Braze<span class="count" id="c-sfdc-news">&nbsp;</span></button>
+    <button class="tab"        data-tab="claude-news" onclick="showTab('claude-news')"><span class="ico">🟣</span>Claude<span class="count" id="c-claude-news">&nbsp;</span></button>
+  </nav>
+</header>
 
-<nav class="nav">
-  <button class="tab-btn active" onclick="showTab('japanese',    this)">🇯🇵 Japanese</button>
-  <button class="tab-btn"        onclick="showTab('ai-news',     this)">🤖 AI News</button>
-  <button class="tab-btn"        onclick="showTab('sfdc-news',   this)">💼 SFDC / Braze</button>
-  <button class="tab-btn"        onclick="showTab('claude-news', this)">🟣 Claude</button>
-</nav>
-
-<div id="japanese"    class="section active"><div class="loading">Loading Japanese content…</div></div>
-<div id="ai-news"     class="section"><div class="loading">Loading AI news…</div></div>
-<div id="sfdc-news"   class="section"><div class="loading">Loading SFDC / Braze / Amplitude news…</div></div>
-<div id="claude-news" class="section"><div class="loading">Loading Claude / Anthropic news…</div></div>
+<main>
+  <section id="japanese"    class="section active"><div class="loading">Loading…</div></section>
+  <section id="ai-news"     class="section"><div class="loading">Loading…</div></section>
+  <section id="sfdc-news"   class="section"><div class="loading">Loading…</div></section>
+  <section id="claude-news" class="section"><div class="loading">Loading…</div></section>
+  <div class="footer" id="footer"></div>
+</main>
 
 <script>
-/* ── Tab switching ── */
-function showTab(id, btn) {
-  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
-  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-  document.getElementById(id).classList.add('active');
-  btn.classList.add('active');
+/* ── Tabs (remembers the last tab you opened) ── */
+function showTab(id) {
+  document.querySelectorAll('.section').forEach(s => s.classList.toggle('active', s.id === id));
+  document.querySelectorAll('.tab').forEach(b => b.classList.toggle('active', b.dataset.tab === id));
+  try { localStorage.setItem('mn-tab', id); } catch (e) {}
+  window.scrollTo({ top: 0 });
 }
 
-/* ── Audio (Web Speech API) ── */
+/* ── Audio (device's built-in voice) ── */
+let jaVoice = null;
+function pickVoice() {
+  if (!('speechSynthesis' in window)) return;
+  const voices = window.speechSynthesis.getVoices();
+  jaVoice = voices.find(v => v.lang === 'ja-JP') || voices.find(v => v.lang && v.lang.startsWith('ja')) || null;
+}
+if ('speechSynthesis' in window) {
+  pickVoice();
+  window.speechSynthesis.onvoiceschanged = pickVoice;
+}
+
 function speakText(btn) {
   if (!('speechSynthesis' in window)) {
     alert('Audio not supported in this browser. Try Safari or Chrome.');
     return;
   }
-  window.speechSynthesis.cancel();
-  const text = btn.dataset.text;
-  const lang = btn.dataset.lang || 'ja-JP';
-  const utter = new SpeechSynthesisUtterance(text);
-  utter.lang = lang;
+  const synth = window.speechSynthesis;
+  // iPhone: only cancel if something is actually playing (cancel + speak together can go silent)
+  if (synth.speaking || synth.pending) synth.cancel();
+  document.querySelectorAll('.audio-btn.speaking').forEach(b => { b.classList.remove('speaking'); b.textContent = '🔊 Hear it'; });
+
+  const utter = new SpeechSynthesisUtterance(btn.dataset.text);
+  utter.lang = 'ja-JP';
+  if (jaVoice) utter.voice = jaVoice;
   utter.rate = 0.8;
   btn.classList.add('speaking');
   btn.textContent = '🔊 Playing…';
-  utter.onend = () => {
-    btn.classList.remove('speaking');
-    btn.textContent = '🔊 Hear it';
-  };
-  window.speechSynthesis.speak(utter);
+  const done = () => { btn.classList.remove('speaking'); btn.textContent = '🔊 Hear it'; };
+  utter.onend = done;
+  utter.onerror = done;
+  synth.speak(utter);
 }
 
 /* ── Renderers ── */
+function head(title, sub) {
+  return `<div class="sec-head"><h2 class="sec-title">${title}</h2><span class="sec-sub">${sub}</span></div>`;
+}
+
 function renderJapanese(data) {
   const el = document.getElementById('japanese');
-  if (!data) { el.innerHTML = '<div class="error-msg">Japanese content not available today.</div>'; return; }
-
-  let html = '<p class="section-label">📖 Words (5)</p>';
-  (data.words || []).forEach(w => {
+  const words = (data && data.words) || [];
+  const sentences = (data && data.sentences) || [];
+  setCount('japanese', words.length + sentences.length ? `${words.length + sentences.length} cards` : '');
+  if (!words.length && !sentences.length) {
+    el.innerHTML = head('Japanese', '') + emptyState('🇯🇵', 'No Japanese lesson today.');
+    return;
+  }
+  let html = head('Japanese', 'Tap 🔊 to listen');
+  html += '<p class="sub-label">📖 Words</p><div class="word-grid">';
+  words.forEach(w => {
     html += `
-    <div class="jp-card">
+    <div class="card">
       <div class="jp-word">${esc(w.word)}</div>
-      <div class="jp-sub">${esc(w.reading)} &nbsp;·&nbsp; ${esc(w.romaji)}</div>
-      <div class="jp-meaning">${esc(w.meaning)}</div>
-      <button class="audio-btn" data-text="${esc(w.word)}" data-lang="ja-JP" onclick="speakText(this)">🔊 Hear it</button>
+      <div class="jp-read">${esc(w.reading)}</div>
+      <div class="jp-romaji">${esc(w.romaji)}</div>
+      <div class="jp-mean">${esc(w.meaning)}</div>
+      <button class="audio-btn" data-text="${esc(w.word)}" onclick="speakText(this)">🔊 Hear it</button>
     </div>`;
   });
-
-  html += '<p class="section-label" style="margin-top:24px">✍️ Sentences (5)</p>';
-  (data.sentences || []).forEach(s => {
+  html += '</div><p class="sub-label">✍️ Sentences</p>';
+  sentences.forEach(s => {
     html += `
-    <div class="jp-card jp-sentence">
-      <div class="jp-word">${esc(s.japanese)}</div>
-      <div class="jp-sub">${esc(s.reading)}</div>
-      <div class="jp-sub">${esc(s.romaji)}</div>
-      <div class="jp-meaning">${esc(s.english)}</div>
-      <button class="audio-btn" data-text="${esc(s.japanese)}" data-lang="ja-JP" onclick="speakText(this)">🔊 Hear it</button>
+    <div class="card">
+      <div class="jp-sentence">${esc(s.japanese)}</div>
+      <div class="jp-read">${esc(s.reading)}</div>
+      <div class="jp-romaji">${esc(s.romaji)}</div>
+      <div class="jp-en">${esc(s.english)}</div>
+      <button class="audio-btn" data-text="${esc(s.japanese)}" onclick="speakText(this)">🔊 Hear it</button>
     </div>`;
   });
-
   el.innerHTML = html;
 }
 
@@ -256,30 +327,46 @@ function parseDateStr(s) {
   return 0;
 }
 
-function renderNews(newsArr, sectionId, cardClass) {
+function safeUrl(u) {
+  return /^https?:\/\//i.test(u || '') ? u : '';
+}
+
+function renderNews(newsArr, sectionId, title, accentVar, icon) {
   const el = document.getElementById(sectionId);
-  if (!newsArr || newsArr.length === 0) {
-    el.innerHTML = '<div class="empty">No news available yet. Check back after the next generation.</div>';
+  el.style.setProperty('--accent', `var(${accentVar})`);
+  const items = newsArr || [];
+  setCount(sectionId, items.length ? `${items.length} ${items.length === 1 ? 'story' : 'stories'}` : '');
+  if (!items.length) {
+    el.innerHTML = head(title, '') + emptyState(icon, 'No stories today. Check back after the next edition.');
     return;
   }
-  // Sort latest first
-  const sorted = [...newsArr].sort((a,b) => parseDateStr(b.published_date) - parseDateStr(a.published_date));
-  let html = `<p class="section-label">Top ${sorted.length} stories today</p>`;
+  const sorted = [...items].sort((a, b) => parseDateStr(b.published_date) - parseDateStr(a.published_date));
+  let html = head(title, 'Newest first');
   sorted.forEach((item, i) => {
+    const url = safeUrl(item.url);
     html += `
-    <div class="news-card ${cardClass}">
-      <div class="news-rank"># ${i + 1}</div>
-      <div class="news-title">${esc(item.title)}</div>
+    <article class="card news">
       <div class="news-meta">
-        <span>📰 ${esc(item.source || 'Unknown')}</span>
-        ${item.published_date ? `<span class="news-date">· 📅 ${esc(item.published_date)}</span>` : ''}
+        <span class="badge">${i + 1}</span>
+        <span class="news-source">${esc(item.source || 'Unknown')}</span>
+        ${item.published_date ? `<span>· ${esc(item.published_date)}</span>` : ''}
       </div>
-      <div class="news-summary">${esc(item.summary)}</div>
-      ${item.relevance ? `<div class="news-relevance">💡 ${esc(item.relevance)}</div>` : ''}
-      ${item.url ? `<a class="news-link" href="${esc(item.url)}" target="_blank" rel="noopener">Read full article →</a>` : ''}
-    </div>`;
+      <h3 class="news-title">${esc(item.title)}</h3>
+      <p class="news-summary">${esc(item.summary)}</p>
+      ${item.relevance ? `<div class="why"><b>Why it matters</b>${esc(item.relevance)}</div>` : ''}
+      ${url ? `<a class="read-link" href="${esc(url)}" target="_blank" rel="noopener">Read full article →</a>` : ''}
+    </article>`;
   });
   el.innerHTML = html;
+}
+
+function emptyState(icon, text) {
+  return `<div class="empty"><span class="big">${icon}</span>${esc(text)}</div>`;
+}
+
+function setCount(id, text) {
+  const c = document.getElementById('c-' + id);
+  if (c) c.innerHTML = text ? esc(text) : '&nbsp;';
 }
 
 function esc(str) {
@@ -306,15 +393,17 @@ function refreshData() {
     .then(data => {
       document.getElementById('date-display').textContent = data.date_display || new Date().toDateString();
       renderJapanese(data.japanese);
-      renderNews(data.ai_news,     'ai-news',     '');
-      renderNews(data.sfdc_news,   'sfdc-news',   'sfdc');
-      renderNews(data.claude_news, 'claude-news', 'claude');
+      renderNews(data.ai_news,     'ai-news',     'AI News',              '--ai',     '🤖');
+      renderNews(data.sfdc_news,   'sfdc-news',   'SFDC · Braze · Amplitude', '--sfdc', '💼');
+      renderNews(data.claude_news, 'claude-news', 'Claude & Anthropic',   '--claude', '🟣');
+      document.getElementById('footer').textContent =
+        'Updated ' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) + ' · Tap ↻ to refresh';
     })
     .catch(err => {
       console.error(err);
       ['japanese','ai-news','sfdc-news','claude-news'].forEach(id => {
         document.getElementById(id).innerHTML =
-          '<div class="error-msg">⚠️ Could not load today\'s content.<br>Try tapping ↻ to refresh.</div>';
+          '<div class="error-msg">⚠️ Could not load today\'s content.<br>Tap ↻ to try again.</div>';
       });
     })
     .finally(() => {
@@ -325,14 +414,16 @@ function refreshData() {
     });
 }
 
-/* Auto-refresh when app comes to foreground (home screen icon tap) */
+/* Auto-refresh when the app comes back to the foreground (home screen icon) */
 document.addEventListener('visibilitychange', () => {
-  if (document.visibilityState === 'visible') {
-    refreshData();
-  }
+  if (document.visibilityState === 'visible') refreshData();
 });
 
-/* Initial load */
+/* Initial load: reopen the last tab you used */
+try {
+  const last = localStorage.getItem('mn-tab');
+  if (last && document.getElementById(last)) showTab(last);
+} catch (e) {}
 refreshData();
 </script>
 

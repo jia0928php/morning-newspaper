@@ -1,6 +1,6 @@
 {
-  "date": "20261213",
-  "date_display": "December 13, 2026",
+  "date": "20261215",
+  "date_display": "December 15, 2026",
   "japanese": {
     "words": [
       {
@@ -94,6 +94,14 @@
     }
   ],
   "sfdc_news": [
+    {
+      "title": "Salesforce to acquire Braze for about $5.66B",
+      "source": "Salesforce Newsroom",
+      "published_date": "October 20, 2026",
+      "summary": "Salesforce signed a definitive agreement to buy Braze for about $5.66 billion in cash ($47.50 per Braze share). The deal is expected to close in Salesforce's fiscal year 2028, subject to Braze shareholder approval and regulatory approvals.",
+      "url": "https://salesforce.com/news/press-releases/2026/10/20/salesforce-signs-definitive-agreement-to-acquire-braze",
+      "relevance": "Directly affects our SFDC + Braze stack: watch for roadmap, pricing, contract and integration changes, and plan how existing SFDC–Braze data flows may evolve."
+    },
     {
       "title": "Salesforce reports Q3 FY27 revenue of ~$11.6B; AI bookings up 180%",
       "source": "Salesforce Newsroom",

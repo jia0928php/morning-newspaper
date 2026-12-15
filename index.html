@@ -4,248 +4,264 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="theme-color" content="#14213d">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="theme-color" content="#f6f2e9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#16150f" media="(prefers-color-scheme: dark)">
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <meta http-equiv="Pragma" content="no-cache">
   <title>Morning Newspaper</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Noto+Serif+JP:wght@500;700&display=swap" rel="stylesheet">
   <style>
-    /* ── Colours (light / dark follow the phone's setting) ── */
     :root {
-      --bg: #f4f1ea;          /* warm paper */
-      --card: #ffffff;
-      --ink: #1b1b1f;
-      --muted: #6b6b73;
-      --faint: #9a9aa2;
-      --line: #e4dfd4;
-      --mast: #14213d;
-      --mast-ink: #ffffff;
-      --ai: #2563eb;
-      --sfdc: #059669;
-      --claude: #7c3aed;
-      --jp: #dc2626;
-      --tint: rgba(0,0,0,0.035);
+      --paper: #f6f2e9;
+      --ink: #1c1b17;
+      --ink-2: #45433b;
+      --ink-3: #807c70;
+      --rule: #cfc8b8;
+      --accent: #8b1e1e;
+      --mast: "UnifrakturMaguntia", "Old English Text MT", Georgia, serif;
+      --display: "Playfair Display", "Iowan Old Style", Georgia, serif;
+      --text: "Source Serif 4", "Iowan Old Style", Georgia, serif;
+      --jp: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
     }
     @media (prefers-color-scheme: dark) {
       :root {
-        --bg: #111114;
-        --card: #1c1c21;
-        --ink: #f2f2f4;
-        --muted: #a4a4ad;
-        --faint: #77777f;
-        --line: #2c2c33;
-        --mast: #0b1224;
-        --ai: #60a5fa;
-        --sfdc: #34d399;
-        --claude: #a78bfa;
-        --jp: #f87171;
-        --tint: rgba(255,255,255,0.05);
+        --paper: #16150f;
+        --ink: #ece7da;
+        --ink-2: #c4bfb1;
+        --ink-3: #8d887b;
+        --rule: #3a382f;
+        --accent: #e07a6a;
       }
     }
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { -webkit-text-size-adjust: 100%; }
     body {
-      min-height: 100vh;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", sans-serif;
-      background: var(--bg);
+      background: var(--paper);
       color: var(--ink);
-      line-height: 1.5;
-      padding-bottom: env(safe-area-inset-bottom);
+      font-family: var(--text);
+      font-size: 17px;
+      line-height: 1.55;
+      padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
     }
+    .page { max-width: 760px; margin: 0 auto; padding: 0 20px; }
 
-    /* ── Masthead + tabs: one sticky block, clears the iPhone notch ── */
-    .top {
-      position: sticky; top: 0; z-index: 10;
-      background: var(--mast);
-      color: var(--mast-ink);
-      padding-top: env(safe-area-inset-top);
-      box-shadow: 0 2px 12px rgba(0,0,0,0.18);
+    /* ── Masthead ── */
+    .folio {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      padding: 14px 0 8px;
+      font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-2);
+      border-bottom: 1px solid var(--ink);
     }
-    .mast {
-      max-width: 680px; margin: 0 auto;
-      padding: 10px 16px 8px;
-      display: flex; align-items: center; gap: 12px;
-    }
-    .mast-text { flex: 1; min-width: 0; }
-    .mast-kicker { display: none; font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.65; }
-    .mast h1 {
-      font-family: "New York", "Iowan Old Style", Georgia, "Times New Roman", serif;
-      font-size: 1.2rem; font-weight: 700; line-height: 1.2; letter-spacing: -0.01em;
-      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-    }
-    .mast-date { font-size: 0.76rem; opacity: 0.75; }
-    .refresh-btn {
-      width: 36px; height: 36px; flex-shrink: 0;
-      border: 1px solid rgba(255,255,255,0.25); border-radius: 50%;
-      background: rgba(255,255,255,0.08); color: #fff;
-      font-size: 1.15rem; cursor: pointer;
-      display: flex; align-items: center; justify-content: center;
+    .icon-btn {
+      width: 30px; height: 30px; flex-shrink: 0;
+      display: inline-flex; align-items: center; justify-content: center;
+      border: 1px solid var(--ink-3); border-radius: 50%;
+      background: transparent; color: var(--ink); cursor: pointer;
       -webkit-tap-highlight-color: transparent;
+      transition: background 0.15s, color 0.15s, border-color 0.15s;
     }
-    .refresh-btn:active { background: rgba(255,255,255,0.22); }
-    .refresh-btn.spinning { animation: spin 0.8s linear; }
+    .icon-btn svg { width: 14px; height: 14px; }
+    .icon-btn:active { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+    .icon-btn.spinning svg { animation: spin 0.8s linear; }
     @keyframes spin { to { transform: rotate(360deg); } }
 
-    .tabs {
-      max-width: 680px; margin: 0 auto;
-      display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px;
-      padding: 0 12px 10px;
+    .masthead { text-align: center; padding: 18px 0 10px; }
+    .masthead h1 {
+      font-family: var(--mast); font-weight: 400;
+      font-size: clamp(2.1rem, 10.5vw, 4rem); line-height: 1.05; letter-spacing: 0.01em;
     }
-    .tab {
-      border: none; border-radius: 12px;
-      background: rgba(255,255,255,0.08); color: rgba(255,255,255,0.75);
-      padding: 6px 4px 5px; cursor: pointer;
-      display: flex; flex-direction: column; align-items: center; gap: 1px;
-      font-size: 0.72rem; font-weight: 600; line-height: 1.2;
-      -webkit-tap-highlight-color: transparent;
-      transition: background 0.15s, color 0.15s;
+    .masthead .motto {
+      font-family: var(--text); font-style: italic;
+      font-size: 0.82rem; color: var(--ink-2); margin-top: 6px;
     }
-    .tab .ico { font-size: 1rem; }
-    .tab .count { font-size: 0.62rem; font-weight: 500; opacity: 0.7; }
-    .tab.active { background: #fff; color: var(--mast); }
-    .tab.active .count { opacity: 0.6; }
+    .dateline {
+      display: flex; justify-content: space-between; align-items: center; gap: 8px;
+      border-top: 3px double var(--ink); border-bottom: 1px solid var(--ink);
+      padding: 6px 0;
+      font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase;
+    }
+    .dateline .mid { font-weight: 600; text-align: center; flex: 1; }
 
-    /* ── Content ── */
-    main { max-width: 680px; margin: 0 auto; padding: 18px 14px 40px; }
+    /* ── Section index (sticky) ── */
+    .index {
+      position: sticky; top: 0; z-index: 5;
+      background: var(--paper);
+      border-bottom: 1px solid var(--rule);
+    }
+    .index-inner {
+      max-width: 760px; margin: 0 auto; padding: 0 12px;
+      display: flex; justify-content: center; gap: 2px; overflow-x: auto;
+      -webkit-overflow-scrolling: touch; scrollbar-width: none;
+    }
+    .index-inner::-webkit-scrollbar { display: none; }
+    .index a {
+      flex-shrink: 0;
+      padding: 12px 10px 10px;
+      font-family: var(--text); font-size: 0.74rem; font-weight: 600;
+      letter-spacing: 0.13em; text-transform: uppercase;
+      color: var(--ink-3); text-decoration: none;
+      border-bottom: 2px solid transparent;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .index a.active { color: var(--ink); border-bottom-color: var(--ink); }
+
+    /* ── Sections ── */
+    main.page { padding-top: 30px; }
     .section { display: none; }
-    .section.active { display: block; animation: fade 0.2s ease; }
-    @keyframes fade { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+    .section.active { display: block; animation: fade 0.25s ease; }
+    @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
 
-    .sec-head { display: flex; align-items: baseline; justify-content: space-between; margin: 4px 4px 12px; }
+    .sec-head { text-align: center; margin-bottom: 18px; }
+    .sec-kicker {
+      font-size: 0.68rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--accent); font-weight: 600;
+    }
     .sec-title {
-      font-family: "New York", "Iowan Old Style", Georgia, serif;
-      font-size: 1.3rem; font-weight: 700;
+      font-family: var(--display); font-style: italic; font-weight: 700;
+      font-size: 1.7rem; line-height: 1.2; margin-top: 2px;
     }
-    .sec-sub { font-size: 0.75rem; color: var(--faint); }
-    .sub-label {
-      font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
-      color: var(--faint); margin: 22px 4px 10px;
+    .sec-head::after {
+      content: ""; display: block; width: 48px; margin: 12px auto 0; border-top: 1px solid var(--ink);
     }
 
-    .card {
-      background: var(--card);
-      border-radius: 16px;
-      padding: 16px 16px 14px;
-      margin-bottom: 12px;
-      box-shadow: 0 1px 2px rgba(0,0,0,0.04), 0 4px 14px rgba(0,0,0,0.05);
-      border: 1px solid var(--line);
+    /* ── Stories ── */
+    .story { padding: 18px 0 20px; border-top: 1px solid var(--rule); }
+    .story.lead { border-top: none; padding-top: 4px; }
+    .byline {
+      font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-3);
     }
-
-    /* News */
-    .news { box-shadow: inset 0 4px 0 var(--accent), 0 1px 2px rgba(0,0,0,0.04), 0 4px 14px rgba(0,0,0,0.05); }
-    .news-meta {
-      display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
-      font-size: 0.74rem; color: var(--muted);
+    .byline b { color: var(--ink-2); font-weight: 600; }
+    .headline {
+      font-family: var(--display); font-weight: 700;
+      font-size: 1.35rem; line-height: 1.22; margin: 6px 0 8px;
     }
-    .badge {
-      background: var(--accent); color: #fff;
-      font-weight: 700; font-size: 0.68rem;
-      border-radius: 999px; padding: 2px 8px;
-    }
-    @media (prefers-color-scheme: dark) { .badge { color: #111; } }
-    .news-source { font-weight: 600; color: var(--ink); }
-    .news-title {
-      font-family: "New York", "Iowan Old Style", Georgia, serif;
-      font-size: 1.12rem; font-weight: 700; line-height: 1.32;
-      margin: 8px 0 6px;
-    }
-    .news-summary { font-size: 0.92rem; color: var(--muted); line-height: 1.6; }
+    .story p.body { color: var(--ink-2); font-size: 1rem; hyphens: auto; -webkit-hyphens: auto; }
     .why {
-      margin-top: 12px; padding: 10px 12px;
-      background: var(--tint); border-radius: 10px;
-      border-left: 3px solid var(--accent);
-      font-size: 0.84rem; line-height: 1.5;
+      margin-top: 10px; font-style: italic; color: var(--ink-2); font-size: 0.95rem;
+      padding-left: 12px; border-left: 2px solid var(--accent);
     }
-    .why b { display: block; font-size: 0.66rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin-bottom: 2px; }
-    .read-link {
-      display: flex; align-items: center; justify-content: center; gap: 6px;
-      margin-top: 12px; padding: 10px;
-      border-radius: 10px; border: 1px solid var(--line);
-      color: var(--accent); font-weight: 600; font-size: 0.86rem; text-decoration: none;
+    .why span {
+      display: block; font-style: normal; font-size: 0.66rem; letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--accent); font-weight: 600;
     }
-    .read-link:active { background: var(--tint); }
+    .more {
+      display: inline-block; margin-top: 10px;
+      font-size: 0.82rem; color: var(--ink); text-decoration: none;
+      border-bottom: 1px solid var(--ink-3);
+    }
+    .more:active { color: var(--accent); border-color: var(--accent); }
 
-    /* Japanese */
-    .word-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    .word-grid .card { margin: 0; display: flex; flex-direction: column; }
-    .jp-word { font-size: 2rem; font-weight: 700; line-height: 1.2; }
-    .jp-read { font-size: 0.85rem; color: var(--muted); margin-top: 2px; }
-    .jp-romaji { font-size: 0.78rem; color: var(--faint); font-style: italic; }
-    .jp-mean { font-size: 0.9rem; margin-top: 6px; flex: 1; }
-    .jp-sentence { font-size: 1.2rem; font-weight: 600; line-height: 1.5; }
-    .jp-en { font-size: 0.92rem; margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--line); }
-    .audio-btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
-      align-self: flex-start;
-      margin-top: 10px; padding: 8px 14px; min-height: 36px;
-      border: none; border-radius: 999px;
-      background: var(--jp); color: #fff;
-      font-size: 0.82rem; font-weight: 600; cursor: pointer;
-      -webkit-tap-highlight-color: transparent;
+    /* Lead story */
+    .story.lead .headline { font-weight: 900; font-size: 1.85rem; line-height: 1.12; letter-spacing: -0.005em; }
+    .story.lead p.body::first-letter {
+      font-family: var(--display); font-weight: 900; color: var(--ink);
+      float: left; font-size: 3.4rem; line-height: 0.85; padding: 6px 8px 0 0;
     }
-    .audio-btn:active { transform: scale(0.97); }
-    .audio-btn.speaking { background: var(--sfdc); }
 
-    /* States */
-    .empty, .loading {
-      text-align: center; color: var(--faint);
-      padding: 48px 20px; font-size: 0.92rem;
+    @media (min-width: 700px) {
+      .rest { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; }
+      .story.lead .headline { font-size: 2.3rem; }
     }
-    .empty .big { font-size: 2rem; display: block; margin-bottom: 8px; }
-    .error-msg {
-      background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca;
-      border-radius: 12px; padding: 14px 16px; font-size: 0.88rem;
-    }
-    .footer { text-align: center; font-size: 0.72rem; color: var(--faint); margin-top: 24px; }
 
-    @media (min-width: 560px) {
-      .mast-kicker { display: block; }
-      .mast h1 { font-size: 1.6rem; }
-      .tab { flex-direction: row; justify-content: center; gap: 6px; font-size: 0.8rem; padding: 9px 6px; }
+    /* ── Japanese ── */
+    .sub {
+      display: flex; align-items: center; gap: 10px;
+      font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 600; color: var(--ink-2);
+      margin: 8px 0 4px;
+    }
+    .sub::after { content: ""; flex: 1; border-top: 1px solid var(--rule); }
+    .vocab { list-style: none; }
+    .vocab li {
+      display: grid; grid-template-columns: minmax(84px, auto) 1fr auto; align-items: center; gap: 14px;
+      padding: 14px 0; border-bottom: 1px solid var(--rule);
+    }
+    .kanji { font-family: var(--jp); font-weight: 700; font-size: 1.9rem; line-height: 1.1; }
+    .reading { font-family: var(--jp); font-size: 0.9rem; color: var(--ink-2); }
+    .romaji { font-style: italic; color: var(--ink-3); font-size: 0.88rem; }
+    .meaning { font-size: 0.98rem; margin-top: 1px; }
+
+    .sentences { list-style: none; counter-reset: s; margin-top: 4px; }
+    .sentences li {
+      counter-increment: s;
+      display: grid; grid-template-columns: 26px 1fr auto; gap: 8px 10px; align-items: start;
+      padding: 16px 0; border-bottom: 1px solid var(--rule);
+    }
+    .sentences li::before {
+      content: counter(s) ".";
+      font-family: var(--display); font-weight: 700; font-size: 1.1rem; color: var(--accent); line-height: 1.5;
+    }
+    .jp-line { font-family: var(--jp); font-weight: 500; font-size: 1.2rem; line-height: 1.5; }
+    .en-line { font-size: 0.98rem; margin-top: 4px; }
+
+    .listen { margin-top: 2px; }
+    .listen.speaking { background: var(--accent); color: var(--paper); border-color: var(--accent); }
+
+    /* ── States & footer ── */
+    .empty { text-align: center; color: var(--ink-3); font-style: italic; padding: 40px 10px; }
+    .error-msg { border: 1px solid var(--accent); color: var(--accent); padding: 14px; font-size: 0.92rem; }
+    footer {
+      margin: 36px 0 28px; padding-top: 10px; border-top: 3px double var(--ink);
+      text-align: center; font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-3);
     }
   </style>
 </head>
 <body>
 
-<header class="top">
-  <div class="mast">
-    <div class="mast-text">
-      <div class="mast-kicker">Daily Edition</div>
-      <h1>Ka Pin's Morning Newspaper</h1>
-      <div class="mast-date" id="date-display">Loading…</div>
-    </div>
-    <button class="refresh-btn" id="refresh-btn" onclick="refreshData()" title="Refresh" aria-label="Refresh">↻</button>
+<div class="page">
+  <div class="folio">
+    <span>Singapore Edition</span>
+    <button class="icon-btn" id="refresh-btn" onclick="refreshData()" aria-label="Refresh edition" title="Refresh">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+    </button>
   </div>
-  <nav class="tabs" role="tablist">
-    <button class="tab active" data-tab="japanese"    onclick="showTab('japanese')"><span class="ico">🇯🇵</span>Japanese<span class="count" id="c-japanese">&nbsp;</span></button>
-    <button class="tab"        data-tab="ai-news"     onclick="showTab('ai-news')"><span class="ico">🤖</span>AI<span class="count" id="c-ai-news">&nbsp;</span></button>
-    <button class="tab"        data-tab="sfdc-news"   onclick="showTab('sfdc-news')"><span class="ico">💼</span>SFDC/Braze<span class="count" id="c-sfdc-news">&nbsp;</span></button>
-    <button class="tab"        data-tab="claude-news" onclick="showTab('claude-news')"><span class="ico">🟣</span>Claude<span class="count" id="c-claude-news">&nbsp;</span></button>
-  </nav>
-</header>
+  <header class="masthead">
+    <h1>The Morning Paper</h1>
+    <div class="motto">Compiled each morning for Ka Pin</div>
+  </header>
+  <div class="dateline">
+    <span id="vol">Vol. I</span>
+    <span class="mid" id="date-display">&nbsp;</span>
+    <span id="no">No. —</span>
+  </div>
+</div>
 
-<main>
-  <section id="japanese"    class="section active"><div class="loading">Loading…</div></section>
-  <section id="ai-news"     class="section"><div class="loading">Loading…</div></section>
-  <section id="sfdc-news"   class="section"><div class="loading">Loading…</div></section>
-  <section id="claude-news" class="section"><div class="loading">Loading…</div></section>
-  <div class="footer" id="footer"></div>
+<nav class="index" aria-label="Sections">
+  <div class="index-inner">
+    <a href="#japanese"    data-tab="japanese"    class="active" onclick="return showTab('japanese')">Japanese</a>
+    <a href="#ai-news"     data-tab="ai-news"     onclick="return showTab('ai-news')">AI</a>
+    <a href="#sfdc-news"   data-tab="sfdc-news"   onclick="return showTab('sfdc-news')">Business Systems</a>
+    <a href="#claude-news" data-tab="claude-news" onclick="return showTab('claude-news')">Claude</a>
+  </div>
+</nav>
+
+<main class="page">
+  <section id="japanese"    class="section active"><p class="empty">Loading…</p></section>
+  <section id="ai-news"     class="section"><p class="empty">Loading…</p></section>
+  <section id="sfdc-news"   class="section"><p class="empty">Loading…</p></section>
+  <section id="claude-news" class="section"><p class="empty">Loading…</p></section>
+  <footer id="footer">Sources are linked in each story</footer>
 </main>
 
 <script>
-/* ── Tabs (remembers the last tab you opened) ── */
+const ICON_LISTEN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+
+/* ── Sections (remembers the last one you opened) ── */
 function showTab(id) {
   document.querySelectorAll('.section').forEach(s => s.classList.toggle('active', s.id === id));
-  document.querySelectorAll('.tab').forEach(b => b.classList.toggle('active', b.dataset.tab === id));
+  document.querySelectorAll('.index a').forEach(a => a.classList.toggle('active', a.dataset.tab === id));
   try { localStorage.setItem('mn-tab', id); } catch (e) {}
-  window.scrollTo({ top: 0 });
+  const nav = document.querySelector('.index');
+  const navTop = nav.getBoundingClientRect().top + window.scrollY;
+  if (window.scrollY > navTop) window.scrollTo({ top: navTop });
+  return false;
 }
 
 /* ── Audio (device's built-in voice) ── */
 let jaVoice = null;
 function pickVoice() {
-  if (!('speechSynthesis' in window)) return;
   const voices = window.speechSynthesis.getVoices();
   jaVoice = voices.find(v => v.lang === 'ja-JP') || voices.find(v => v.lang && v.lang.startsWith('ja')) || null;
 }
@@ -262,58 +278,63 @@ function speakText(btn) {
   const synth = window.speechSynthesis;
   // iPhone: only cancel if something is actually playing (cancel + speak together can go silent)
   if (synth.speaking || synth.pending) synth.cancel();
-  document.querySelectorAll('.audio-btn.speaking').forEach(b => { b.classList.remove('speaking'); b.textContent = '🔊 Hear it'; });
+  document.querySelectorAll('.listen.speaking').forEach(b => b.classList.remove('speaking'));
 
   const utter = new SpeechSynthesisUtterance(btn.dataset.text);
   utter.lang = 'ja-JP';
   if (jaVoice) utter.voice = jaVoice;
   utter.rate = 0.8;
   btn.classList.add('speaking');
-  btn.textContent = '🔊 Playing…';
-  const done = () => { btn.classList.remove('speaking'); btn.textContent = '🔊 Hear it'; };
+  const done = () => btn.classList.remove('speaking');
   utter.onend = done;
   utter.onerror = done;
   synth.speak(utter);
 }
 
+function listenBtn(text) {
+  return `<button class="icon-btn listen" data-text="${esc(text)}" onclick="speakText(this)" aria-label="Listen" title="Listen">${ICON_LISTEN}</button>`;
+}
+
 /* ── Renderers ── */
-function head(title, sub) {
-  return `<div class="sec-head"><h2 class="sec-title">${title}</h2><span class="sec-sub">${sub}</span></div>`;
+function head(kicker, title) {
+  return `<div class="sec-head"><div class="sec-kicker">${kicker}</div><h2 class="sec-title">${title}</h2></div>`;
 }
 
 function renderJapanese(data) {
   const el = document.getElementById('japanese');
   const words = (data && data.words) || [];
   const sentences = (data && data.sentences) || [];
-  setCount('japanese', words.length + sentences.length ? `${words.length + sentences.length} cards` : '');
+  let html = head('Section A', 'Japanese Lesson');
   if (!words.length && !sentences.length) {
-    el.innerHTML = head('Japanese', '') + emptyState('🇯🇵', 'No Japanese lesson today.');
+    el.innerHTML = html + '<p class="empty">No lesson in today\'s edition.</p>';
     return;
   }
-  let html = head('Japanese', 'Tap 🔊 to listen');
-  html += '<p class="sub-label">📖 Words</p><div class="word-grid">';
+  html += '<div class="sub">Vocabulary</div><ul class="vocab">';
   words.forEach(w => {
     html += `
-    <div class="card">
-      <div class="jp-word">${esc(w.word)}</div>
-      <div class="jp-read">${esc(w.reading)}</div>
-      <div class="jp-romaji">${esc(w.romaji)}</div>
-      <div class="jp-mean">${esc(w.meaning)}</div>
-      <button class="audio-btn" data-text="${esc(w.word)}" onclick="speakText(this)">🔊 Hear it</button>
-    </div>`;
+      <li>
+        <div class="kanji">${esc(w.word)}</div>
+        <div>
+          <div class="reading">${esc(w.reading)} <span class="romaji">· ${esc(w.romaji)}</span></div>
+          <div class="meaning">${esc(w.meaning)}</div>
+        </div>
+        ${listenBtn(w.word)}
+      </li>`;
   });
-  html += '</div><p class="sub-label">✍️ Sentences</p>';
+  html += '</ul><div class="sub" style="margin-top:28px">Phrases</div><ol class="sentences">';
   sentences.forEach(s => {
     html += `
-    <div class="card">
-      <div class="jp-sentence">${esc(s.japanese)}</div>
-      <div class="jp-read">${esc(s.reading)}</div>
-      <div class="jp-romaji">${esc(s.romaji)}</div>
-      <div class="jp-en">${esc(s.english)}</div>
-      <button class="audio-btn" data-text="${esc(s.japanese)}" onclick="speakText(this)">🔊 Hear it</button>
-    </div>`;
+      <li>
+        <div>
+          <div class="jp-line">${esc(s.japanese)}</div>
+          <div class="reading">${esc(s.reading)}</div>
+          <div class="romaji">${esc(s.romaji)}</div>
+          <div class="en-line">${esc(s.english)}</div>
+        </div>
+        ${listenBtn(s.japanese)}
+      </li>`;
   });
-  el.innerHTML = html;
+  el.innerHTML = html + '</ol>';
 }
 
 function parseDateStr(s) {
@@ -327,46 +348,31 @@ function parseDateStr(s) {
   return 0;
 }
 
-function safeUrl(u) {
-  return /^https?:\/\//i.test(u || '') ? u : '';
+function safeUrl(u) { return /^https?:\/\//i.test(u || '') ? u : ''; }
+
+function story(item, lead) {
+  const url = safeUrl(item.url);
+  return `
+    <article class="story${lead ? ' lead' : ''}">
+      <div class="byline"><b>${esc(item.source || 'Unknown')}</b>${item.published_date ? ' &nbsp;·&nbsp; ' + esc(item.published_date) : ''}</div>
+      <h3 class="headline">${esc(item.title)}</h3>
+      <p class="body">${esc(item.summary)}</p>
+      ${item.relevance ? `<p class="why"><span>Why it matters</span>${esc(item.relevance)}</p>` : ''}
+      ${url ? `<a class="more" href="${esc(url)}" target="_blank" rel="noopener">Continue reading at ${esc(item.source || 'source')} →</a>` : ''}
+    </article>`;
 }
 
-function renderNews(newsArr, sectionId, title, accentVar, icon) {
+function renderNews(newsArr, sectionId, kicker, title) {
   const el = document.getElementById(sectionId);
-  el.style.setProperty('--accent', `var(${accentVar})`);
-  const items = newsArr || [];
-  setCount(sectionId, items.length ? `${items.length} ${items.length === 1 ? 'story' : 'stories'}` : '');
+  const items = [...(newsArr || [])].sort((a, b) => parseDateStr(b.published_date) - parseDateStr(a.published_date));
+  let html = head(kicker, title);
   if (!items.length) {
-    el.innerHTML = head(title, '') + emptyState(icon, 'No stories today. Check back after the next edition.');
+    el.innerHTML = html + '<p class="empty">No stories in today\'s edition.</p>';
     return;
   }
-  const sorted = [...items].sort((a, b) => parseDateStr(b.published_date) - parseDateStr(a.published_date));
-  let html = head(title, 'Newest first');
-  sorted.forEach((item, i) => {
-    const url = safeUrl(item.url);
-    html += `
-    <article class="card news">
-      <div class="news-meta">
-        <span class="badge">${i + 1}</span>
-        <span class="news-source">${esc(item.source || 'Unknown')}</span>
-        ${item.published_date ? `<span>· ${esc(item.published_date)}</span>` : ''}
-      </div>
-      <h3 class="news-title">${esc(item.title)}</h3>
-      <p class="news-summary">${esc(item.summary)}</p>
-      ${item.relevance ? `<div class="why"><b>Why it matters</b>${esc(item.relevance)}</div>` : ''}
-      ${url ? `<a class="read-link" href="${esc(url)}" target="_blank" rel="noopener">Read full article →</a>` : ''}
-    </article>`;
-  });
+  html += story(items[0], true);
+  if (items.length > 1) html += '<div class="rest">' + items.slice(1).map(i => story(i, false)).join('') + '</div>';
   el.innerHTML = html;
-}
-
-function emptyState(icon, text) {
-  return `<div class="empty"><span class="big">${icon}</span>${esc(text)}</div>`;
-}
-
-function setCount(id, text) {
-  const c = document.getElementById('c-' + id);
-  if (c) c.innerHTML = text ? esc(text) : '&nbsp;';
 }
 
 function esc(str) {
@@ -377,6 +383,22 @@ function esc(str) {
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;')
     .replace(/'/g, '&#39;');
+}
+
+/* ── Dateline: weekday + issue number counted from the first edition (9 May 2026) ── */
+function setDateline(data) {
+  const ds = data.date || '';
+  let label = data.date_display || '';
+  if (/^\d{8}$/.test(ds)) {
+    const d = new Date(Date.UTC(+ds.slice(0, 4), +ds.slice(4, 6) - 1, +ds.slice(6, 8)));
+    label = d.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+    const no = Math.floor((d - Date.UTC(2026, 4, 9)) / 86400000) + 1;
+    if (no > 0) document.getElementById('no').textContent = 'No. ' + no;
+    const vol = d.getUTCFullYear() - 2025;
+    const roman = ['I','II','III','IV','V','VI','VII','VIII','IX','X'];
+    if (vol >= 1 && vol <= 10) document.getElementById('vol').textContent = 'Vol. ' + roman[vol - 1];
+  }
+  document.getElementById('date-display').textContent = label;
 }
 
 /* ── Load data ── */
@@ -391,26 +413,23 @@ function refreshData() {
       return r.json();
     })
     .then(data => {
-      document.getElementById('date-display').textContent = data.date_display || new Date().toDateString();
+      setDateline(data);
       renderJapanese(data.japanese);
-      renderNews(data.ai_news,     'ai-news',     'AI News',              '--ai',     '🤖');
-      renderNews(data.sfdc_news,   'sfdc-news',   'SFDC · Braze · Amplitude', '--sfdc', '💼');
-      renderNews(data.claude_news, 'claude-news', 'Claude & Anthropic',   '--claude', '🟣');
+      renderNews(data.ai_news,     'ai-news',     'Section B', 'Artificial Intelligence');
+      renderNews(data.sfdc_news,   'sfdc-news',   'Section C', 'Salesforce, Braze &amp; Amplitude');
+      renderNews(data.claude_news, 'claude-news', 'Section D', 'Claude &amp; Anthropic');
       document.getElementById('footer').textContent =
-        'Updated ' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) + ' · Tap ↻ to refresh';
+        'Sources linked in each story · Updated ' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
     })
     .catch(err => {
       console.error(err);
       ['japanese','ai-news','sfdc-news','claude-news'].forEach(id => {
         document.getElementById(id).innerHTML =
-          '<div class="error-msg">⚠️ Could not load today\'s content.<br>Tap ↻ to try again.</div>';
+          '<p class="error-msg">Today\'s edition could not be loaded. Tap the refresh icon at the top to try again.</p>';
       });
     })
     .finally(() => {
-      setTimeout(() => {
-        btn.classList.remove('spinning');
-        btn.disabled = false;
-      }, 600);
+      setTimeout(() => { btn.classList.remove('spinning'); btn.disabled = false; }, 600);
     });
 }
 
@@ -419,7 +438,7 @@ document.addEventListener('visibilitychange', () => {
   if (document.visibilityState === 'visible') refreshData();
 });
 
-/* Initial load: reopen the last tab you used */
+/* Initial load: reopen the last section you read */
 try {
   const last = localStorage.getItem('mn-tab');
   if (last && document.getElementById(last)) showTab(last);

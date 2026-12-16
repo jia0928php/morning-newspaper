@@ -1,124 +1,100 @@
 {
-  "date": "20261216",
-  "date_display": "December 16, 2026",
+  "date": "20261217",
+  "date_display": "December 17, 2026",
   "japanese": {
     "words": [
       {
-        "word": "会議",
-        "reading": "かいぎ",
-        "romaji": "kaigi",
-        "meaning": "meeting"
+        "word": "報告",
+        "reading": "ほうこく",
+        "romaji": "hōkoku",
+        "meaning": "report"
       },
       {
-        "word": "締め切り",
-        "reading": "しめきり",
-        "romaji": "shimekiri",
-        "meaning": "deadline"
+        "word": "確認",
+        "reading": "かくにん",
+        "romaji": "kakunin",
+        "meaning": "confirmation / check"
       },
       {
-        "word": "資料",
-        "reading": "しりょう",
-        "romaji": "shiryō",
-        "meaning": "documents / materials"
+        "word": "風邪",
+        "reading": "かぜ",
+        "romaji": "kaze",
+        "meaning": "a cold (illness)"
       },
       {
-        "word": "大掃除",
-        "reading": "おおそうじ",
-        "romaji": "ōsōji",
-        "meaning": "big year-end cleaning"
+        "word": "休暇",
+        "reading": "きゅうか",
+        "romaji": "kyūka",
+        "meaning": "vacation / leave"
       },
       {
-        "word": "手袋",
-        "reading": "てぶくろ",
-        "romaji": "tebukuro",
-        "meaning": "gloves"
+        "word": "雪",
+        "reading": "ゆき",
+        "romaji": "yuki",
+        "meaning": "snow"
       }
     ],
     "sentences": [
       {
-        "japanese": "会議は午後三時からです。",
-        "reading": "かいぎはごごさんじからです。",
-        "romaji": "Kaigi wa gogo sanji kara desu.",
-        "english": "The meeting starts at 3 p.m."
+        "japanese": "明日までに報告を送ります。",
+        "reading": "あしたまでにほうこくをおくります。",
+        "romaji": "Ashita made ni hōkoku wo okurimasu.",
+        "english": "I will send the report by tomorrow."
       },
       {
-        "japanese": "締め切りは金曜日です。",
-        "reading": "しめきりはきんようびです。",
-        "romaji": "Shimekiri wa kin'yōbi desu.",
-        "english": "The deadline is Friday."
+        "japanese": "内容を確認してもよろしいですか。",
+        "reading": "ないようをかくにんしてもよろしいですか。",
+        "romaji": "Naiyō wo kakunin shite mo yoroshii desu ka.",
+        "english": "May I check the contents?"
       },
       {
-        "japanese": "資料を送っていただけますか。",
-        "reading": "しりょうをおくっていただけますか。",
-        "romaji": "Shiryō wo okutte itadakemasu ka.",
-        "english": "Could you please send me the documents?"
+        "japanese": "風邪をひかないように気をつけてください。",
+        "reading": "かぜをひかないようにきをつけてください。",
+        "romaji": "Kaze wo hikanai yō ni ki wo tsukete kudasai.",
+        "english": "Please take care not to catch a cold."
       },
       {
-        "japanese": "週末に大掃除をします。",
-        "reading": "しゅうまつにおおそうじをします。",
-        "romaji": "Shūmatsu ni ōsōji wo shimasu.",
-        "english": "I will do the big year-end cleaning this weekend."
+        "japanese": "来週から休暇を取ります。",
+        "reading": "らいしゅうからきゅうかをとります。",
+        "romaji": "Raishū kara kyūka wo torimasu.",
+        "english": "I'm taking leave from next week."
       },
       {
-        "japanese": "外は寒いので、手袋をしてください。",
-        "reading": "そとはさむいので、てぶくろをしてください。",
-        "romaji": "Soto wa samui node, tebukuro wo shite kudasai.",
-        "english": "It's cold outside, so please wear gloves."
+        "japanese": "東京は雪が降っていますか。",
+        "reading": "とうきょうはゆきがふっていますか。",
+        "romaji": "Tōkyō wa yuki ga futte imasu ka.",
+        "english": "Is it snowing in Tokyo?"
       }
     ]
   },
   "ai_news": [
     {
-      "title": "OpenAI delays first AI hardware reveal to 2027",
-      "source": "TrendForce",
+      "title": "OpenAI launches Skydive: ChatGPT can operate your Mac by voice",
+      "source": "Tech Startups",
       "published_date": "December 14, 2026",
-      "summary": "Sam Altman told Fortune that OpenAI's Jony Ive-designed device will not be shown publicly in 2026 and is now set for 2027. TrendForce also reports OpenAI is continuing to build its hardware supply chain and has set up its first China subsidiary.",
-      "url": "https://www.trendforce.com/news/2026/12/14/news-openai-delays-first-ai-hardware-reveal-from-2026-to-2027-sets-up-first-china-subsidiary/",
-      "relevance": "Dedicated AI devices for shoppers and store staff are still at least a year away, so near-term AI plans should focus on software inside existing channels and apps."
-    },
-    {
-      "title": "OpenAI launches GPT-6.3 Astra with audio/video understanding and a 24-hour 'persistent mode'",
-      "source": "OpenAI",
-      "published_date": "December 11, 2026",
-      "summary": "OpenAI's new flagship model understands audio and video natively and adds a persistent mode in Codex that can work on a single task for up to 24 hours. It is rolling out in ChatGPT and Codex for paid plans and in the API as gpt-6.3-astra, at the same price as GPT-6.2 Astra.",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "relevance": "Long-running agents and video understanding widen what can be automated (e.g. data clean-up jobs, reviewing product or store videos); a good time to compare vendors on cost and data controls."
-    },
-    {
-      "title": "Google brings Gemini agent and 'Minis' AI coworkers to Workspace, with Claude models available",
-      "source": "Google Workspace Blog",
-      "published_date": "December 9, 2026",
-      "summary": "Google began rolling out the Gemini agent and 'Minis' to Workspace business plans; team Minis get their own Workspace account, Drive and Calendar, and are managed in a new admin console. Admins can enable Anthropic's Claude Opus 5.5 and Sonnet 5.5 inside the agent, with OpenAI models to follow in preview.",
-      "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
-      "relevance": "If the company uses Google Workspace, IT should set an admin policy before agents get their own accounts and access to shared files; reports note audit and DLP gaps for agent activity."
+      "summary": "Skydive lets the ChatGPT desktop app on macOS control the computer from spoken or typed instructions, starting with Pro subscribers outside the EEA, UK and Switzerland and Business Premium customers worldwide. OpenAI says it cut average task time on the OSWorld benchmark from about 11 minutes to about 2, and sensitive actions such as sending messages or deleting files need extra review.",
+      "url": "https://techstartups.com/2026/12/14/openai-launches-skydive-letting-users-control-their-computers-with-voice-commands-via-chatgpt/",
+      "relevance": "Computer-use agents can click through admin screens like SFDC or Braze for staff, so IT should set rules on which business apps and accounts they may operate before rollout."
     }
   ],
   "sfdc_news": [
     {
-      "title": "Salesforce opens personal-agent access for Claude, ChatGPT and Copilot; existing agents must register by March 8, 2027",
-      "source": "Salesforce Newsroom",
-      "published_date": "December 2, 2026",
-      "summary": "From December 8, users on eligible editions can connect MCP-capable agents such as Claude, ChatGPT and Microsoft Copilot to Salesforce under their own identity, with a monthly allowance of roughly 200 to 12,500 included actions per user depending on edition. Every agent must now register with its own identity, and personal agents already in use must be registered by March 8, 2027.",
-      "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
-      "relevance": "Action item for SFDC admins: inventory any AI tools already connected to our org, register them before the March 2027 deadline, and track action usage against our edition's allowance."
+      "title": "Salesforce–Braze deal: US antitrust filing withdrawn and refiled; Braze shareholder vote set for January 12",
+      "source": "Braze 8-K (SEC)",
+      "published_date": "December 15, 2026",
+      "summary": "Braze disclosed that Salesforce chose to withdraw and refile its Hart-Scott-Rodino premerger notification on or about December 16, which restarts the 30-day US antitrust waiting period. Braze's special shareholder meeting to vote on the $5.66B merger remains scheduled for January 12, 2027.",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001676238/000095010326019315/dp258665_8k.htm",
+      "relevance": "The restarted review means the deal cannot close before mid-January at the earliest, so keep current Braze contracts and SFDC–Braze integration plans unchanged for now."
     }
   ],
   "claude_news": [
     {
-      "title": "Anthropic survives first big post-IPO lockup expiry; Nasdaq-100 entry next",
-      "source": "The Motley Fool",
-      "published_date": "December 15, 2026",
-      "summary": "Up to 303 million Anthropic shares became eligible for sale on December 15, the first major insider release since the company's November IPO. Anthropic is scheduled to join the Nasdaq-100 before the market opens on December 21.",
-      "url": "https://www.fool.com/investing/2026/12/15/anthropic-survived-its-first-big-lockup-expiration-is-the-stock-a-buy-before-the-end-of-the-year/",
-      "relevance": "Anthropic's standing as a large listed company is a useful point for vendor-risk reviews when choosing Claude for business tools."
-    },
-    {
-      "title": "Anthropic Economic Index: December 2026 data release",
-      "source": "Anthropic",
-      "published_date": "December 15, 2026",
-      "summary": "Claude usage is spreading across more kinds of tasks: the top 1% of tasks fell from about 32% of conversations in October 2024 to 26% in October 2026. The share of occupations with at least a quarter of their tasks seen in Claude conversations more than doubled to 10.5%, and income now explains 85% of usage differences between countries.",
-      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
-      "relevance": "Useful evidence when making the case for AI adoption beyond coding, e.g. in CRM operations, reporting and project management."
+      "title": "Anthropic bans using Claude to find new attacks on widely used encryption",
+      "source": "TechCrunch",
+      "published_date": "December 8, 2026",
+      "summary": "Anthropic updated its Usage Policy to prohibit using Claude to develop new attacks on widely used cryptography, with expanded safeguards live on Claude Opus 5.5, Fable 5.2 and Mythos 5.2 for all customers. The move followed a joint Anthropic–OpenAI statement about cryptographic weaknesses.",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "relevance": "Normal security work (reviewing integrations, API keys, SSO) is unaffected, but security teams should know some deep cryptography requests may now be refused."
     }
   ]
 }

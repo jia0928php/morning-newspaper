@@ -1,0 +1,100 @@
+{
+  "date": "20261217",
+  "date_display": "December 17, 2026",
+  "japanese": {
+    "words": [
+      {
+        "word": "報告",
+        "reading": "ほうこく",
+        "romaji": "hōkoku",
+        "meaning": "report"
+      },
+      {
+        "word": "確認",
+        "reading": "かくにん",
+        "romaji": "kakunin",
+        "meaning": "confirmation / check"
+      },
+      {
+        "word": "風邪",
+        "reading": "かぜ",
+        "romaji": "kaze",
+        "meaning": "a cold (illness)"
+      },
+      {
+        "word": "休暇",
+        "reading": "きゅうか",
+        "romaji": "kyūka",
+        "meaning": "vacation / leave"
+      },
+      {
+        "word": "雪",
+        "reading": "ゆき",
+        "romaji": "yuki",
+        "meaning": "snow"
+      }
+    ],
+    "sentences": [
+      {
+        "japanese": "明日までに報告を送ります。",
+        "reading": "あしたまでにほうこくをおくります。",
+        "romaji": "Ashita made ni hōkoku wo okurimasu.",
+        "english": "I will send the report by tomorrow."
+      },
+      {
+        "japanese": "内容を確認してもよろしいですか。",
+        "reading": "ないようをかくにんしてもよろしいですか。",
+        "romaji": "Naiyō wo kakunin shite mo yoroshii desu ka.",
+        "english": "May I check the contents?"
+      },
+      {
+        "japanese": "風邪をひかないように気をつけてください。",
+        "reading": "かぜをひかないようにきをつけてください。",
+        "romaji": "Kaze wo hikanai yō ni ki wo tsukete kudasai.",
+        "english": "Please take care not to catch a cold."
+      },
+      {
+        "japanese": "来週から休暇を取ります。",
+        "reading": "らいしゅうからきゅうかをとります。",
+        "romaji": "Raishū kara kyūka wo torimasu.",
+        "english": "I'm taking leave from next week."
+      },
+      {
+        "japanese": "東京は雪が降っていますか。",
+        "reading": "とうきょうはゆきがふっていますか。",
+        "romaji": "Tōkyō wa yuki ga futte imasu ka.",
+        "english": "Is it snowing in Tokyo?"
+      }
+    ]
+  },
+  "ai_news": [
+    {
+      "title": "OpenAI launches Skydive: ChatGPT can operate your Mac by voice",
+      "source": "Tech Startups",
+      "published_date": "December 14, 2026",
+      "summary": "Skydive lets the ChatGPT desktop app on macOS control the computer from spoken or typed instructions, starting with Pro subscribers outside the EEA, UK and Switzerland and Business Premium customers worldwide. OpenAI says it cut average task time on the OSWorld benchmark from about 11 minutes to about 2, and sensitive actions such as sending messages or deleting files need extra review.",
+      "url": "https://techstartups.com/2026/12/14/openai-launches-skydive-letting-users-control-their-computers-with-voice-commands-via-chatgpt/",
+      "relevance": "Computer-use agents can click through admin screens like SFDC or Braze for staff, so IT should set rules on which business apps and accounts they may operate before rollout."
+    }
+  ],
+  "sfdc_news": [
+    {
+      "title": "Salesforce–Braze deal: US antitrust filing withdrawn and refiled; Braze shareholder vote set for January 12",
+      "source": "Braze 8-K (SEC)",
+      "published_date": "December 15, 2026",
+      "summary": "Braze disclosed that Salesforce chose to withdraw and refile its Hart-Scott-Rodino premerger notification on or about December 16, which restarts the 30-day US antitrust waiting period. Braze's special shareholder meeting to vote on the $5.66B merger remains scheduled for January 12, 2027.",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001676238/000095010326019315/dp258665_8k.htm",
+      "relevance": "The restarted review means the deal cannot close before mid-January at the earliest, so keep current Braze contracts and SFDC–Braze integration plans unchanged for now."
+    }
+  ],
+  "claude_news": [
+    {
+      "title": "Anthropic bans using Claude to find new attacks on widely used encryption",
+      "source": "TechCrunch",
+      "published_date": "December 8, 2026",
+      "summary": "Anthropic updated its Usage Policy to prohibit using Claude to develop new attacks on widely used cryptography, with expanded safeguards live on Claude Opus 5.5, Fable 5.2 and Mythos 5.2 for all customers. The move followed a joint Anthropic–OpenAI statement about cryptographic weaknesses.",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "relevance": "Normal security work (reviewing integrations, API keys, SSO) is unaffected, but security teams should know some deep cryptography requests may now be refused."
+    }
+  ]
+}

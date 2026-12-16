@@ -1,164 +1,124 @@
 {
-  "date": "20261215",
-  "date_display": "December 15, 2026",
+  "date": "20261216",
+  "date_display": "December 16, 2026",
   "japanese": {
     "words": [
       {
-        "word": "冬",
-        "reading": "ふゆ",
-        "romaji": "fuyu",
-        "meaning": "winter"
+        "word": "会議",
+        "reading": "かいぎ",
+        "romaji": "kaigi",
+        "meaning": "meeting"
       },
       {
-        "word": "寒い",
-        "reading": "さむい",
-        "romaji": "samui",
-        "meaning": "cold (weather)"
+        "word": "締め切り",
+        "reading": "しめきり",
+        "romaji": "shimekiri",
+        "meaning": "deadline"
       },
       {
-        "word": "年末",
-        "reading": "ねんまつ",
-        "romaji": "nenmatsu",
-        "meaning": "end of the year"
+        "word": "資料",
+        "reading": "しりょう",
+        "romaji": "shiryō",
+        "meaning": "documents / materials"
       },
       {
-        "word": "忘年会",
-        "reading": "ぼうねんかい",
-        "romaji": "bōnenkai",
-        "meaning": "year-end party (\"forget-the-year\" party)"
+        "word": "大掃除",
+        "reading": "おおそうじ",
+        "romaji": "ōsōji",
+        "meaning": "big year-end cleaning"
       },
       {
-        "word": "予定",
-        "reading": "よてい",
-        "romaji": "yotei",
-        "meaning": "plan / schedule"
+        "word": "手袋",
+        "reading": "てぶくろ",
+        "romaji": "tebukuro",
+        "meaning": "gloves"
       }
     ],
     "sentences": [
       {
-        "japanese": "今日はとても寒いですね。",
-        "reading": "きょうはとてもさむいですね。",
-        "romaji": "Kyō wa totemo samui desu ne.",
-        "english": "It's very cold today, isn't it?"
+        "japanese": "会議は午後三時からです。",
+        "reading": "かいぎはごごさんじからです。",
+        "romaji": "Kaigi wa gogo sanji kara desu.",
+        "english": "The meeting starts at 3 p.m."
       },
       {
-        "japanese": "冬休みの予定はありますか。",
-        "reading": "ふゆやすみのよていはありますか。",
-        "romaji": "Fuyuyasumi no yotei wa arimasu ka.",
-        "english": "Do you have any plans for the winter holidays?"
+        "japanese": "締め切りは金曜日です。",
+        "reading": "しめきりはきんようびです。",
+        "romaji": "Shimekiri wa kin'yōbi desu.",
+        "english": "The deadline is Friday."
       },
       {
-        "japanese": "来週、会社の忘年会があります。",
-        "reading": "らいしゅう、かいしゃのぼうねんかいがあります。",
-        "romaji": "Raishū, kaisha no bōnenkai ga arimasu.",
-        "english": "There is a company year-end party next week."
+        "japanese": "資料を送っていただけますか。",
+        "reading": "しりょうをおくっていただけますか。",
+        "romaji": "Shiryō wo okutte itadakemasu ka.",
+        "english": "Could you please send me the documents?"
       },
       {
-        "japanese": "年末はとても忙しいです。",
-        "reading": "ねんまつはとてもいそがしいです。",
-        "romaji": "Nenmatsu wa totemo isogashii desu.",
-        "english": "The end of the year is very busy."
+        "japanese": "週末に大掃除をします。",
+        "reading": "しゅうまつにおおそうじをします。",
+        "romaji": "Shūmatsu ni ōsōji wo shimasu.",
+        "english": "I will do the big year-end cleaning this weekend."
       },
       {
-        "japanese": "温かいお茶を飲みましょう。",
-        "reading": "あたたかいおちゃをのみましょう。",
-        "romaji": "Atatakai ocha wo nomimashō.",
-        "english": "Let's drink some warm tea."
+        "japanese": "外は寒いので、手袋をしてください。",
+        "reading": "そとはさむいので、てぶくろをしてください。",
+        "romaji": "Soto wa samui node, tebukuro wo shite kudasai.",
+        "english": "It's cold outside, so please wear gloves."
       }
     ]
   },
   "ai_news": [
     {
-      "title": "Google releases Nano Banana 3 with layer-level image editing",
-      "source": "9to5Google",
-      "published_date": "December 8, 2026",
-      "summary": "Google's new image model can split a flat image into separate background, object and text layers, edit one object at a time, return transparent PNGs and export SVG files through the Gemini API. It is rolling out in the Gemini app and to developers via Google AI Studio, with SynthID watermarks and C2PA credentials on every image.",
-      "url": "https://9to5google.com/2026/12/08/nano-banana-3-launch/",
-      "relevance": "Layered, editable output makes AI-generated creative far more usable for marketing teams producing campaign and email assets."
+      "title": "OpenAI delays first AI hardware reveal to 2027",
+      "source": "TrendForce",
+      "published_date": "December 14, 2026",
+      "summary": "Sam Altman told Fortune that OpenAI's Jony Ive-designed device will not be shown publicly in 2026 and is now set for 2027. TrendForce also reports OpenAI is continuing to build its hardware supply chain and has set up its first China subsidiary.",
+      "url": "https://www.trendforce.com/news/2026/12/14/news-openai-delays-first-ai-hardware-reveal-from-2026-to-2027-sets-up-first-china-subsidiary/",
+      "relevance": "Dedicated AI devices for shoppers and store staff are still at least a year away, so near-term AI plans should focus on software inside existing channels and apps."
     },
     {
-      "title": "Nvidia, Microsoft, OpenAI and Notion launch 'Interoperable Context' consortium",
-      "source": "SiliconANGLE",
-      "published_date": "December 7, 2026",
-      "summary": "The four companies pledged to let AI agents carry skills, instructions and documents across competing platforms, adopting existing standards where they exist and building new ones together. No spec or timeline was attached, and Anthropic is notably not a member.",
-      "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
-      "relevance": "Agent portability will matter when choosing AI tools across CRM, analytics and productivity systems; worth watching before committing to one vendor's agent format."
+      "title": "OpenAI launches GPT-6.3 Astra with audio/video understanding and a 24-hour 'persistent mode'",
+      "source": "OpenAI",
+      "published_date": "December 11, 2026",
+      "summary": "OpenAI's new flagship model understands audio and video natively and adds a persistent mode in Codex that can work on a single task for up to 24 hours. It is rolling out in ChatGPT and Codex for paid plans and in the API as gpt-6.3-astra, at the same price as GPT-6.2 Astra.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "relevance": "Long-running agents and video understanding widen what can be automated (e.g. data clean-up jobs, reviewing product or store videos); a good time to compare vendors on cost and data controls."
     },
     {
-      "title": "Amazon launches AI-native Quick Docs, Sheets and Slides to challenge Microsoft and Google",
-      "source": "TechCrunch",
-      "published_date": "November 30, 2026",
-      "summary": "AWS announced Quick Docs, Quick Sheets and Quick Slides, built so employees and AI agents work on the same files and can connect to business data in services like S3 and Aurora. Quick Docs enters preview in December 2026 and Sheets and Slides in January 2027, included in Quick pricing from $20 per user per month.",
-      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "relevance": "Another major player in AI office tools; signals that 'agents working inside documents' is becoming standard in workplace software."
+      "title": "Google brings Gemini agent and 'Minis' AI coworkers to Workspace, with Claude models available",
+      "source": "Google Workspace Blog",
+      "published_date": "December 9, 2026",
+      "summary": "Google began rolling out the Gemini agent and 'Minis' to Workspace business plans; team Minis get their own Workspace account, Drive and Calendar, and are managed in a new admin console. Admins can enable Anthropic's Claude Opus 5.5 and Sonnet 5.5 inside the agent, with OpenAI models to follow in preview.",
+      "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+      "relevance": "If the company uses Google Workspace, IT should set an admin policy before agents get their own accounts and access to shared files; reports note audit and DLP gaps for agent activity."
     }
   ],
   "sfdc_news": [
     {
-      "title": "Salesforce to acquire Braze for about $5.66B",
-      "source": "Salesforce Newsroom",
-      "published_date": "October 20, 2026",
-      "summary": "Salesforce signed a definitive agreement to buy Braze for about $5.66 billion in cash ($47.50 per Braze share). The deal is expected to close in Salesforce's fiscal year 2028, subject to Braze shareholder approval and regulatory approvals.",
-      "url": "https://salesforce.com/news/press-releases/2026/10/20/salesforce-signs-definitive-agreement-to-acquire-braze",
-      "relevance": "Directly affects our SFDC + Braze stack: watch for roadmap, pricing, contract and integration changes, and plan how existing SFDC–Braze data flows may evolve."
-    },
-    {
-      "title": "Salesforce reports Q3 FY27 revenue of ~$11.6B; AI bookings up 180%",
+      "title": "Salesforce opens personal-agent access for Claude, ChatGPT and Copilot; existing agents must register by March 8, 2027",
       "source": "Salesforce Newsroom",
       "published_date": "December 2, 2026",
-      "summary": "Revenue rose about 13% year over year and cRPO grew 14% to $33.6B; full-year guidance was raised to $46.25–46.4B, though a softer Q4 outlook pushed the stock down. Management said AI product bookings grew 180%, weekly calls to Salesforce MCP servers grew more than 6x quarter on quarter, and it announced new per-action pricing for external agents.",
-      "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/",
-      "relevance": "Per-action agent pricing and MCP growth could affect how Charles & Keith licenses Agentforce and connects external AI tools to SFDC."
-    },
-    {
-      "title": "Salesforce: AI agents influenced $77.5B of record $352B Cyber Week sales",
-      "source": "Salesforce Newsroom",
-      "published_date": "December 3, 2026",
-      "summary": "Salesforce calls 2026 the first agentic holiday season: global online Cyber Week sales reached about $352.4B (up 4.7%), with AI and agents influencing $77.5B. It says one in three retailers now run AI shopper agents on their sites, and shoppers who used a brand's agent spent 54% more.",
-      "url": "https://salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026",
-      "relevance": "Useful retail benchmark for planning AI shopping-assistant and personalisation initiatives (vendor-sourced figures; treat as directional)."
-    },
-    {
-      "title": "Braze release: 'Recently Viewed Products' now generally available",
-      "source": "Braze Docs",
-      "published_date": "December 10, 2026",
-      "summary": "Braze now stores the last 10 product variants a user viewed (from ecommerce.product_viewed events) on the user profile when the workspace has a catalog. The release also adds email notifications for scheduled user merges.",
-      "url": "https://www.braze.com/docs/releases/2026/12_10_26/",
-      "relevance": "Enables browse-abandonment and 'still thinking about it?' messages without custom attributes — check that our product_viewed events follow Braze's ecommerce schema."
-    },
-    {
-      "title": "Amplitude Q3 2026: ARR $431M, up 24%",
-      "source": "Amplitude Press",
-      "published_date": "November 4, 2026",
-      "summary": "Amplitude reported quarterly revenue of $110.6M (up 25%) and annual recurring revenue of $431M (up 24%), and guided full-year 2026 revenue to $415.8–418.2M. It presented at the UBS and Raymond James investor conferences in early December.",
-      "url": "https://amplitude.com/press/third-quarter-2026-financial-results",
-      "relevance": "Steady growth signals continued investment in Amplitude's AI analytics and MCP features that our team uses."
+      "summary": "From December 8, users on eligible editions can connect MCP-capable agents such as Claude, ChatGPT and Microsoft Copilot to Salesforce under their own identity, with a monthly allowance of roughly 200 to 12,500 included actions per user depending on edition. Every agent must now register with its own identity, and personal agents already in use must be registered by March 8, 2027.",
+      "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+      "relevance": "Action item for SFDC admins: inventory any AI tools already connected to our org, register them before the March 2027 deadline, and track action usage against our edition's allowance."
     }
   ],
   "claude_news": [
     {
-      "title": "Claude Duet leaves research preview, waitlist removed",
-      "source": "Claude Changelog",
-      "published_date": "December 10, 2026",
-      "summary": "Claude Duet is now available without a waitlist on Pro, Max, Ultra and Team plans in more than 150 countries, on iOS, Android, Mac and web. The EEA, UK and Switzerland are not yet supported, and Enterprise customers can request a private beta through sales.",
-      "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
-      "relevance": "If our team is on a Team plan, Duet may become available soon; check admin settings and internal policy before rollout."
+      "title": "Anthropic survives first big post-IPO lockup expiry; Nasdaq-100 entry next",
+      "source": "The Motley Fool",
+      "published_date": "December 15, 2026",
+      "summary": "Up to 303 million Anthropic shares became eligible for sale on December 15, the first major insider release since the company's November IPO. Anthropic is scheduled to join the Nasdaq-100 before the market opens on December 21.",
+      "url": "https://www.fool.com/investing/2026/12/15/anthropic-survived-its-first-big-lockup-expiration-is-the-stock-a-buy-before-the-end-of-the-year/",
+      "relevance": "Anthropic's standing as a large listed company is a useful point for vendor-risk reviews when choosing Claude for business tools."
     },
     {
-      "title": "Async tools: agents keep working while they wait for tools",
-      "source": "Claude Blog",
-      "published_date": "December 9, 2026",
-      "summary": "Async tools are now generally available in the Messages API and in public beta in Claude Managed Agents, so Claude can do other work while a slow tool call runs. They work on Claude Opus 4.8 and newer models, and in Managed Agents are switched on per session.",
-      "url": "https://claude.com/blog/async-tools",
-      "relevance": "Relevant for integrations that call slow systems (e.g. SFDC or Braze APIs, data exports) — agents no longer sit idle waiting."
-    },
-    {
-      "title": "Interoperable Context consortium forms without Anthropic",
-      "source": "SiliconANGLE",
-      "published_date": "December 7, 2026",
-      "summary": "Nvidia, Microsoft, OpenAI and Notion launched a pledge to make AI agent context portable, reportedly building on standards Anthropic created, but Anthropic is not a member. The group invites others to join.",
-      "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
-      "relevance": "Watch whether Claude skills and connectors stay compatible with other vendors' agents."
+      "title": "Anthropic Economic Index: December 2026 data release",
+      "source": "Anthropic",
+      "published_date": "December 15, 2026",
+      "summary": "Claude usage is spreading across more kinds of tasks: the top 1% of tasks fell from about 32% of conversations in October 2024 to 26% in October 2026. The share of occupations with at least a quarter of their tasks seen in Claude conversations more than doubled to 10.5%, and income now explains 85% of usage differences between countries.",
+      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "relevance": "Useful evidence when making the case for AI adoption beyond coding, e.g. in CRM operations, reporting and project management."
     }
   ]
 }

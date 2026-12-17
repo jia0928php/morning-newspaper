@@ -75,6 +75,22 @@
       "summary": "Skydive lets the ChatGPT desktop app on macOS control the computer from spoken or typed instructions, starting with Pro subscribers outside the EEA, UK and Switzerland and Business Premium customers worldwide. OpenAI says it cut average task time on the OSWorld benchmark from about 11 minutes to about 2, and sensitive actions such as sending messages or deleting files need extra review.",
       "url": "https://techstartups.com/2026/12/14/openai-launches-skydive-letting-users-control-their-computers-with-voice-commands-via-chatgpt/",
       "relevance": "Computer-use agents can click through admin screens like SFDC or Braze for staff, so IT should set rules on which business apps and accounts they may operate before rollout."
+    },
+    {
+      "title": "Google makes Gemini's Mac computer-use agent free in four countries",
+      "source": "The Next Web",
+      "published_date": "December 16, 2026",
+      "summary": "Computer use in the Gemini app for Mac, which lets Gemini operate apps and websites on your behalf, is now free for personal accounts in the US, India, Japan and South Korea, a month after launching for paid plans. Sensitive actions still need an extra confirmation, and Europe is not included.",
+      "url": "https://thenextweb.com/news/google-gemini-mac-computer-use-free-four-countries",
+      "relevance": "With OpenAI's Skydive and Gemini both controlling desktops, staff may soon use AI agents on work laptops — worth setting a policy on which systems they may touch (e.g. SFDC, Braze consoles)."
+    },
+    {
+      "title": "US House passes CREATE AI Act to make the national AI research resource permanent",
+      "source": "FedScoop",
+      "published_date": "December 15, 2026",
+      "summary": "House lawmakers passed bipartisan legislation codifying the National Artificial Intelligence Research Resource (NAIRR) at the National Science Foundation, giving researchers wider access to computing power and datasets. A Senate companion bill was introduced in April and still needs to pass.",
+      "url": "https://fedscoop.com/house-passes-bill-codify-ai-research-resource-nairr/",
+      "relevance": "A signal of US AI policy direction; low direct impact on our systems, but useful context for vendor roadmaps and AI governance discussions."
     }
   ],
   "sfdc_news": [
@@ -85,6 +101,22 @@
       "summary": "Braze disclosed that Salesforce chose to withdraw and refile its Hart-Scott-Rodino premerger notification on or about December 16, which restarts the 30-day US antitrust waiting period. Braze's special shareholder meeting to vote on the $5.66B merger remains scheduled for January 12, 2027.",
       "url": "https://www.sec.gov/Archives/edgar/data/0001676238/000095010326019315/dp258665_8k.htm",
       "relevance": "The restarted review means the deal cannot close before mid-January at the earliest, so keep current Braze contracts and SFDC–Braze integration plans unchanged for now."
+    },
+    {
+      "title": "Braze Q3 FY27: revenue up 24% to $236.7M ahead of Salesforce deal",
+      "source": "Braze Investor Relations",
+      "published_date": "December 8, 2026",
+      "summary": "Braze reported quarterly revenue of $236.7 million, up 24% year over year, with subscription revenue of $214.1 million and free cash flow of $33.7 million, beating analyst estimates. The results come as shareholders prepare to vote on Salesforce's $5.7 billion acquisition on January 12, 2027.",
+      "url": "https://s25.q4cdn.com/307167611/files/doc_financials/2027/q3/Braze-Inc-Q3-27-Earnings-Release-FINAL.pdf",
+      "relevance": "Braze is growing strongly as a standalone business, so expect continued product investment through the acquisition period; no immediate change to our contract or integrations."
+    },
+    {
+      "title": "Salesforce details per-action pricing for enterprise AI agents using Flex Credits",
+      "source": "Futurum Group",
+      "published_date": "December 2026",
+      "summary": "Under Salesforce's new agent pricing, enterprise agents accessing Salesforce via MCP servers or APIs are billed in Flex Credits: about $0.01 for a standard action and $0.10 for a record update that triggers a Flow or Apex. Salesforce says metering has not started yet and pricing may change; enterprise and partner agents are targeted for February.",
+      "url": "https://futurumgroup.com/insights/salesforce-agent-pricing-meters-outside-ai/",
+      "relevance": "Any external AI or integration agent that writes to SFDC and fires Flows/Apex could become a metered cost — worth reviewing which automations an AI agent would trigger before February."
     }
   ],
   "claude_news": [
@@ -95,6 +127,22 @@
       "summary": "Anthropic updated its Usage Policy to prohibit using Claude to develop new attacks on widely used cryptography, with expanded safeguards live on Claude Opus 5.5, Fable 5.2 and Mythos 5.2 for all customers. The move followed a joint Anthropic–OpenAI statement about cryptographic weaknesses.",
       "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
       "relevance": "Normal security work (reviewing integrations, API keys, SSO) is unaffected, but security teams should know some deep cryptography requests may now be refused."
+    },
+    {
+      "title": "Anthropic report: 43,000 Claude agents now run alongside 5,300 employees",
+      "source": "The Next Web",
+      "published_date": "December 15, 2026",
+      "summary": "Anthropic's 'Evidence from Scaling Agents' report says about 43,000 internal Claude agents were running at once in October, roughly eight per employee, and 72% now work in teams of 10 or more. It also found adding more agents does not always speed up work, with human attention a likely bottleneck.",
+      "url": "https://thenextweb.com/news/anthropic-ai-agents-43000-outnumber-employees",
+      "relevance": "A preview of how 'teams of agents' may run IT work; the finding that human review becomes the bottleneck is a useful lesson for planning AI-assisted CRM operations (self-reported figures)."
+    },
+    {
+      "title": "Testers report Claude Code requests routed to unreleased 'Fable Next' model",
+      "source": "TestingCatalog",
+      "published_date": "December 16, 2026",
+      "summary": "Some Claude Code users say their requests appear to be served by an unreleased model called 'Fable Next', possibly a successor to Fable 5.2, which launched on November 9. Anthropic has not confirmed the model or commented on the reports.",
+      "url": "https://testingcatalog.com/testers-say-anthropic-is-routing-fable-5-2-to-fable-next",
+      "relevance": "Unconfirmed — but a sign a new Claude model may be close, which could change quality and cost for AI tools we use."
     }
   ]
 }

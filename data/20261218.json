@@ -1,0 +1,164 @@
+{
+  "date": "20261218",
+  "date_display": "December 18, 2026",
+  "japanese": {
+    "words": [
+      {
+        "word": "年賀状",
+        "reading": "ねんがじょう",
+        "romaji": "nengajō",
+        "meaning": "New Year's greeting card"
+      },
+      {
+        "word": "来年",
+        "reading": "らいねん",
+        "romaji": "rainen",
+        "meaning": "next year"
+      },
+      {
+        "word": "準備",
+        "reading": "じゅんび",
+        "romaji": "junbi",
+        "meaning": "preparation"
+      },
+      {
+        "word": "打ち合わせ",
+        "reading": "うちあわせ",
+        "romaji": "uchiawase",
+        "meaning": "(business) meeting / discussion"
+      },
+      {
+        "word": "毛布",
+        "reading": "もうふ",
+        "romaji": "mōfu",
+        "meaning": "blanket"
+      }
+    ],
+    "sentences": [
+      {
+        "japanese": "年賀状をもう書きましたか。",
+        "reading": "ねんがじょうをもうかきましたか。",
+        "romaji": "Nengajō wo mō kakimashita ka.",
+        "english": "Have you written your New Year's cards yet?"
+      },
+      {
+        "japanese": "来年もよろしくお願いします。",
+        "reading": "らいねんもよろしくおねがいします。",
+        "romaji": "Rainen mo yoroshiku onegaishimasu.",
+        "english": "I look forward to working with you again next year."
+      },
+      {
+        "japanese": "打ち合わせの準備はできています。",
+        "reading": "うちあわせのじゅんびはできています。",
+        "romaji": "Uchiawase no junbi wa dekite imasu.",
+        "english": "Everything is ready for the meeting."
+      },
+      {
+        "japanese": "寒い夜は毛布を使います。",
+        "reading": "さむいよるはもうふをつかいます。",
+        "romaji": "Samui yoru wa mōfu wo tsukaimasu.",
+        "english": "I use a blanket on cold nights."
+      },
+      {
+        "japanese": "今日もお疲れ様でした。",
+        "reading": "きょうもおつかれさまでした。",
+        "romaji": "Kyō mo otsukaresama deshita.",
+        "english": "Thank you for your hard work today."
+      }
+    ]
+  },
+  "ai_news": [
+    {
+      "title": "Google unveils Gemini Titanium, a cybersecurity model that found 100+ critical vulnerabilities in 48 hours",
+      "source": "9to5Google",
+      "published_date": "December 16, 2026",
+      "summary": "Google says Gemini Titanium, a specialised security model, helped five researchers find more than 100 previously unknown critical vulnerabilities in 48 hours. Google has no current plans to offer it as a mainstream Gemini model.",
+      "url": "https://9to5google.com/2026/12/16/gemini-titanium",
+      "relevance": "AI is speeding up how fast software flaws get found, both by defenders and by attackers, so patching vendor apps and integrations quickly matters more."
+    },
+    {
+      "title": "Google launches Gemini Live 1 and Live Duplex 1 real-time voice models",
+      "source": "Google Blog",
+      "published_date": "December 16, 2026",
+      "summary": "Google released two real-time voice models; Gemini Live Duplex 1 can see, listen and speak at the same time, for more natural conversations. Both are available to developers through Google AI Studio and the Gemini API.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+      "relevance": "More natural voice AI makes phone or in-app voice customer service agents more realistic for retail customer service teams."
+    },
+    {
+      "title": "Meta's Muse agent can now create images and videos",
+      "source": "TechCrunch",
+      "published_date": "December 16, 2026",
+      "summary": "Meta launched Muse Image 2 and Muse Video 2, letting its Muse assistant create and edit images and short videos. Mark Zuckerberg announced the update, built by Meta Superintelligence Labs, just ahead of the holidays.",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
+      "relevance": "Cheap AI image and video tools on Meta platforms will flood social feeds, so brand content and paid social will compete with more AI-made creative."
+    },
+    {
+      "title": "State attorneys general say existing laws already cover frontier AI harms",
+      "source": "TechCrunch",
+      "published_date": "December 16, 2026",
+      "summary": "A bipartisan group of US state attorneys general sued several frontier AI developers, arguing that negligence and public nuisance laws already apply without new legislation. The suit asks courts to pause training and release of high-risk AI until companies can verify safety independently.",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
+      "relevance": "Legal pressure on AI vendors could affect model availability and roadmaps; keep vendor lock-in low by building integrations that can switch models."
+    }
+  ],
+  "sfdc_news": [
+    {
+      "title": "Braze release adds AI agent credits and a free-invocation allotment meter",
+      "source": "Braze Docs",
+      "published_date": "December 10, 2026",
+      "summary": "Braze agents now draw on a free invocation allotment shared across all companies and workspaces on a contract, shown on a new meter on the Agents page; once it runs out, invocations use credits until it resets. The same release ships Swift SDK 20.0.0, which adds tvOS support for some in-app messages and changes SDK logging.",
+      "url": "https://www.braze.com/docs/releases/2026/12_10_26/",
+      "relevance": "If marketing uses Braze AI agents, someone should watch the allotment meter so usage doesn't turn into unexpected credit spend; mobile teams should review the SDK change before upgrading."
+    },
+    {
+      "title": "Salesforce reportedly in talks to buy AI-agent security startup Noma for up to $1.7B (unconfirmed)",
+      "source": "The Next Web",
+      "published_date": "December 10, 2026",
+      "summary": "Calcalist (CTech) reports Salesforce is negotiating to acquire Israeli startup Noma Security, which helps companies find and secure AI agents and control their data access, for about $1.6–1.7 billion. Neither company has commented and no deal has been announced.",
+      "url": "https://thenextweb.com/news/salesforce-noma-security-talks-1-7bn-ai-agents",
+      "relevance": "Signals Salesforce will add more security and governance controls for AI agents, which fits its new agent registration rules."
+    },
+    {
+      "title": "Amplitude at UBS conference: enterprise push and AI tools driving growth",
+      "source": "Investing.com",
+      "published_date": "December 1, 2026",
+      "summary": "CFO Andrew Casey said Amplitude's shift toward enterprise customers, a more unified platform and new AI tools are helping offset a tough market. Amplitude also presented at the Raymond James TMT & Consumer Conference on December 8.",
+      "url": "https://www.investing.com/news/transcripts/amplitude-at-ubs-tech-conference-enterprise-push-fuels-growth-93CH-5060056",
+      "relevance": "Amplitude's continued focus on enterprise and AI suggests more bundled features (and possibly packaging changes) at our next renewal."
+    }
+  ],
+  "claude_news": [
+    {
+      "title": "Claude Platform: Rust SDK enters public beta; API tracing now covers advisor tool calls",
+      "source": "Claude Platform Docs",
+      "published_date": "December 16, 2026",
+      "summary": "Anthropic launched an official Rust SDK for the Claude API in public beta. API tracing now also records the advisor tool's calls to its model, with a separate span for each call.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "relevance": "Better tracing makes it easier to audit and troubleshoot Claude-powered integrations, e.g. ones that touch SFDC or Braze data."
+    },
+    {
+      "title": "Claude Enterprise brings chat and Cowork together in one experience",
+      "source": "Claude",
+      "published_date": "December 15, 2026",
+      "summary": "Anthropic merged Claude chat and Cowork into a single experience for Claude Enterprise. It is also available to organisations using customer-managed encryption keys or a HIPAA-ready configuration.",
+      "url": "https://claude.com/resources/articles/unified-claude-enterprise",
+      "relevance": "Fewer separate tools to roll out and train on if the company adopts Claude Enterprise; check admin settings and policies before the change reaches users."
+    },
+    {
+      "title": "Anthropic says 'catastrophic' AI risks have grown since its last assessment",
+      "source": "Al Jazeera",
+      "published_date": "December 11, 2026",
+      "summary": "Anthropic raised its assessment of risk from automated AI research and development from 'low' to 'uncertain', citing an unreleased internal model. The update is part of its regular risk reporting on frontier models.",
+      "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
+      "relevance": "Expect tighter safety controls and usage rules from AI vendors, which may affect what automated workflows are allowed."
+    },
+    {
+      "title": "AWS makes Anthropic's Claude available on-premises for the first time",
+      "source": "TechCrunch",
+      "published_date": "December 2, 2026",
+      "summary": "AWS and Anthropic said enterprise customers will be able to run Claude in their own data centres through AWS AI Factories and Amazon Bedrock. They also introduced Claude Managed Agents for Amazon Bedrock.",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "relevance": "Gives companies with strict data-residency needs another way to use Claude, worth knowing for customer-data use cases under Singapore's PDPA."
+    }
+  ]
+}

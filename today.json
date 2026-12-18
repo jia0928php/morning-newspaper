@@ -1,164 +1,156 @@
 {
-  "date": "20261218",
-  "date_display": "December 18, 2026",
+  "date": "20261219",
+  "date_display": "December 19, 2026",
   "japanese": {
     "words": [
       {
-        "word": "年賀状",
-        "reading": "ねんがじょう",
-        "romaji": "nengajō",
-        "meaning": "New Year's greeting card"
+        "word": "買い物",
+        "reading": "かいもの",
+        "romaji": "kaimono",
+        "meaning": "shopping"
       },
       {
-        "word": "来年",
-        "reading": "らいねん",
-        "romaji": "rainen",
-        "meaning": "next year"
+        "word": "贈り物",
+        "reading": "おくりもの",
+        "romaji": "okurimono",
+        "meaning": "gift / present"
       },
       {
-        "word": "準備",
-        "reading": "じゅんび",
-        "romaji": "junbi",
-        "meaning": "preparation"
+        "word": "割引",
+        "reading": "わりびき",
+        "romaji": "waribiki",
+        "meaning": "discount"
       },
       {
-        "word": "打ち合わせ",
-        "reading": "うちあわせ",
-        "romaji": "uchiawase",
-        "meaning": "(business) meeting / discussion"
+        "word": "会計",
+        "reading": "かいけい",
+        "romaji": "kaikei",
+        "meaning": "bill / checkout"
       },
       {
-        "word": "毛布",
-        "reading": "もうふ",
-        "romaji": "mōfu",
-        "meaning": "blanket"
+        "word": "混雑",
+        "reading": "こんざつ",
+        "romaji": "konzatsu",
+        "meaning": "crowded / congestion"
       }
     ],
     "sentences": [
       {
-        "japanese": "年賀状をもう書きましたか。",
-        "reading": "ねんがじょうをもうかきましたか。",
-        "romaji": "Nengajō wo mō kakimashita ka.",
-        "english": "Have you written your New Year's cards yet?"
+        "japanese": "週末に買い物に行きます。",
+        "reading": "しゅうまつにかいものにいきます。",
+        "romaji": "Shūmatsu ni kaimono ni ikimasu.",
+        "english": "I'm going shopping this weekend."
       },
       {
-        "japanese": "来年もよろしくお願いします。",
-        "reading": "らいねんもよろしくおねがいします。",
-        "romaji": "Rainen mo yoroshiku onegaishimasu.",
-        "english": "I look forward to working with you again next year."
+        "japanese": "これは友達への贈り物です。",
+        "reading": "これはともだちへのおくりものです。",
+        "romaji": "Kore wa tomodachi e no okurimono desu.",
+        "english": "This is a gift for a friend."
       },
       {
-        "japanese": "打ち合わせの準備はできています。",
-        "reading": "うちあわせのじゅんびはできています。",
-        "romaji": "Uchiawase no junbi wa dekite imasu.",
-        "english": "Everything is ready for the meeting."
+        "japanese": "この商品は二割引です。",
+        "reading": "このしょうひんはにわりびきです。",
+        "romaji": "Kono shōhin wa niwaribiki desu.",
+        "english": "This item is 20% off."
       },
       {
-        "japanese": "寒い夜は毛布を使います。",
-        "reading": "さむいよるはもうふをつかいます。",
-        "romaji": "Samui yoru wa mōfu wo tsukaimasu.",
-        "english": "I use a blanket on cold nights."
+        "japanese": "お会計をお願いします。",
+        "reading": "おかいけいをおねがいします。",
+        "romaji": "Okaikei wo onegaishimasu.",
+        "english": "The bill, please."
       },
       {
-        "japanese": "今日もお疲れ様でした。",
-        "reading": "きょうもおつかれさまでした。",
-        "romaji": "Kyō mo otsukaresama deshita.",
-        "english": "Thank you for your hard work today."
+        "japanese": "年末のお店はとても混雑しています。",
+        "reading": "ねんまつのおみせはとてもこんざつしています。",
+        "romaji": "Nenmatsu no omise wa totemo konzatsu shite imasu.",
+        "english": "Shops are very crowded at the end of the year."
       }
     ]
   },
   "ai_news": [
     {
-      "title": "Google unveils Gemini Titanium, a cybersecurity model that found 100+ critical vulnerabilities in 48 hours",
-      "source": "9to5Google",
-      "published_date": "December 16, 2026",
-      "summary": "Google says Gemini Titanium, a specialised security model, helped five researchers find more than 100 previously unknown critical vulnerabilities in 48 hours. Google has no current plans to offer it as a mainstream Gemini model.",
-      "url": "https://9to5google.com/2026/12/16/gemini-titanium",
-      "relevance": "AI is speeding up how fast software flaws get found, both by defenders and by attackers, so patching vendor apps and integrations quickly matters more."
+      "title": "Google launches Gemini Helium, a faster, cheaper small model for high-volume agents",
+      "source": "VentureBeat",
+      "published_date": "December 18, 2026",
+      "summary": "Gemini Helium is a small, fast multimodal model aimed at high-volume and parallel-agent workloads, generally available in the Gemini API, Google AI Studio and Antigravity with a free tier and paid pricing of $1.50/$7.50 per million tokens. Google says it matches its Hydrogen model's top intelligence score while using over 40% fewer output tokens.",
+      "url": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second",
+      "relevance": "Cheaper, faster models lower the cost of high-volume jobs such as tagging products, summarising customer feedback or classifying service cases."
     },
     {
-      "title": "Google launches Gemini Live 1 and Live Duplex 1 real-time voice models",
-      "source": "Google Blog",
-      "published_date": "December 16, 2026",
-      "summary": "Google released two real-time voice models; Gemini Live Duplex 1 can see, listen and speak at the same time, for more natural conversations. Both are available to developers through Google AI Studio and the Gemini API.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
-      "relevance": "More natural voice AI makes phone or in-app voice customer service agents more realistic for retail customer service teams."
+      "title": "Google agrees to pay $1B in FTC settlement over AI in schools",
+      "source": "AP via News Tribune",
+      "published_date": "December 17, 2026",
+      "summary": "Google agreed to pay $1 billion to settle FTC claims, and will let K-12 administrators choose a search version without AI Overviews or AI Mode. Gemini will be off by default for schools.",
+      "url": "https://www.newstribune.com/news/2026/dec/17/google-agrees-to-pay-1b-in-ftc-settlement-over-ai/",
+      "relevance": "Regulators are pushing for 'AI off by default' controls; expect more admin opt-out settings in vendor tools and plan who in IT owns those switches."
     },
     {
-      "title": "Meta's Muse agent can now create images and videos",
-      "source": "TechCrunch",
+      "title": "OpenAI's latest funding round remains unfilled as investors favour Anthropic",
+      "source": "Fortune",
       "published_date": "December 16, 2026",
-      "summary": "Meta launched Muse Image 2 and Muse Video 2, letting its Muse assistant create and edit images and short videos. Mark Zuckerberg announced the update, built by Meta Superintelligence Labs, just ahead of the holidays.",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
-      "relevance": "Cheap AI image and video tools on Meta platforms will flood social feeds, so brand content and paid social will compete with more AI-made creative."
-    },
-    {
-      "title": "State attorneys general say existing laws already cover frontier AI harms",
-      "source": "TechCrunch",
-      "published_date": "December 16, 2026",
-      "summary": "A bipartisan group of US state attorneys general sued several frontier AI developers, arguing that negligence and public nuisance laws already apply without new legislation. The suit asks courts to pause training and release of high-risk AI until companies can verify safety independently.",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
-      "relevance": "Legal pressure on AI vendors could affect model availability and roadmaps; keep vendor lock-in low by building integrations that can switch models."
+      "summary": "Fortune reports OpenAI has struggled to close its latest funding round, with some investors seeing newly listed Anthropic as a safer bet. A revenue shortfall, heavy cash burn and a poorly received model are cited as weighing on the raise.",
+      "url": "https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/",
+      "relevance": "Vendor financial health matters when picking an AI platform for long-term integrations; worth a line in vendor-risk reviews."
     }
   ],
   "sfdc_news": [
     {
-      "title": "Braze release adds AI agent credits and a free-invocation allotment meter",
-      "source": "Braze Docs",
-      "published_date": "December 10, 2026",
-      "summary": "Braze agents now draw on a free invocation allotment shared across all companies and workspaces on a contract, shown on a new meter on the Agents page; once it runs out, invocations use credits until it resets. The same release ships Swift SDK 20.0.0, which adds tvOS support for some in-app messages and changes SDK logging.",
-      "url": "https://www.braze.com/docs/releases/2026/12_10_26/",
-      "relevance": "If marketing uses Braze AI agents, someone should watch the allotment meter so usage doesn't turn into unexpected credit spend; mobile teams should review the SDK change before upgrading."
+      "title": "SharkNinja pilots live video and voice setup help on Agentforce",
+      "source": "Salesforce Newsroom",
+      "published_date": "December 14, 2026",
+      "summary": "Salesforce and SharkNinja launched 'Glimpse', a limited US pilot where AutoBarista customers point their phone camera at the machine and get spoken, step-by-step setup guidance, powered by Gemini and Salesforce AI Research's Agentforce Video Harness. The camera only turns on after opt-in, and results such as fewer support calls have not been reported yet.",
+      "url": "https://www.salesforce.com/news/stories/sharkninja-agentforce-live-video-voice-guidance/",
+      "relevance": "A concrete retail example of visual customer support on Service Cloud/Agentforce, useful for ideas like product-care or fit guidance in our app."
     },
     {
-      "title": "Salesforce reportedly in talks to buy AI-agent security startup Noma for up to $1.7B (unconfirmed)",
-      "source": "The Next Web",
-      "published_date": "December 10, 2026",
-      "summary": "Calcalist (CTech) reports Salesforce is negotiating to acquire Israeli startup Noma Security, which helps companies find and secure AI agents and control their data access, for about $1.6–1.7 billion. Neither company has commented and no deal has been announced.",
-      "url": "https://thenextweb.com/news/salesforce-noma-security-talks-1-7bn-ai-agents",
-      "relevance": "Signals Salesforce will add more security and governance controls for AI agents, which fits its new agent registration rules."
+      "title": "Salesforce expands AIforce ecosystem with Legora, Lovable, Gamma, Replit and Vercel",
+      "source": "Salesforce Newsroom",
+      "published_date": "December 3, 2026",
+      "summary": "Salesforce added partnerships with AI-native companies including Legora, Lovable, Gamma, Replit and Vercel to its AIforce ecosystem, so their apps can work with Salesforce data and agents. It follows similar tie-ups with Anthropic (Claudeforce) and OpenAI.",
+      "url": "https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/",
+      "relevance": "More third-party AI tools will be able to read and write SFDC data, so access reviews and agent registration become more important."
     },
     {
-      "title": "Amplitude at UBS conference: enterprise push and AI tools driving growth",
-      "source": "Investing.com",
-      "published_date": "December 1, 2026",
-      "summary": "CFO Andrew Casey said Amplitude's shift toward enterprise customers, a more unified platform and new AI tools are helping offset a tough market. Amplitude also presented at the Raymond James TMT & Consumer Conference on December 8.",
-      "url": "https://www.investing.com/news/transcripts/amplitude-at-ubs-tech-conference-enterprise-push-fuels-growth-93CH-5060056",
-      "relevance": "Amplitude's continued focus on enterprise and AI suggests more bundled features (and possibly packaging changes) at our next renewal."
+      "title": "Salesforce and OpenAI launch ChatGPTforce, bringing Salesforce into ChatGPT",
+      "source": "Salesforce Newsroom",
+      "published_date": "December 2, 2026",
+      "summary": "Salesforce and OpenAI expanded their partnership so users can work with Salesforce CRM data and actions directly inside ChatGPT. It mirrors the Claudeforce partnership with Anthropic announced in August.",
+      "url": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/",
+      "relevance": "Staff may soon reach SFDC from ChatGPT as well as Claude; decide which AI front-ends are approved and how their access is governed."
     }
   ],
   "claude_news": [
     {
-      "title": "Claude Platform: Rust SDK enters public beta; API tracing now covers advisor tool calls",
+      "title": "Anthropic publishes hundreds of Claude-generated biology hypotheses and up to $100M in grants to test them",
+      "source": "Yahoo News",
+      "published_date": "December 18, 2026",
+      "summary": "Anthropic released 'Claude Conjectures', an open catalogue of possible biological discoveries produced by Claude, and set aside up to $100 million in grants for scientists to test them. Its own lab tests have found preliminary support for four of the findings so far.",
+      "url": "https://www.yahoo.com/news/science/articles/anthropic-unveils-hundreds-potential-biological-031749890.html",
+      "relevance": "Shows AI moving from answering questions to proposing ideas for experts to verify, a model that also fits business analysis work."
+    },
+    {
+      "title": "Anthropic set to join the Nasdaq-100; shares hit a record",
+      "source": "CNBC",
+      "published_date": "December 18, 2026",
+      "summary": "CNBC reports Anthropic was expected to be named to the Nasdaq-100 after Friday's close, with an index weight of about 2.4%, taking effect before Monday's open on December 21. Shares jumped to a record high on the news.",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+      "relevance": "Confirms Anthropic's position as a major listed vendor, useful context for procurement and vendor-risk reviews."
+    },
+    {
+      "title": "Claude Platform adds 'Sign in with Claude' (beta)",
       "source": "Claude Platform Docs",
       "published_date": "December 16, 2026",
-      "summary": "Anthropic launched an official Rust SDK for the Claude API in public beta. API tracing now also records the advisor tool's calls to its model, with a separate span for each call.",
+      "summary": "Users can now sign up for or sign in to supported connectors, apps and websites with their Claude account, in beta. Developers set it up through the Claude Console.",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "relevance": "Better tracing makes it easier to audit and troubleshoot Claude-powered integrations, e.g. ones that touch SFDC or Braze data."
+      "relevance": "Could simplify access to Claude-connected tools, but IT should check how it fits the company's SSO and account policies before staff use it."
     },
     {
-      "title": "Claude Enterprise brings chat and Cowork together in one experience",
-      "source": "Claude",
-      "published_date": "December 15, 2026",
-      "summary": "Anthropic merged Claude chat and Cowork into a single experience for Claude Enterprise. It is also available to organisations using customer-managed encryption keys or a HIPAA-ready configuration.",
-      "url": "https://claude.com/resources/articles/unified-claude-enterprise",
-      "relevance": "Fewer separate tools to roll out and train on if the company adopts Claude Enterprise; check admin settings and policies before the change reaches users."
-    },
-    {
-      "title": "Anthropic says 'catastrophic' AI risks have grown since its last assessment",
-      "source": "Al Jazeera",
-      "published_date": "December 11, 2026",
-      "summary": "Anthropic raised its assessment of risk from automated AI research and development from 'low' to 'uncertain', citing an unreleased internal model. The update is part of its regular risk reporting on frontier models.",
-      "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
-      "relevance": "Expect tighter safety controls and usage rules from AI vendors, which may affect what automated workflows are allowed."
-    },
-    {
-      "title": "AWS makes Anthropic's Claude available on-premises for the first time",
-      "source": "TechCrunch",
-      "published_date": "December 2, 2026",
-      "summary": "AWS and Anthropic said enterprise customers will be able to run Claude in their own data centres through AWS AI Factories and Amazon Bedrock. They also introduced Claude Managed Agents for Amazon Bedrock.",
-      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-      "relevance": "Gives companies with strict data-residency needs another way to use Claude, worth knowing for customer-data use cases under Singapore's PDPA."
+      "title": "Anthropic launches reseller program for the Claude Partner Network, starting in Japan and Korea",
+      "source": "Channel Dive",
+      "published_date": "December 14, 2026",
+      "summary": "Anthropic introduced a reseller program for the Claude Partner Network with nine initial partners in Japan and Korea, including NEC, Samsung SDS and LG CNS. A company representative said North America is planned for next year.",
+      "url": "https://www.channeldive.com/news/anthropic-adds-resellers-to-claude-partner-network/885966/",
+      "relevance": "Signals Anthropic is building local sales and support channels in Asia, which could matter for regional procurement and support in Singapore."
     }
   ]
 }

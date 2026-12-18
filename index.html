@@ -12,7 +12,7 @@
   <title>Morning Newspaper</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Noto+Serif+JP:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Noto+Serif+JP:wght@500;700&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet">
   <style>
     :root {
       --paper: #f6f2e9;
@@ -25,6 +25,7 @@
       --display: "Playfair Display", "Iowan Old Style", Georgia, serif;
       --text: "Source Serif 4", "Iowan Old Style", Georgia, serif;
       --jp: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
+      --ko: "AppleMyungjo", "Noto Serif KR", "Nanum Myeongjo", serif;
     }
     @media (prefers-color-scheme: dark) {
       :root {
@@ -194,6 +195,7 @@
       font-family: var(--display); font-weight: 700; font-size: 1.1rem; color: var(--accent); line-height: 1.5;
     }
     .jp-line { font-family: var(--jp); font-weight: 500; font-size: 1.2rem; line-height: 1.5; }
+    #korean .kanji, #korean .jp-line, #korean .reading { font-family: var(--ko); }
     .en-line { font-size: 0.98rem; margin-top: 4px; }
 
     .listen { margin-top: 2px; }
@@ -231,14 +233,16 @@
 <nav class="index" aria-label="Sections">
   <div class="index-inner">
     <a href="#japanese"    data-tab="japanese"    class="active" onclick="return showTab('japanese')">Japanese</a>
+    <a href="#korean"      data-tab="korean"      onclick="return showTab('korean')">Korean</a>
     <a href="#ai-news"     data-tab="ai-news"     onclick="return showTab('ai-news')">AI</a>
-    <a href="#sfdc-news"   data-tab="sfdc-news"   onclick="return showTab('sfdc-news')">Business Systems</a>
+    <a href="#sfdc-news"   data-tab="sfdc-news"   onclick="return showTab('sfdc-news')">Business</a>
     <a href="#claude-news" data-tab="claude-news" onclick="return showTab('claude-news')">Claude</a>
   </div>
 </nav>
 
 <main class="page">
   <section id="japanese"    class="section active"><p class="empty">Loading…</p></section>
+  <section id="korean"      class="section"><p class="empty">Loading…</p></section>
   <section id="ai-news"     class="section"><p class="empty">Loading…</p></section>
   <section id="sfdc-news"   class="section"><p class="empty">Loading…</p></section>
   <section id="claude-news" class="section"><p class="empty">Loading…</p></section>
@@ -260,10 +264,13 @@ function showTab(id) {
 }
 
 /* ── Audio (device's built-in voice) ── */
-let jaVoice = null;
+const voiceFor = {};   // e.g. { 'ja-JP': <voice>, 'ko-KR': <voice> }
 function pickVoice() {
   const voices = window.speechSynthesis.getVoices();
-  jaVoice = voices.find(v => v.lang === 'ja-JP') || voices.find(v => v.lang && v.lang.startsWith('ja')) || null;
+  ['ja-JP', 'ko-KR'].forEach(lang => {
+    const base = lang.slice(0, 2);
+    voiceFor[lang] = voices.find(v => v.lang === lang) || voices.find(v => v.lang && v.lang.startsWith(base)) || null;
+  });
 }
 if ('speechSynthesis' in window) {
   pickVoice();
@@ -281,8 +288,9 @@ function speakText(btn) {
   document.querySelectorAll('.listen.speaking').forEach(b => b.classList.remove('speaking'));
 
   const utter = new SpeechSynthesisUtterance(btn.dataset.text);
-  utter.lang = 'ja-JP';
-  if (jaVoice) utter.voice = jaVoice;
+  const lang = btn.dataset.lang || 'ja-JP';
+  utter.lang = lang;
+  if (voiceFor[lang]) utter.voice = voiceFor[lang];
   utter.rate = 0.8;
   btn.classList.add('speaking');
   const done = () => btn.classList.remove('speaking');
@@ -291,8 +299,8 @@ function speakText(btn) {
   synth.speak(utter);
 }
 
-function listenBtn(text) {
-  return `<button class="icon-btn listen" data-text="${esc(text)}" onclick="speakText(this)" aria-label="Listen" title="Listen">${ICON_LISTEN}</button>`;
+function listenBtn(text, lang) {
+  return `<button class="icon-btn listen" data-text="${esc(text)}" data-lang="${lang || 'ja-JP'}" onclick="speakText(this)" aria-label="Listen" title="Listen">${ICON_LISTEN}</button>`;
 }
 
 /* ── Renderers ── */
@@ -332,6 +340,42 @@ function renderJapanese(data) {
           <div class="en-line">${esc(s.english)}</div>
         </div>
         ${listenBtn(s.japanese)}
+      </li>`;
+  });
+  el.innerHTML = html + '</ol>';
+}
+
+function renderKorean(data) {
+  const el = document.getElementById('korean');
+  const words = (data && data.words) || [];
+  const sentences = (data && data.sentences) || [];
+  let html = head('Section B', 'Korean Lesson');
+  if (!words.length && !sentences.length) {
+    el.innerHTML = html + '<p class="empty">No Korean lesson in today\'s edition.</p>';
+    return;
+  }
+  html += '<div class="sub">Vocabulary</div><ul class="vocab">';
+  words.forEach(w => {
+    html += `
+      <li>
+        <div class="kanji">${esc(w.word)}</div>
+        <div>
+          <div class="romaji">${esc(w.romanization)}</div>
+          <div class="meaning">${esc(w.meaning)}</div>
+        </div>
+        ${listenBtn(w.word, 'ko-KR')}
+      </li>`;
+  });
+  html += '</ul><div class="sub" style="margin-top:28px">Phrases</div><ol class="sentences">';
+  sentences.forEach(s => {
+    html += `
+      <li>
+        <div>
+          <div class="jp-line">${esc(s.korean)}</div>
+          <div class="romaji">${esc(s.romanization)}</div>
+          <div class="en-line">${esc(s.english)}</div>
+        </div>
+        ${listenBtn(s.korean, 'ko-KR')}
       </li>`;
   });
   el.innerHTML = html + '</ol>';
@@ -415,15 +459,16 @@ function refreshData() {
     .then(data => {
       setDateline(data);
       renderJapanese(data.japanese);
-      renderNews(data.ai_news,     'ai-news',     'Section B', 'Artificial Intelligence');
-      renderNews(data.sfdc_news,   'sfdc-news',   'Section C', 'Salesforce, Braze &amp; Amplitude');
-      renderNews(data.claude_news, 'claude-news', 'Section D', 'Claude &amp; Anthropic');
+      renderKorean(data.korean);
+      renderNews(data.ai_news,     'ai-news',     'Section C', 'Artificial Intelligence');
+      renderNews(data.sfdc_news,   'sfdc-news',   'Section D', 'Salesforce, Braze &amp; Amplitude');
+      renderNews(data.claude_news, 'claude-news', 'Section E', 'Claude &amp; Anthropic');
       document.getElementById('footer').textContent =
         'Sources linked in each story · Updated ' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
     })
     .catch(err => {
       console.error(err);
-      ['japanese','ai-news','sfdc-news','claude-news'].forEach(id => {
+      ['japanese','korean','ai-news','sfdc-news','claude-news'].forEach(id => {
         document.getElementById(id).innerHTML =
           '<p class="error-msg">Today\'s edition could not be loaded. Tap the refresh icon at the top to try again.</p>';
       });

@@ -67,6 +67,62 @@
       }
     ]
   },
+  "korean": {
+    "words": [
+      {
+        "word": "겨울",
+        "romanization": "gyeoul",
+        "meaning": "winter"
+      },
+      {
+        "word": "눈",
+        "romanization": "nun",
+        "meaning": "snow (also means \"eye\")"
+      },
+      {
+        "word": "연말",
+        "romanization": "yeonmal",
+        "meaning": "end of the year"
+      },
+      {
+        "word": "회의",
+        "romanization": "hoeui",
+        "meaning": "meeting"
+      },
+      {
+        "word": "감사합니다",
+        "romanization": "gamsahamnida",
+        "meaning": "thank you (polite)"
+      }
+    ],
+    "sentences": [
+      {
+        "korean": "안녕하세요. 만나서 반갑습니다.",
+        "romanization": "Annyeonghaseyo. Mannaseo bangapseumnida.",
+        "english": "Hello. Nice to meet you."
+      },
+      {
+        "korean": "오늘 날씨가 정말 추워요.",
+        "romanization": "Oneul nalssiga jeongmal chuwoyo.",
+        "english": "The weather is really cold today."
+      },
+      {
+        "korean": "내일 오전에 회의가 있어요.",
+        "romanization": "Naeil ojeone hoeuiga isseoyo.",
+        "english": "I have a meeting tomorrow morning."
+      },
+      {
+        "korean": "커피 한 잔 주세요.",
+        "romanization": "Keopi han jan juseyo.",
+        "english": "One coffee, please."
+      },
+      {
+        "korean": "연말 잘 보내세요.",
+        "romanization": "Yeonmal jal bonaeseyo.",
+        "english": "Have a good end of the year."
+      }
+    ]
+  },
   "ai_news": [
     {
       "title": "Google unveils Gemini Titanium, a cybersecurity model that found 100+ critical vulnerabilities in 48 hours",

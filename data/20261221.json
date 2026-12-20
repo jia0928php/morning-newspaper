@@ -1,0 +1,148 @@
+{
+  "date": "20261221",
+  "date_display": "December 21, 2026",
+  "japanese": {
+    "words": [
+      {
+        "word": "月曜日",
+        "reading": "げつようび",
+        "romaji": "getsuyōbi",
+        "meaning": "Monday"
+      },
+      {
+        "word": "出張",
+        "reading": "しゅっちょう",
+        "romaji": "shutchō",
+        "meaning": "business trip"
+      },
+      {
+        "word": "連絡",
+        "reading": "れんらく",
+        "romaji": "renraku",
+        "meaning": "contact / getting in touch"
+      },
+      {
+        "word": "遅刻",
+        "reading": "ちこく",
+        "romaji": "chikoku",
+        "meaning": "being late"
+      },
+      {
+        "word": "電車",
+        "reading": "でんしゃ",
+        "romaji": "densha",
+        "meaning": "train"
+      }
+    ],
+    "sentences": [
+      {
+        "japanese": "月曜日の朝は忙しいです。",
+        "reading": "げつようびのあさはいそがしいです。",
+        "romaji": "Getsuyōbi no asa wa isogashii desu.",
+        "english": "Monday mornings are busy."
+      },
+      {
+        "japanese": "来週、大阪へ出張します。",
+        "reading": "らいしゅう、おおさかへしゅっちょうします。",
+        "romaji": "Raishū, Ōsaka e shutchō shimasu.",
+        "english": "I'm going on a business trip to Osaka next week."
+      },
+      {
+        "japanese": "後で連絡します。",
+        "reading": "あとでれんらくします。",
+        "romaji": "Ato de renraku shimasu.",
+        "english": "I'll get in touch with you later."
+      },
+      {
+        "japanese": "電車が遅れて、遅刻しました。",
+        "reading": "でんしゃがおくれて、ちこくしました。",
+        "romaji": "Densha ga okurete, chikoku shimashita.",
+        "english": "The train was delayed, so I was late."
+      },
+      {
+        "japanese": "今週もよろしくお願いします。",
+        "reading": "こんしゅうもよろしくおねがいします。",
+        "romaji": "Konshū mo yoroshiku onegaishimasu.",
+        "english": "I look forward to working with you again this week."
+      }
+    ]
+  },
+  "ai_news": [
+    {
+      "title": "AI shopping agents pose a structural threat to Naver and Kakao",
+      "source": "The Korea Times",
+      "published_date": "December 17, 2026",
+      "summary": "The Korea Times reports that AI agents are changing how South Korean consumers search for and buy products, challenging the search-advertising and commerce models of platforms like Naver and Kakao. Naver says it is too early to discuss ads inside its AI answers, while Kakao's CEO says AI could create new ad demand.",
+      "url": "https://www.koreatimes.co.kr/path/A2026121717060001822",
+      "relevance": "If shoppers increasingly ask AI agents what to buy, brands need product data and content that AI assistants can find and trust, not just search ads."
+    },
+    {
+      "title": "Microsoft and Amazon join the White House's voluntary AI safety accord",
+      "source": "CNBC",
+      "published_date": "December 17, 2026",
+      "summary": "President Trump said Microsoft and Amazon will sign the voluntary White House AI accord, which asks frontier AI developers to set up internal safety teams, use independent auditors and accept board oversight. Original signatories include Google, Anthropic, OpenAI, Meta and Nvidia; the accord has no binding requirements.",
+      "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+      "relevance": "All major AI vendors we might use now sit under the same voluntary safety commitments, a helpful baseline for vendor-risk assessments."
+    },
+    {
+      "title": "OpenAI meets bank resistance to expanding its credit line before IPO",
+      "source": "Reuters via The Gleaner",
+      "published_date": "December 17, 2026",
+      "summary": "Reuters reports some banks are hesitant to enlarge OpenAI's revolving credit facility ahead of a planned IPO, over concerns about how long it will take to become profitable. Separately, The Information reports (unconfirmed) that OpenAI has struggled to close about $18 billion of financing tied to its Broadcom custom-chip deal.",
+      "url": "https://jamaica-gleaner.com/article/business/20261217/openai-faces-resistance-banks-bid-additional-credit-sources-say",
+      "relevance": "AI vendors' finances are under scrutiny; avoid deep lock-in to any single model provider in core integrations."
+    }
+  ],
+  "sfdc_news": [
+    {
+      "title": "Google Cloud and Salesforce launch Geminiforce, bringing Salesforce into Gemini",
+      "source": "Salesforce Newsroom",
+      "published_date": "December 9, 2026",
+      "summary": "The expanded partnership connects Salesforce, Slack and Tableau to the Gemini agent; the Salesforce in Gemini plugin (beta) lets sellers create customer briefs, pitch decks and meeting follow-ups from live CRM data inside Google apps. Employees must approve any change before it is saved to Salesforce.",
+      "url": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
+      "relevance": "Salesforce now connects to Claude, ChatGPT and Gemini; IT should decide which AI front-ends are approved for CRM access and keep one governance model across them."
+    },
+    {
+      "title": "Amplitude at Raymond James conference: mid-20s ARR growth, AI products Wave and Agent Analytics",
+      "source": "Investing.com",
+      "published_date": "December 8, 2026",
+      "summary": "CFO Andrew Casey described mid-20s percent ARR growth, record profitability and positive free cash flow. He said new AI products, especially the Wave product agent and Agent Analytics, are drawing early customer interest and could add to growth in 2027.",
+      "url": "https://ca.investing.com/news/stock-market-news/amplitude-at-raymond-james-conference-growth-ai-and-margins-93CH-5002775",
+      "relevance": "Wave and Agent Analytics may come up at our next Amplitude review; worth asking for a demo to see if they fit our product-analytics needs."
+    },
+    {
+      "title": "Amplitude appoints Statsig founder Vijaye Raji to its board",
+      "source": "Amplitude Investor Relations",
+      "published_date": "December 8, 2026",
+      "summary": "Amplitude added Vijaye Raji, founder of experimentation platform Statsig, to its Board of Directors. The appointment brings experimentation and feature-flag experience to the board as Amplitude pushes its AI and experimentation products.",
+      "url": "https://investors.amplitude.com/investor-relations/",
+      "relevance": "Signals continued investment in Amplitude Experiment and feature flags, relevant if we plan A/B testing on web and app."
+    }
+  ],
+  "claude_news": [
+    {
+      "title": "Claude Sheets and Claude Whiteboards are now generally available",
+      "source": "Claude Changelog",
+      "published_date": "December 17, 2026",
+      "summary": "Claude Sheets is out of beta and rolling out on all plans, including Free, with connector-filled sheets, scenario sliders, pivot tables and larger sheets. Claude Whiteboards is also generally available on all plans; on Enterprise, Sheets, Whiteboards and Motion turn on by default on 6 January for organisations that haven't chosen a setting.",
+      "url": "https://claude.com/changelog/claude-sheets-is-generally-available",
+      "relevance": "If the company is on Claude Enterprise, admins should decide before 6 January whether to keep these on, since they switch on by default."
+    },
+    {
+      "title": "Claude for Outlook generally available on all paid plans",
+      "source": "Claude Blog",
+      "published_date": "December 16, 2026",
+      "summary": "Claude for Outlook has left beta and joins the Excel, PowerPoint and Word add-ins as generally available on Pro, Max, Team and Enterprise plans. It needs an Exchange Online mailbox and drafts replies for the user to review rather than sending them.",
+      "url": "https://claude.com/blog/collaborate-with-claude-across-excel-powerpoint-word-and-outlook",
+      "relevance": "Useful for drafting stakeholder emails and summarising threads; check Microsoft 365 add-in policies and data settings before rolling out."
+    },
+    {
+      "title": "Anthropic's new limits on Claude AI research draw criticism from Jensen Huang and Elon Musk",
+      "source": "Axios",
+      "published_date": "December 20, 2026",
+      "summary": "Nvidia's Jensen Huang and Elon Musk criticised Anthropic's decision to block its next Opus model from helping with LLM pretraining research. Some developers launched a 'Declaude' cancellation campaign and an 'MIT + NO CLAUDE' licence, and Anthropic has not signalled it will reverse course.",
+      "url": "https://axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai",
+      "relevance": "Everyday business uses are not affected, but the debate shows AI vendors' usage policies can change and stir public reaction."
+    }
+  ]
+}

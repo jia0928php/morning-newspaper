@@ -1,148 +1,148 @@
 {
-  "date": "20261220",
-  "date_display": "December 20, 2026",
+  "date": "20261221",
+  "date_display": "December 21, 2026",
   "japanese": {
     "words": [
       {
-        "word": "日曜日",
-        "reading": "にちようび",
-        "romaji": "nichiyōbi",
-        "meaning": "Sunday"
+        "word": "月曜日",
+        "reading": "げつようび",
+        "romaji": "getsuyōbi",
+        "meaning": "Monday"
       },
       {
-        "word": "散歩",
-        "reading": "さんぽ",
-        "romaji": "sanpo",
-        "meaning": "a walk / stroll"
+        "word": "出張",
+        "reading": "しゅっちょう",
+        "romaji": "shutchō",
+        "meaning": "business trip"
       },
       {
-        "word": "家族",
-        "reading": "かぞく",
-        "romaji": "kazoku",
-        "meaning": "family"
+        "word": "連絡",
+        "reading": "れんらく",
+        "romaji": "renraku",
+        "meaning": "contact / getting in touch"
       },
       {
-        "word": "料理",
-        "reading": "りょうり",
-        "romaji": "ryōri",
-        "meaning": "cooking / dish"
+        "word": "遅刻",
+        "reading": "ちこく",
+        "romaji": "chikoku",
+        "meaning": "being late"
       },
       {
-        "word": "映画",
-        "reading": "えいが",
-        "romaji": "eiga",
-        "meaning": "movie"
+        "word": "電車",
+        "reading": "でんしゃ",
+        "romaji": "densha",
+        "meaning": "train"
       }
     ],
     "sentences": [
       {
-        "japanese": "日曜日は家族と過ごします。",
-        "reading": "にちようびはかぞくとすごします。",
-        "romaji": "Nichiyōbi wa kazoku to sugoshimasu.",
-        "english": "I spend Sundays with my family."
+        "japanese": "月曜日の朝は忙しいです。",
+        "reading": "げつようびのあさはいそがしいです。",
+        "romaji": "Getsuyōbi no asa wa isogashii desu.",
+        "english": "Monday mornings are busy."
       },
       {
-        "japanese": "公園を散歩しましょう。",
-        "reading": "こうえんをさんぽしましょう。",
-        "romaji": "Kōen wo sanpo shimashō.",
-        "english": "Let's take a walk in the park."
+        "japanese": "来週、大阪へ出張します。",
+        "reading": "らいしゅう、おおさかへしゅっちょうします。",
+        "romaji": "Raishū, Ōsaka e shutchō shimasu.",
+        "english": "I'm going on a business trip to Osaka next week."
       },
       {
-        "japanese": "母の料理はとてもおいしいです。",
-        "reading": "ははのりょうりはとてもおいしいです。",
-        "romaji": "Haha no ryōri wa totemo oishii desu.",
-        "english": "My mother's cooking is very delicious."
+        "japanese": "後で連絡します。",
+        "reading": "あとでれんらくします。",
+        "romaji": "Ato de renraku shimasu.",
+        "english": "I'll get in touch with you later."
       },
       {
-        "japanese": "今晩、映画を見に行きませんか。",
-        "reading": "こんばん、えいがをみにいきませんか。",
-        "romaji": "Konban, eiga wo mi ni ikimasen ka.",
-        "english": "Would you like to go see a movie tonight?"
+        "japanese": "電車が遅れて、遅刻しました。",
+        "reading": "でんしゃがおくれて、ちこくしました。",
+        "romaji": "Densha ga okurete, chikoku shimashita.",
+        "english": "The train was delayed, so I was late."
       },
       {
-        "japanese": "ゆっくり休んでください。",
-        "reading": "ゆっくりやすんでください。",
-        "romaji": "Yukkuri yasunde kudasai.",
-        "english": "Please get a good rest."
+        "japanese": "今週もよろしくお願いします。",
+        "reading": "こんしゅうもよろしくおねがいします。",
+        "romaji": "Konshū mo yoroshiku onegaishimasu.",
+        "english": "I look forward to working with you again this week."
       }
     ]
   },
   "ai_news": [
     {
-      "title": "OpenAI study: researchers often can't tell what their AI tools decided",
-      "source": "HuffPost",
-      "published_date": "December 18, 2026",
-      "summary": "An OpenAI study found its researchers correctly identified what their AI agents had decided in a coding session only about half the time, even on choices they rated most important. Research design decisions made by Codex rose 16-fold between April and November while Codex traffic rose eightfold, Reuters reported.",
-      "url": "https://www.huffpost.com/entry/openai-researchers-ai-tools-choices_n_6b260babe4b0b676eb4eddb7",
-      "relevance": "A reminder to keep clear logs and human review on any AI agent that changes CRM data or campaigns, so you can always explain what it did."
-    },
-    {
-      "title": "Meta opens Muse Realtime Voice model to developers at $0.02 per minute",
-      "source": "TestingCatalog",
+      "title": "AI shopping agents pose a structural threat to Naver and Kakao",
+      "source": "The Korea Times",
       "published_date": "December 17, 2026",
-      "summary": "Meta made the speech-to-speech model behind its Muse assistant available through the Meta Model API, LiveKit and Pipecat, priced at $0.02 per minute with reasoning billed separately. It supports more than 200 voices and 11 languages, with sessions capped at 60 minutes.",
-      "url": "https://www.testingcatalog.com/meta-releases-muse-realtime-voice-for-developers/",
-      "relevance": "Voice AI prices keep falling (Google, OpenAI and Meta now all offer real-time voice), making phone or in-app voice customer service cheaper to try."
+      "summary": "The Korea Times reports that AI agents are changing how South Korean consumers search for and buy products, challenging the search-advertising and commerce models of platforms like Naver and Kakao. Naver says it is too early to discuss ads inside its AI answers, while Kakao's CEO says AI could create new ad demand.",
+      "url": "https://www.koreatimes.co.kr/path/A2026121717060001822",
+      "relevance": "If shoppers increasingly ask AI agents what to buy, brands need product data and content that AI assistants can find and trust, not just search ads."
     },
     {
-      "title": "Microsoft Copilot passes 80 million weekly commercial users",
-      "source": "Bloomberg",
-      "published_date": "December 15, 2026",
-      "summary": "Bloomberg reports Copilot now has more than 80 million weekly commercial users, over double a year ago, a count that includes free users. Separately, The Information reports Microsoft stopped publishing paid Copilot seat numbers after growth slowed.",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/microsoft-s-ai-copilot-passes-80-million-active-weekly-users",
-      "relevance": "Copilot is becoming a default workplace AI; worth comparing its value against Claude or ChatGPT licences before renewals."
+      "title": "Microsoft and Amazon join the White House's voluntary AI safety accord",
+      "source": "CNBC",
+      "published_date": "December 17, 2026",
+      "summary": "President Trump said Microsoft and Amazon will sign the voluntary White House AI accord, which asks frontier AI developers to set up internal safety teams, use independent auditors and accept board oversight. Original signatories include Google, Anthropic, OpenAI, Meta and Nvidia; the accord has no binding requirements.",
+      "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+      "relevance": "All major AI vendors we might use now sit under the same voluntary safety commitments, a helpful baseline for vendor-risk assessments."
+    },
+    {
+      "title": "OpenAI meets bank resistance to expanding its credit line before IPO",
+      "source": "Reuters via The Gleaner",
+      "published_date": "December 17, 2026",
+      "summary": "Reuters reports some banks are hesitant to enlarge OpenAI's revolving credit facility ahead of a planned IPO, over concerns about how long it will take to become profitable. Separately, The Information reports (unconfirmed) that OpenAI has struggled to close about $18 billion of financing tied to its Broadcom custom-chip deal.",
+      "url": "https://jamaica-gleaner.com/article/business/20261217/openai-faces-resistance-banks-bid-additional-credit-sources-say",
+      "relevance": "AI vendors' finances are under scrutiny; avoid deep lock-in to any single model provider in core integrations."
     }
   ],
   "sfdc_news": [
     {
-      "title": "Salesforce in Claude is now generally available, expanding to marketing, revenue and commerce teams",
+      "title": "Google Cloud and Salesforce launch Geminiforce, bringing Salesforce into Gemini",
       "source": "Salesforce Newsroom",
-      "published_date": "December 15, 2026",
-      "summary": "Salesforce in Claude, with skills for sales, revenue, marketing and commerce, is now generally available on Claude Team and Enterprise plans. Users can work with their Salesforce data and actions directly inside Claude.",
-      "url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
-      "relevance": "Directly relevant to our SFDC org: if the company uses Claude Team/Enterprise, plan permissions, agent registration and a small pilot before opening it to users."
+      "published_date": "December 9, 2026",
+      "summary": "The expanded partnership connects Salesforce, Slack and Tableau to the Gemini agent; the Salesforce in Gemini plugin (beta) lets sellers create customer briefs, pitch decks and meeting follow-ups from live CRM data inside Google apps. Employees must approve any change before it is saved to Salesforce.",
+      "url": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
+      "relevance": "Salesforce now connects to Claude, ChatGPT and Gemini; IT should decide which AI front-ends are approved for CRM access and keep one governance model across them."
     },
     {
-      "title": "Braze adds AI 'Intelligent opt-out' for SMS and RCS",
-      "source": "Braze Docs",
-      "published_date": "December 10, 2026",
-      "summary": "Braze's December 10 release adds Intelligent opt-out for SMS and RCS subscription groups, using AI to detect when a reply means 'stop' even without a keyword such as STOP. The same release's Swift SDK 20.0.0 removes the deprecated BrazeKitCompat and BrazeUICompat libraries.",
-      "url": "https://www.braze.com/docs/releases/2026/12_10_26/",
-      "relevance": "Helps keep SMS consent compliant (important under Singapore's PDPA and DNC rules); mobile teams should check for the removed SDK libraries before upgrading."
+      "title": "Amplitude at Raymond James conference: mid-20s ARR growth, AI products Wave and Agent Analytics",
+      "source": "Investing.com",
+      "published_date": "December 8, 2026",
+      "summary": "CFO Andrew Casey described mid-20s percent ARR growth, record profitability and positive free cash flow. He said new AI products, especially the Wave product agent and Agent Analytics, are drawing early customer interest and could add to growth in 2027.",
+      "url": "https://ca.investing.com/news/stock-market-news/amplitude-at-raymond-james-conference-growth-ai-and-margins-93CH-5002775",
+      "relevance": "Wave and Agent Analytics may come up at our next Amplitude review; worth asking for a demo to see if they fit our product-analytics needs."
     },
     {
-      "title": "Salesforce shares down 24% in a month as AI fears hit software stocks",
-      "source": "TIKR",
-      "published_date": "December 15, 2026",
-      "summary": "Salesforce and ServiceNow both fell about 24% over the past month as investors priced in the risk that AI agents reduce the number of software seats customers buy. Salesforce's softer Q4 guidance on December 2 added to the pressure.",
-      "url": "https://www.tikr.com/blog/salesforce-sinks-24-in-a-month-servicenow-24-as-ai-fears-hit-software-time-to-sell-or-load-up",
-      "relevance": "Pressure on seat-based revenue explains Salesforce's push to agent and usage-based pricing; expect this in upcoming renewal talks."
+      "title": "Amplitude appoints Statsig founder Vijaye Raji to its board",
+      "source": "Amplitude Investor Relations",
+      "published_date": "December 8, 2026",
+      "summary": "Amplitude added Vijaye Raji, founder of experimentation platform Statsig, to its Board of Directors. The appointment brings experimentation and feature-flag experience to the board as Amplitude pushes its AI and experimentation products.",
+      "url": "https://investors.amplitude.com/investor-relations/",
+      "relevance": "Signals continued investment in Amplitude Experiment and feature flags, relevant if we plan A/B testing on web and app."
     }
   ],
   "claude_news": [
     {
-      "title": "Anthropic expands Claude safeguards on AI research",
-      "source": "Reuters via Investing.com",
-      "published_date": "December 18, 2026",
-      "summary": "Anthropic said its next Opus model will be blocked from helping with large language model pretraining research, and public models will be trained to improve more slowly at such work; it also delayed its next major pretraining run by at least six weeks. Ordinary coding and machine-learning work on non-LLM models, such as recommendation or fraud systems, is not targeted.",
-      "url": "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077",
-      "relevance": "Business uses like recommendation models, analytics and integrations are not affected, but it shows vendors may restrict some use cases over time."
+      "title": "Claude Sheets and Claude Whiteboards are now generally available",
+      "source": "Claude Changelog",
+      "published_date": "December 17, 2026",
+      "summary": "Claude Sheets is out of beta and rolling out on all plans, including Free, with connector-filled sheets, scenario sliders, pivot tables and larger sheets. Claude Whiteboards is also generally available on all plans; on Enterprise, Sheets, Whiteboards and Motion turn on by default on 6 January for organisations that haven't chosen a setting.",
+      "url": "https://claude.com/changelog/claude-sheets-is-generally-available",
+      "relevance": "If the company is on Claude Enterprise, admins should decide before 6 January whether to keep these on, since they switch on by default."
     },
     {
-      "title": "How T-Mobile uses Claude: feature delivery twice as fast in its T-Life app",
-      "source": "Claude",
-      "published_date": "December 17, 2026",
-      "summary": "Anthropic says T-Mobile now ships new T-Life app features twice as fast with Claude and has cut the time to find software issues by more than half with an internal tool called MIRA. T-Mobile still requires engineering review before AI-assisted changes reach customers.",
-      "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
-      "relevance": "A large consumer brand's example of using AI for app delivery with human review, a useful model for our e-commerce and app teams (vendor-reported figures)."
+      "title": "Claude for Outlook generally available on all paid plans",
+      "source": "Claude Blog",
+      "published_date": "December 16, 2026",
+      "summary": "Claude for Outlook has left beta and joins the Excel, PowerPoint and Word add-ins as generally available on Pro, Max, Team and Enterprise plans. It needs an Exchange Online mailbox and drafts replies for the user to review rather than sending them.",
+      "url": "https://claude.com/blog/collaborate-with-claude-across-excel-powerpoint-word-and-outlook",
+      "relevance": "Useful for drafting stakeholder emails and summarising threads; check Microsoft 365 add-in policies and data settings before rolling out."
     },
     {
-      "title": "Claude desktop adds 'Quick write' dictation in beta",
-      "source": "MACCUS",
-      "published_date": "December 17, 2026",
-      "summary": "Quick write, in beta in the Claude desktop app for Mac, Windows and Linux, lets users press a key and dictate text into almost any other app. Reports differ on which plans include it, so check Anthropic's help centre before relying on availability.",
-      "url": "https://maccus.fr/en/claude-quick-write/",
-      "relevance": "Could speed up writing emails, tickets and notes; check data and privacy settings before allowing it on work machines."
+      "title": "Anthropic's new limits on Claude AI research draw criticism from Jensen Huang and Elon Musk",
+      "source": "Axios",
+      "published_date": "December 20, 2026",
+      "summary": "Nvidia's Jensen Huang and Elon Musk criticised Anthropic's decision to block its next Opus model from helping with LLM pretraining research. Some developers launched a 'Declaude' cancellation campaign and an 'MIT + NO CLAUDE' licence, and Anthropic has not signalled it will reverse course.",
+      "url": "https://axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai",
+      "relevance": "Everyday business uses are not affected, but the debate shows AI vendors' usage policies can change and stir public reaction."
     }
   ]
 }

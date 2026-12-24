@@ -1,0 +1,156 @@
+{
+  "date": "20261219",
+  "date_display": "December 19, 2026",
+  "japanese": {
+    "words": [
+      {
+        "word": "買い物",
+        "reading": "かいもの",
+        "romaji": "kaimono",
+        "meaning": "shopping"
+      },
+      {
+        "word": "贈り物",
+        "reading": "おくりもの",
+        "romaji": "okurimono",
+        "meaning": "gift / present"
+      },
+      {
+        "word": "割引",
+        "reading": "わりびき",
+        "romaji": "waribiki",
+        "meaning": "discount"
+      },
+      {
+        "word": "会計",
+        "reading": "かいけい",
+        "romaji": "kaikei",
+        "meaning": "bill / checkout"
+      },
+      {
+        "word": "混雑",
+        "reading": "こんざつ",
+        "romaji": "konzatsu",
+        "meaning": "crowded / congestion"
+      }
+    ],
+    "sentences": [
+      {
+        "japanese": "週末に買い物に行きます。",
+        "reading": "しゅうまつにかいものにいきます。",
+        "romaji": "Shūmatsu ni kaimono ni ikimasu.",
+        "english": "I'm going shopping this weekend."
+      },
+      {
+        "japanese": "これは友達への贈り物です。",
+        "reading": "これはともだちへのおくりものです。",
+        "romaji": "Kore wa tomodachi e no okurimono desu.",
+        "english": "This is a gift for a friend."
+      },
+      {
+        "japanese": "この商品は二割引です。",
+        "reading": "このしょうひんはにわりびきです。",
+        "romaji": "Kono shōhin wa niwaribiki desu.",
+        "english": "This item is 20% off."
+      },
+      {
+        "japanese": "お会計をお願いします。",
+        "reading": "おかいけいをおねがいします。",
+        "romaji": "Okaikei wo onegaishimasu.",
+        "english": "The bill, please."
+      },
+      {
+        "japanese": "年末のお店はとても混雑しています。",
+        "reading": "ねんまつのおみせはとてもこんざつしています。",
+        "romaji": "Nenmatsu no omise wa totemo konzatsu shite imasu.",
+        "english": "Shops are very crowded at the end of the year."
+      }
+    ]
+  },
+  "ai_news": [
+    {
+      "title": "Google launches Gemini Helium, a faster, cheaper small model for high-volume agents",
+      "source": "VentureBeat",
+      "published_date": "December 18, 2026",
+      "summary": "Gemini Helium is a small, fast multimodal model aimed at high-volume and parallel-agent workloads, generally available in the Gemini API, Google AI Studio and Antigravity with a free tier and paid pricing of $1.50/$7.50 per million tokens. Google says it matches its Hydrogen model's top intelligence score while using over 40% fewer output tokens.",
+      "url": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second",
+      "relevance": "Cheaper, faster models lower the cost of high-volume jobs such as tagging products, summarising customer feedback or classifying service cases."
+    },
+    {
+      "title": "Google agrees to pay $1B in FTC settlement over AI in schools",
+      "source": "AP via News Tribune",
+      "published_date": "December 17, 2026",
+      "summary": "Google agreed to pay $1 billion to settle FTC claims, and will let K-12 administrators choose a search version without AI Overviews or AI Mode. Gemini will be off by default for schools.",
+      "url": "https://www.newstribune.com/news/2026/dec/17/google-agrees-to-pay-1b-in-ftc-settlement-over-ai/",
+      "relevance": "Regulators are pushing for 'AI off by default' controls; expect more admin opt-out settings in vendor tools and plan who in IT owns those switches."
+    },
+    {
+      "title": "OpenAI's latest funding round remains unfilled as investors favour Anthropic",
+      "source": "Fortune",
+      "published_date": "December 16, 2026",
+      "summary": "Fortune reports OpenAI has struggled to close its latest funding round, with some investors seeing newly listed Anthropic as a safer bet. A revenue shortfall, heavy cash burn and a poorly received model are cited as weighing on the raise.",
+      "url": "https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/",
+      "relevance": "Vendor financial health matters when picking an AI platform for long-term integrations; worth a line in vendor-risk reviews."
+    }
+  ],
+  "sfdc_news": [
+    {
+      "title": "SharkNinja pilots live video and voice setup help on Agentforce",
+      "source": "Salesforce Newsroom",
+      "published_date": "December 14, 2026",
+      "summary": "Salesforce and SharkNinja launched 'Glimpse', a limited US pilot where AutoBarista customers point their phone camera at the machine and get spoken, step-by-step setup guidance, powered by Gemini and Salesforce AI Research's Agentforce Video Harness. The camera only turns on after opt-in, and results such as fewer support calls have not been reported yet.",
+      "url": "https://www.salesforce.com/news/stories/sharkninja-agentforce-live-video-voice-guidance/",
+      "relevance": "A concrete retail example of visual customer support on Service Cloud/Agentforce, useful for ideas like product-care or fit guidance in our app."
+    },
+    {
+      "title": "Salesforce expands AIforce ecosystem with Legora, Lovable, Gamma, Replit and Vercel",
+      "source": "Salesforce Newsroom",
+      "published_date": "December 3, 2026",
+      "summary": "Salesforce added partnerships with AI-native companies including Legora, Lovable, Gamma, Replit and Vercel to its AIforce ecosystem, so their apps can work with Salesforce data and agents. It follows similar tie-ups with Anthropic (Claudeforce) and OpenAI.",
+      "url": "https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/",
+      "relevance": "More third-party AI tools will be able to read and write SFDC data, so access reviews and agent registration become more important."
+    },
+    {
+      "title": "Salesforce and OpenAI launch ChatGPTforce, bringing Salesforce into ChatGPT",
+      "source": "Salesforce Newsroom",
+      "published_date": "December 2, 2026",
+      "summary": "Salesforce and OpenAI expanded their partnership so users can work with Salesforce CRM data and actions directly inside ChatGPT. It mirrors the Claudeforce partnership with Anthropic announced in August.",
+      "url": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/",
+      "relevance": "Staff may soon reach SFDC from ChatGPT as well as Claude; decide which AI front-ends are approved and how their access is governed."
+    }
+  ],
+  "claude_news": [
+    {
+      "title": "Anthropic publishes hundreds of Claude-generated biology hypotheses and up to $100M in grants to test them",
+      "source": "Yahoo News",
+      "published_date": "December 18, 2026",
+      "summary": "Anthropic released 'Claude Conjectures', an open catalogue of possible biological discoveries produced by Claude, and set aside up to $100 million in grants for scientists to test them. Its own lab tests have found preliminary support for four of the findings so far.",
+      "url": "https://www.yahoo.com/news/science/articles/anthropic-unveils-hundreds-potential-biological-031749890.html",
+      "relevance": "Shows AI moving from answering questions to proposing ideas for experts to verify, a model that also fits business analysis work."
+    },
+    {
+      "title": "Anthropic set to join the Nasdaq-100; shares hit a record",
+      "source": "CNBC",
+      "published_date": "December 18, 2026",
+      "summary": "CNBC reports Anthropic was expected to be named to the Nasdaq-100 after Friday's close, with an index weight of about 2.4%, taking effect before Monday's open on December 21. Shares jumped to a record high on the news.",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+      "relevance": "Confirms Anthropic's position as a major listed vendor, useful context for procurement and vendor-risk reviews."
+    },
+    {
+      "title": "Claude Platform adds 'Sign in with Claude' (beta)",
+      "source": "Claude Platform Docs",
+      "published_date": "December 16, 2026",
+      "summary": "Users can now sign up for or sign in to supported connectors, apps and websites with their Claude account, in beta. Developers set it up through the Claude Console.",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "relevance": "Could simplify access to Claude-connected tools, but IT should check how it fits the company's SSO and account policies before staff use it."
+    },
+    {
+      "title": "Anthropic launches reseller program for the Claude Partner Network, starting in Japan and Korea",
+      "source": "Channel Dive",
+      "published_date": "December 14, 2026",
+      "summary": "Anthropic introduced a reseller program for the Claude Partner Network with nine initial partners in Japan and Korea, including NEC, Samsung SDS and LG CNS. A company representative said North America is planned for next year.",
+      "url": "https://www.channeldive.com/news/anthropic-adds-resellers-to-claude-partner-network/885966/",
+      "relevance": "Signals Anthropic is building local sales and support channels in Asia, which could matter for regional procurement and support in Singapore."
+    }
+  ]
+}

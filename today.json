@@ -1,69 +1,69 @@
 {
-  "date": "20261218",
-  "date_display": "December 18, 2026",
+  "date": "20261224",
+  "date_display": "December 24, 2026",
   "japanese": {
     "words": [
       {
-        "word": "年賀状",
-        "reading": "ねんがじょう",
-        "romaji": "nengajō",
-        "meaning": "New Year's greeting card"
+        "word": "夜",
+        "reading": "よる",
+        "romaji": "yoru",
+        "meaning": "night"
       },
       {
-        "word": "来年",
-        "reading": "らいねん",
-        "romaji": "rainen",
-        "meaning": "next year"
+        "word": "星",
+        "reading": "ほし",
+        "romaji": "hoshi",
+        "meaning": "star"
       },
       {
-        "word": "準備",
-        "reading": "じゅんび",
-        "romaji": "junbi",
-        "meaning": "preparation"
+        "word": "手紙",
+        "reading": "てがみ",
+        "romaji": "tegami",
+        "meaning": "letter"
       },
       {
-        "word": "打ち合わせ",
-        "reading": "うちあわせ",
-        "romaji": "uchiawase",
-        "meaning": "(business) meeting / discussion"
+        "word": "友達",
+        "reading": "ともだち",
+        "romaji": "tomodachi",
+        "meaning": "friend"
       },
       {
-        "word": "毛布",
-        "reading": "もうふ",
-        "romaji": "mōfu",
-        "meaning": "blanket"
+        "word": "乾杯",
+        "reading": "かんぱい",
+        "romaji": "kanpai",
+        "meaning": "cheers / a toast"
       }
     ],
     "sentences": [
       {
-        "japanese": "年賀状をもう書きましたか。",
-        "reading": "ねんがじょうをもうかきましたか。",
-        "romaji": "Nengajō wo mō kakimashita ka.",
-        "english": "Have you written your New Year's cards yet?"
+        "japanese": "今夜はクリスマスイブです。",
+        "reading": "こんやはクリスマスイブです。",
+        "romaji": "Kon'ya wa kurisumasu ibu desu.",
+        "english": "Tonight is Christmas Eve."
       },
       {
-        "japanese": "来年もよろしくお願いします。",
-        "reading": "らいねんもよろしくおねがいします。",
-        "romaji": "Rainen mo yoroshiku onegaishimasu.",
-        "english": "I look forward to working with you again next year."
+        "japanese": "夜空に星がたくさん見えます。",
+        "reading": "よぞらにほしがたくさんみえます。",
+        "romaji": "Yozora ni hoshi ga takusan miemasu.",
+        "english": "I can see many stars in the night sky."
       },
       {
-        "japanese": "打ち合わせの準備はできています。",
-        "reading": "うちあわせのじゅんびはできています。",
-        "romaji": "Uchiawase no junbi wa dekite imasu.",
-        "english": "Everything is ready for the meeting."
+        "japanese": "友達に手紙を書きました。",
+        "reading": "ともだちにてがみをかきました。",
+        "romaji": "Tomodachi ni tegami wo kakimashita.",
+        "english": "I wrote a letter to a friend."
       },
       {
-        "japanese": "寒い夜は毛布を使います。",
-        "reading": "さむいよるはもうふをつかいます。",
-        "romaji": "Samui yoru wa mōfu wo tsukaimasu.",
-        "english": "I use a blanket on cold nights."
+        "japanese": "皆さん、乾杯しましょう。",
+        "reading": "みなさん、かんぱいしましょう。",
+        "romaji": "Minasan, kanpai shimashō.",
+        "english": "Everyone, let's make a toast."
       },
       {
-        "japanese": "今日もお疲れ様でした。",
-        "reading": "きょうもおつかれさまでした。",
-        "romaji": "Kyō mo otsukaresama deshita.",
-        "english": "Thank you for your hard work today."
+        "japanese": "良いお年をお迎えください。",
+        "reading": "よいおとしをおむかえください。",
+        "romaji": "Yoi otoshi wo omukae kudasai.",
+        "english": "Have a happy New Year. (said before the new year)"
       }
     ]
   },
@@ -125,96 +125,80 @@
   },
   "ai_news": [
     {
-      "title": "Google unveils Gemini Titanium, a cybersecurity model that found 100+ critical vulnerabilities in 48 hours",
-      "source": "9to5Google",
-      "published_date": "December 16, 2026",
-      "summary": "Google says Gemini Titanium, a specialised security model, helped five researchers find more than 100 previously unknown critical vulnerabilities in 48 hours. Google has no current plans to offer it as a mainstream Gemini model.",
-      "url": "https://9to5google.com/2026/12/16/gemini-titanium",
-      "relevance": "AI is speeding up how fast software flaws get found, both by defenders and by attackers, so patching vendor apps and integrations quickly matters more."
+      "title": "AI enters its voice era as OpenAI, Anthropic and Meta compete for users",
+      "source": "CNBC",
+      "published_date": "December 23, 2026",
+      "summary": "CNBC reports that OpenAI, Anthropic and Meta all expanded voice AI tools in December, including OpenAI's new GPT-Live-1.2 model, which it says can listen, speak and see at the same time. Voice is becoming a main way people use AI assistants.",
+      "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+      "relevance": "Customers will increasingly expect to talk to brands by voice; useful input for planning future customer-service and in-app assistant channels."
     },
     {
-      "title": "Google launches Gemini Live 1 and Live Duplex 1 real-time voice models",
-      "source": "Google Blog",
-      "published_date": "December 16, 2026",
-      "summary": "Google released two real-time voice models; Gemini Live Duplex 1 can see, listen and speak at the same time, for more natural conversations. Both are available to developers through Google AI Studio and the Gemini API.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
-      "relevance": "More natural voice AI makes phone or in-app voice customer service agents more realistic for retail customer service teams."
+      "title": "AI pushes Meta and Microsoft to speed up post-quantum cryptography migration",
+      "source": "SecurityWeek",
+      "published_date": "December 22, 2026",
+      "summary": "Meta says it will move all its systems to post-quantum cryptography by the end of 2027, citing research that weakened widely used algorithms and progress in AI-assisted cryptanalysis. Microsoft has already accelerated its timeline, with an updated roadmap expected in late January.",
+      "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+      "relevance": "Encryption upgrades will ripple through SaaS vendors and APIs; ask key vendors (SFDC, Braze, Segment, Amplitude) about their post-quantum plans in security reviews."
     },
     {
-      "title": "Meta's Muse agent can now create images and videos",
-      "source": "TechCrunch",
-      "published_date": "December 16, 2026",
-      "summary": "Meta launched Muse Image 2 and Muse Video 2, letting its Muse assistant create and edit images and short videos. Mark Zuckerberg announced the update, built by Meta Superintelligence Labs, just ahead of the holidays.",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
-      "relevance": "Cheap AI image and video tools on Meta platforms will flood social feeds, so brand content and paid social will compete with more AI-made creative."
-    },
-    {
-      "title": "State attorneys general say existing laws already cover frontier AI harms",
-      "source": "TechCrunch",
-      "published_date": "December 16, 2026",
-      "summary": "A bipartisan group of US state attorneys general sued several frontier AI developers, arguing that negligence and public nuisance laws already apply without new legislation. The suit asks courts to pause training and release of high-risk AI until companies can verify safety independently.",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
-      "relevance": "Legal pressure on AI vendors could affect model availability and roadmaps; keep vendor lock-in low by building integrations that can switch models."
+      "title": "Congress sends AI chip export controls to Trump",
+      "source": "Fox News",
+      "published_date": "December 21, 2026",
+      "summary": "The House passed AI chip export-control legislation after the Senate, sending it to President Trump, as lawmakers moved to limit Chinese access to advanced US chips. China has warned of countermeasures if the US proceeds.",
+      "url": "https://foxnews.com/live-news/ai-news-openai-models-safety-12-21-26",
+      "relevance": "US–China chip tensions can affect AI service pricing and availability in Asia, a factor for Singapore-based teams choosing AI vendors and regions."
     }
   ],
   "sfdc_news": [
     {
-      "title": "Braze release adds AI agent credits and a free-invocation allotment meter",
-      "source": "Braze Docs",
-      "published_date": "December 10, 2026",
-      "summary": "Braze agents now draw on a free invocation allotment shared across all companies and workspaces on a contract, shown on a new meter on the Agents page; once it runs out, invocations use credits until it resets. The same release ships Swift SDK 20.0.0, which adds tvOS support for some in-app messages and changes SDK logging.",
-      "url": "https://www.braze.com/docs/releases/2026/12_10_26/",
-      "relevance": "If marketing uses Braze AI agents, someone should watch the allotment meter so usage doesn't turn into unexpected credit spend; mobile teams should review the SDK change before upgrading."
+      "title": "Salesforce monitoring critical 'NemesIIS' Microsoft IIS/ASP.NET vulnerability",
+      "source": "Salesforce",
+      "published_date": "December 9, 2026",
+      "summary": "Salesforce posted a notice on CVE-2026-142748 (NemesIIS), a critical (CVSS 9.8) remote-code-execution flaw in Microsoft IIS and ASP.NET that is being actively exploited, and pointed customers to its Trust site for status. The flaw is in Microsoft's software, not Salesforce's; Microsoft patched it in December Patch Tuesday.",
+      "url": "https://www.salesforce.com/blog/nemesiis-critical-microsoft-iis-and-asp-net-vulnerability-cve-2026-142748/",
+      "relevance": "Check any of our own Windows/IIS servers (e.g. middleware or integration hosts talking to SFDC) are patched, and watch Salesforce Trust for updates."
     },
     {
-      "title": "Salesforce reportedly in talks to buy AI-agent security startup Noma for up to $1.7B (unconfirmed)",
-      "source": "The Next Web",
-      "published_date": "December 10, 2026",
-      "summary": "Calcalist (CTech) reports Salesforce is negotiating to acquire Israeli startup Noma Security, which helps companies find and secure AI agents and control their data access, for about $1.6–1.7 billion. Neither company has commented and no deal has been announced.",
-      "url": "https://thenextweb.com/news/salesforce-noma-security-talks-1-7bn-ai-agents",
-      "relevance": "Signals Salesforce will add more security and governance controls for AI agents, which fits its new agent registration rules."
+      "title": "Trailhead GO retirement confirmed for February 1, 2027",
+      "source": "SalesforceBen",
+      "published_date": "December 2026",
+      "summary": "Update to yesterday's report: Trailhead GO will leave the App Store and Google Play on February 1, 2027 and stop working for installed users, as Salesforce moves to an AI-first Trailhead website. Learners should switch to Trailhead on the web.",
+      "url": "https://www.salesforceben.com/salesforce-retires-trailhead-go-is-the-mobile-app-era-over/",
+      "relevance": "Let team members who learn on mobile know the cut-off date so training badges and progress aren't disrupted."
     },
     {
-      "title": "Amplitude at UBS conference: enterprise push and AI tools driving growth",
-      "source": "Investing.com",
-      "published_date": "December 1, 2026",
-      "summary": "CFO Andrew Casey said Amplitude's shift toward enterprise customers, a more unified platform and new AI tools are helping offset a tough market. Amplitude also presented at the Raymond James TMT & Consumer Conference on December 8.",
-      "url": "https://www.investing.com/news/transcripts/amplitude-at-ubs-tech-conference-enterprise-push-fuels-growth-93CH-5060056",
-      "relevance": "Amplitude's continued focus on enterprise and AI suggests more bundled features (and possibly packaging changes) at our next renewal."
+      "title": "Amplitude adds mobile Checklists and a portfolio view to Guides & Surveys",
+      "source": "Amplitude release tracker",
+      "published_date": "December 17, 2026",
+      "summary": "Amplitude's Guides & Surveys now supports Checklists on iOS, Android, React Native and Flutter, plus a portfolio view for managing guides, surveys and themes. These are product updates rather than a formal press announcement.",
+      "url": "https://releases.fru.dev/companies/amplitude/2026-12",
+      "relevance": "In-app onboarding checklists could support app feature adoption or loyalty sign-up flows if we use Amplitude Guides & Surveys."
     }
   ],
   "claude_news": [
     {
-      "title": "Claude Platform: Rust SDK enters public beta; API tracing now covers advisor tool calls",
-      "source": "Claude Platform Docs",
-      "published_date": "December 16, 2026",
-      "summary": "Anthropic launched an official Rust SDK for the Claude API in public beta. API tracing now also records the advisor tool's calls to its model, with a separate span for each call.",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "relevance": "Better tracing makes it easier to audit and troubleshoot Claude-powered integrations, e.g. ones that touch SFDC or Braze data."
-    },
-    {
-      "title": "Claude Enterprise brings chat and Cowork together in one experience",
-      "source": "Claude",
-      "published_date": "December 15, 2026",
-      "summary": "Anthropic merged Claude chat and Cowork into a single experience for Claude Enterprise. It is also available to organisations using customer-managed encryption keys or a HIPAA-ready configuration.",
-      "url": "https://claude.com/resources/articles/unified-claude-enterprise",
-      "relevance": "Fewer separate tools to roll out and train on if the company adopts Claude Enterprise; check admin settings and policies before the change reaches users."
-    },
-    {
-      "title": "Anthropic says 'catastrophic' AI risks have grown since its last assessment",
-      "source": "Al Jazeera",
-      "published_date": "December 11, 2026",
-      "summary": "Anthropic raised its assessment of risk from automated AI research and development from 'low' to 'uncertain', citing an unreleased internal model. The update is part of its regular risk reporting on frontier models.",
-      "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
-      "relevance": "Expect tighter safety controls and usage rules from AI vendors, which may affect what automated workflows are allowed."
-    },
-    {
-      "title": "AWS makes Anthropic's Claude available on-premises for the first time",
+      "title": "Claude voice mode can now trigger tasks and write emails, with dictation in 60 languages",
       "source": "TechCrunch",
-      "published_date": "December 2, 2026",
-      "summary": "AWS and Anthropic said enterprise customers will be able to run Claude in their own data centres through AWS AI Factories and Amazon Bedrock. They also introduced Claude Managed Agents for Amazon Bedrock.",
-      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-      "relevance": "Gives companies with strict data-residency needs another way to use Claude, worth knowing for customer-data use cases under Singapore's PDPA."
+      "published_date": "December 17, 2026",
+      "summary": "Anthropic gave Claude's voice mode new abilities, letting users trigger tasks and draft emails by voice. Users can now dictate in 60 languages and hold voice conversations in 50.",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "relevance": "Multilingual voice helps regional teams across Asia; check connector permissions before letting voice mode act on email or calendars."
+    },
+    {
+      "title": "Claude Opus 5.6 and Sonnet 5.6 available on AWS Bedrock, Google Cloud and Microsoft Foundry",
+      "source": "AWS Machine Learning Blog",
+      "published_date": "December 21, 2026",
+      "summary": "The new models are available on the Claude API, Amazon Bedrock, Google Cloud and Microsoft Foundry, with a 1M-token context window; Anthropic's docs list Opus 5.6 at $4/$20 and Sonnet 5.6 at $2/$10 per million input/output tokens. Opus 5.6 has data-retention requirements unless an organisation qualifies for zero data retention.",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+      "relevance": "If we access Claude through AWS or Google Cloud, check the data-retention settings and pricing before switching integrations to the new models."
+    },
+    {
+      "title": "Claude Code makes Opus 5.6 and Sonnet 5.6 available and changes the default model",
+      "source": "DevelopersIO (Classmethod)",
+      "published_date": "December 22, 2026",
+      "summary": "Claude Code version 2.1.354 adds Opus 5.6 and Sonnet 5.6 and changes the default model. Developers on older versions need to update to use the new models.",
+      "url": "https://dev.classmethod.jp/en/articles/20261222-cc-updates-v2-1-354/",
+      "relevance": "Anyone using Claude Code for scripts or integration work should update and re-check outputs, since a new default model can behave differently."
     }
   ]
 }

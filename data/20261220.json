@@ -1,0 +1,148 @@
+{
+  "date": "20261220",
+  "date_display": "December 20, 2026",
+  "japanese": {
+    "words": [
+      {
+        "word": "日曜日",
+        "reading": "にちようび",
+        "romaji": "nichiyōbi",
+        "meaning": "Sunday"
+      },
+      {
+        "word": "散歩",
+        "reading": "さんぽ",
+        "romaji": "sanpo",
+        "meaning": "a walk / stroll"
+      },
+      {
+        "word": "家族",
+        "reading": "かぞく",
+        "romaji": "kazoku",
+        "meaning": "family"
+      },
+      {
+        "word": "料理",
+        "reading": "りょうり",
+        "romaji": "ryōri",
+        "meaning": "cooking / dish"
+      },
+      {
+        "word": "映画",
+        "reading": "えいが",
+        "romaji": "eiga",
+        "meaning": "movie"
+      }
+    ],
+    "sentences": [
+      {
+        "japanese": "日曜日は家族と過ごします。",
+        "reading": "にちようびはかぞくとすごします。",
+        "romaji": "Nichiyōbi wa kazoku to sugoshimasu.",
+        "english": "I spend Sundays with my family."
+      },
+      {
+        "japanese": "公園を散歩しましょう。",
+        "reading": "こうえんをさんぽしましょう。",
+        "romaji": "Kōen wo sanpo shimashō.",
+        "english": "Let's take a walk in the park."
+      },
+      {
+        "japanese": "母の料理はとてもおいしいです。",
+        "reading": "ははのりょうりはとてもおいしいです。",
+        "romaji": "Haha no ryōri wa totemo oishii desu.",
+        "english": "My mother's cooking is very delicious."
+      },
+      {
+        "japanese": "今晩、映画を見に行きませんか。",
+        "reading": "こんばん、えいがをみにいきませんか。",
+        "romaji": "Konban, eiga wo mi ni ikimasen ka.",
+        "english": "Would you like to go see a movie tonight?"
+      },
+      {
+        "japanese": "ゆっくり休んでください。",
+        "reading": "ゆっくりやすんでください。",
+        "romaji": "Yukkuri yasunde kudasai.",
+        "english": "Please get a good rest."
+      }
+    ]
+  },
+  "ai_news": [
+    {
+      "title": "OpenAI study: researchers often can't tell what their AI tools decided",
+      "source": "HuffPost",
+      "published_date": "December 18, 2026",
+      "summary": "An OpenAI study found its researchers correctly identified what their AI agents had decided in a coding session only about half the time, even on choices they rated most important. Research design decisions made by Codex rose 16-fold between April and November while Codex traffic rose eightfold, Reuters reported.",
+      "url": "https://www.huffpost.com/entry/openai-researchers-ai-tools-choices_n_6b260babe4b0b676eb4eddb7",
+      "relevance": "A reminder to keep clear logs and human review on any AI agent that changes CRM data or campaigns, so you can always explain what it did."
+    },
+    {
+      "title": "Meta opens Muse Realtime Voice model to developers at $0.02 per minute",
+      "source": "TestingCatalog",
+      "published_date": "December 17, 2026",
+      "summary": "Meta made the speech-to-speech model behind its Muse assistant available through the Meta Model API, LiveKit and Pipecat, priced at $0.02 per minute with reasoning billed separately. It supports more than 200 voices and 11 languages, with sessions capped at 60 minutes.",
+      "url": "https://www.testingcatalog.com/meta-releases-muse-realtime-voice-for-developers/",
+      "relevance": "Voice AI prices keep falling (Google, OpenAI and Meta now all offer real-time voice), making phone or in-app voice customer service cheaper to try."
+    },
+    {
+      "title": "Microsoft Copilot passes 80 million weekly commercial users",
+      "source": "Bloomberg",
+      "published_date": "December 15, 2026",
+      "summary": "Bloomberg reports Copilot now has more than 80 million weekly commercial users, over double a year ago, a count that includes free users. Separately, The Information reports Microsoft stopped publishing paid Copilot seat numbers after growth slowed.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/microsoft-s-ai-copilot-passes-80-million-active-weekly-users",
+      "relevance": "Copilot is becoming a default workplace AI; worth comparing its value against Claude or ChatGPT licences before renewals."
+    }
+  ],
+  "sfdc_news": [
+    {
+      "title": "Salesforce in Claude is now generally available, expanding to marketing, revenue and commerce teams",
+      "source": "Salesforce Newsroom",
+      "published_date": "December 15, 2026",
+      "summary": "Salesforce in Claude, with skills for sales, revenue, marketing and commerce, is now generally available on Claude Team and Enterprise plans. Users can work with their Salesforce data and actions directly inside Claude.",
+      "url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
+      "relevance": "Directly relevant to our SFDC org: if the company uses Claude Team/Enterprise, plan permissions, agent registration and a small pilot before opening it to users."
+    },
+    {
+      "title": "Braze adds AI 'Intelligent opt-out' for SMS and RCS",
+      "source": "Braze Docs",
+      "published_date": "December 10, 2026",
+      "summary": "Braze's December 10 release adds Intelligent opt-out for SMS and RCS subscription groups, using AI to detect when a reply means 'stop' even without a keyword such as STOP. The same release's Swift SDK 20.0.0 removes the deprecated BrazeKitCompat and BrazeUICompat libraries.",
+      "url": "https://www.braze.com/docs/releases/2026/12_10_26/",
+      "relevance": "Helps keep SMS consent compliant (important under Singapore's PDPA and DNC rules); mobile teams should check for the removed SDK libraries before upgrading."
+    },
+    {
+      "title": "Salesforce shares down 24% in a month as AI fears hit software stocks",
+      "source": "TIKR",
+      "published_date": "December 15, 2026",
+      "summary": "Salesforce and ServiceNow both fell about 24% over the past month as investors priced in the risk that AI agents reduce the number of software seats customers buy. Salesforce's softer Q4 guidance on December 2 added to the pressure.",
+      "url": "https://www.tikr.com/blog/salesforce-sinks-24-in-a-month-servicenow-24-as-ai-fears-hit-software-time-to-sell-or-load-up",
+      "relevance": "Pressure on seat-based revenue explains Salesforce's push to agent and usage-based pricing; expect this in upcoming renewal talks."
+    }
+  ],
+  "claude_news": [
+    {
+      "title": "Anthropic expands Claude safeguards on AI research",
+      "source": "Reuters via Investing.com",
+      "published_date": "December 18, 2026",
+      "summary": "Anthropic said its next Opus model will be blocked from helping with large language model pretraining research, and public models will be trained to improve more slowly at such work; it also delayed its next major pretraining run by at least six weeks. Ordinary coding and machine-learning work on non-LLM models, such as recommendation or fraud systems, is not targeted.",
+      "url": "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077",
+      "relevance": "Business uses like recommendation models, analytics and integrations are not affected, but it shows vendors may restrict some use cases over time."
+    },
+    {
+      "title": "How T-Mobile uses Claude: feature delivery twice as fast in its T-Life app",
+      "source": "Claude",
+      "published_date": "December 17, 2026",
+      "summary": "Anthropic says T-Mobile now ships new T-Life app features twice as fast with Claude and has cut the time to find software issues by more than half with an internal tool called MIRA. T-Mobile still requires engineering review before AI-assisted changes reach customers.",
+      "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+      "relevance": "A large consumer brand's example of using AI for app delivery with human review, a useful model for our e-commerce and app teams (vendor-reported figures)."
+    },
+    {
+      "title": "Claude desktop adds 'Quick write' dictation in beta",
+      "source": "MACCUS",
+      "published_date": "December 17, 2026",
+      "summary": "Quick write, in beta in the Claude desktop app for Mac, Windows and Linux, lets users press a key and dictate text into almost any other app. Reports differ on which plans include it, so check Anthropic's help centre before relying on availability.",
+      "url": "https://maccus.fr/en/claude-quick-write/",
+      "relevance": "Could speed up writing emails, tickets and notes; check data and privacy settings before allowing it on work machines."
+    }
+  ]
+}

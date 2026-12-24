@@ -34,6 +34,83 @@
         "meaning": "cheers / a toast"
       }
     ],
+    "today": {
+      "theme": "Christmas Eve",
+      "words": [
+        {
+          "word": "クリスマスイブ",
+          "reading": "くりすますいぶ",
+          "romaji": "kurisumasu ibu",
+          "meaning": "Christmas Eve",
+          "note": "In Japan it's mainly an evening for couples and friends, not a family holiday."
+        },
+        {
+          "word": "ケーキ",
+          "reading": "けーき",
+          "romaji": "kēki",
+          "meaning": "cake",
+          "note": "A strawberry Christmas cake is the classic treat on the 24th."
+        },
+        {
+          "word": "プレゼント",
+          "reading": "ぷれぜんと",
+          "romaji": "purezento",
+          "meaning": "present, gift"
+        },
+        {
+          "word": "イルミネーション",
+          "reading": "いるみねーしょん",
+          "romaji": "iruminēshon",
+          "meaning": "festive light display",
+          "note": "Winter light displays are a popular evening outing."
+        },
+        {
+          "word": "予約",
+          "reading": "よやく",
+          "romaji": "yoyaku",
+          "meaning": "reservation, booking",
+          "note": "Restaurants are often fully booked on Christmas Eve — 予約しました = I've made a booking."
+        }
+      ]
+    },
+    "work": {
+      "words": [
+        {
+          "word": "お疲れ様です",
+          "reading": "おつかれさまです",
+          "romaji": "otsukaresama desu",
+          "meaning": "Thank you for your hard work / hello (to colleagues)",
+          "note": "The standard greeting between colleagues, and a common way to open an internal email or chat."
+        },
+        {
+          "word": "よろしくお願いします",
+          "reading": "よろしくおねがいします",
+          "romaji": "yoroshiku onegaishimasu",
+          "meaning": "Thank you in advance / I'd appreciate your help",
+          "note": "Ends almost every request, email or introduction."
+        },
+        {
+          "word": "承知しました",
+          "reading": "しょうちしました",
+          "romaji": "shōchi shimashita",
+          "meaning": "Understood / noted (polite)",
+          "note": "Use with managers and clients; more formal than わかりました."
+        },
+        {
+          "word": "確認します",
+          "reading": "かくにんします",
+          "romaji": "kakunin shimasu",
+          "meaning": "I'll check / I'll confirm"
+        },
+        {
+          "word": "年末年始",
+          "reading": "ねんまつねんし",
+          "romaji": "nenmatsu nenshi",
+          "meaning": "the year-end and New Year holiday period",
+          "note": "Seen in office-closure and out-of-office notices at this time of year."
+        }
+      ]
+    },
     "sentences": [
       {
         "japanese": "今夜はクリスマスイブです。",
@@ -70,56 +147,121 @@
   "korean": {
     "words": [
       {
-        "word": "겨울",
-        "romanization": "gyeoul",
-        "meaning": "winter"
+        "word": "밤",
+        "romanization": "bam",
+        "meaning": "night"
       },
       {
-        "word": "눈",
-        "romanization": "nun",
-        "meaning": "snow (also means \"eye\")"
+        "word": "별",
+        "romanization": "byeol",
+        "meaning": "star"
       },
       {
-        "word": "연말",
-        "romanization": "yeonmal",
-        "meaning": "end of the year"
+        "word": "편지",
+        "romanization": "pyeonji",
+        "meaning": "letter"
       },
       {
-        "word": "회의",
-        "romanization": "hoeui",
-        "meaning": "meeting"
+        "word": "친구",
+        "romanization": "chingu",
+        "meaning": "friend"
       },
       {
-        "word": "감사합니다",
-        "romanization": "gamsahamnida",
-        "meaning": "thank you (polite)"
+        "word": "건배",
+        "romanization": "geonbae",
+        "meaning": "cheers! (a toast)"
       }
     ],
+    "today": {
+      "theme": "Christmas Eve",
+      "words": [
+        {
+          "word": "크리스마스 이브",
+          "romanization": "keuriseumaseu ibeu",
+          "meaning": "Christmas Eve",
+          "note": "Christmas Day (25 Dec) is a public holiday in Korea."
+        },
+        {
+          "word": "선물",
+          "romanization": "seonmul",
+          "meaning": "present, gift"
+        },
+        {
+          "word": "케이크",
+          "romanization": "keikeu",
+          "meaning": "cake",
+          "note": "Bakeries have queues for Christmas cakes on the 24th."
+        },
+        {
+          "word": "트리",
+          "romanization": "teuri",
+          "meaning": "(Christmas) tree"
+        },
+        {
+          "word": "연휴",
+          "romanization": "yeonhyu",
+          "meaning": "long holiday weekend, consecutive days off"
+        }
+      ]
+    },
+    "work": {
+      "words": [
+        {
+          "word": "수고하셨습니다",
+          "romanization": "sugohasyeotseumnida",
+          "meaning": "Thank you for your hard work",
+          "note": "Said at the end of a meeting, task or workday."
+        },
+        {
+          "word": "잘 부탁드립니다",
+          "romanization": "jal butakdeurimnida",
+          "meaning": "I look forward to working with you / please take care of it",
+          "note": "Closes requests and introductions, like よろしくお願いします in Japanese."
+        },
+        {
+          "word": "확인했습니다",
+          "romanization": "hwaginhaetseumnida",
+          "meaning": "I've checked it / noted"
+        },
+        {
+          "word": "회신 부탁드립니다",
+          "romanization": "hoesin butakdeurimnida",
+          "meaning": "Please reply",
+          "note": "A polite line to end an email that needs an answer."
+        },
+        {
+          "word": "휴가",
+          "romanization": "hyuga",
+          "meaning": "leave, vacation",
+          "note": "연말 휴가 = year-end leave."
+        }
+      ]
+    },
     "sentences": [
       {
-        "korean": "안녕하세요. 만나서 반갑습니다.",
-        "romanization": "Annyeonghaseyo. Mannaseo bangapseumnida.",
-        "english": "Hello. Nice to meet you."
+        "korean": "메리 크리스마스!",
+        "romanization": "Meri keuriseumaseu!",
+        "english": "Merry Christmas!"
       },
       {
-        "korean": "오늘 날씨가 정말 추워요.",
-        "romanization": "Oneul nalssiga jeongmal chuwoyo.",
-        "english": "The weather is really cold today."
+        "korean": "오늘 저녁에 뭐 해요?",
+        "romanization": "Oneul jeonyeoge mwo haeyo?",
+        "english": "What are you doing this evening?"
       },
       {
-        "korean": "내일 오전에 회의가 있어요.",
-        "romanization": "Naeil ojeone hoeuiga isseoyo.",
-        "english": "I have a meeting tomorrow morning."
+        "korean": "친구들이랑 파티해요.",
+        "romanization": "Chingudeurirang patihaeyo.",
+        "english": "I'm having a party with friends."
       },
       {
-        "korean": "커피 한 잔 주세요.",
-        "romanization": "Keopi han jan juseyo.",
-        "english": "One coffee, please."
+        "korean": "선물 정말 고마워요.",
+        "romanization": "Seonmul jeongmal gomawoyo.",
+        "english": "Thank you so much for the gift."
       },
       {
-        "korean": "연말 잘 보내세요.",
-        "romanization": "Yeonmal jal bonaeseyo.",
-        "english": "Have a good end of the year."
+        "korean": "새해 복 많이 받으세요.",
+        "romanization": "Saehae bok mani badeuseyo.",
+        "english": "Happy New Year! (lit. receive lots of luck)"
       }
     ]
   },

@@ -183,6 +183,12 @@
     .reading { font-family: var(--jp); font-size: 0.9rem; color: var(--ink-2); }
     .romaji { font-style: italic; color: var(--ink-3); font-size: 0.88rem; }
     .meaning { font-size: 0.98rem; margin-top: 1px; }
+    .note { font-size: 0.85rem; font-style: italic; color: var(--ink-3); margin-top: 3px; line-height: 1.4; }
+    .kanji.long { font-size: 1.35rem; }
+    .vocab li.stack { grid-template-columns: 1fr auto; row-gap: 4px; }
+    .vocab li.stack .detail { grid-column: 1 / -1; grid-row: 2; }
+    .vocab li.stack .listen { grid-column: 2; grid-row: 1; }
+    .sub.gap { margin-top: 30px; }
 
     .sentences { list-style: none; counter-reset: s; margin-top: 4px; }
     .sentences li {
@@ -308,77 +314,69 @@ function head(kicker, title) {
   return `<div class="sec-head"><div class="sec-kicker">${kicker}</div><h2 class="sec-title">${title}</h2></div>`;
 }
 
-function renderJapanese(data) {
-  const el = document.getElementById('japanese');
-  const words = (data && data.words) || [];
-  const sentences = (data && data.sentences) || [];
-  let html = head('Section A', 'Japanese Lesson');
-  if (!words.length && !sentences.length) {
+/* One vocabulary list. Japanese shows kana reading + romaji; Korean shows romanization. */
+function vocabList(items, lang) {
+  const ja = lang === 'ja-JP';
+  let html = '<ul class="vocab">';
+  items.forEach(w => {
+    const sound = ja
+      ? `<div class="reading">${esc(w.reading)} <span class="romaji">· ${esc(w.romaji)}</span></div>`
+      : `<div class="romaji">${esc(w.romanization)}</div>`;
+    const long = (w.word || '').length > 4;
+    html += `
+      <li${long ? ' class="stack"' : ''}>
+        <div class="kanji${long ? ' long' : ''}">${esc(w.word)}</div>
+        <div class="detail">
+          ${sound}
+          <div class="meaning">${esc(w.meaning)}</div>
+          ${w.note ? `<div class="note">${esc(w.note)}</div>` : ''}
+        </div>
+        ${listenBtn(w.word, lang)}
+      </li>`;
+  });
+  return html + '</ul>';
+}
+
+function sentenceList(items, lang) {
+  const ja = lang === 'ja-JP';
+  let html = '<ol class="sentences">';
+  items.forEach(s => {
+    const text = ja ? s.japanese : s.korean;
+    html += `
+      <li>
+        <div>
+          <div class="jp-line">${esc(text)}</div>
+          ${ja ? `<div class="reading">${esc(s.reading)}</div>` : ''}
+          <div class="romaji">${esc(ja ? s.romaji : s.romanization)}</div>
+          <div class="en-line">${esc(s.english)}</div>
+        </div>
+        ${listenBtn(text, lang)}
+      </li>`;
+  });
+  return html + '</ol>';
+}
+
+/* A full language lesson: Vocabulary · Today's Words · At Work · Phrases */
+function renderLesson(sectionId, kicker, title, data, lang) {
+  const el = document.getElementById(sectionId);
+  const d = data || {};
+  const words = d.words || [];
+  const today = (d.today && d.today.words) || [];
+  const work = (d.work && d.work.words) || [];
+  const sentences = d.sentences || [];
+  let html = head(kicker, title);
+  if (!words.length && !today.length && !work.length && !sentences.length) {
     el.innerHTML = html + '<p class="empty">No lesson in today\'s edition.</p>';
     return;
   }
-  html += '<div class="sub">Vocabulary</div><ul class="vocab">';
-  words.forEach(w => {
-    html += `
-      <li>
-        <div class="kanji">${esc(w.word)}</div>
-        <div>
-          <div class="reading">${esc(w.reading)} <span class="romaji">· ${esc(w.romaji)}</span></div>
-          <div class="meaning">${esc(w.meaning)}</div>
-        </div>
-        ${listenBtn(w.word)}
-      </li>`;
-  });
-  html += '</ul><div class="sub" style="margin-top:28px">Phrases</div><ol class="sentences">';
-  sentences.forEach(s => {
-    html += `
-      <li>
-        <div>
-          <div class="jp-line">${esc(s.japanese)}</div>
-          <div class="reading">${esc(s.reading)}</div>
-          <div class="romaji">${esc(s.romaji)}</div>
-          <div class="en-line">${esc(s.english)}</div>
-        </div>
-        ${listenBtn(s.japanese)}
-      </li>`;
-  });
-  el.innerHTML = html + '</ol>';
-}
-
-function renderKorean(data) {
-  const el = document.getElementById('korean');
-  const words = (data && data.words) || [];
-  const sentences = (data && data.sentences) || [];
-  let html = head('Section B', 'Korean Lesson');
-  if (!words.length && !sentences.length) {
-    el.innerHTML = html + '<p class="empty">No Korean lesson in today\'s edition.</p>';
-    return;
+  if (words.length) html += '<div class="sub">Vocabulary</div>' + vocabList(words, lang);
+  if (today.length) {
+    const theme = d.today.theme ? ` — ${esc(d.today.theme)}` : '';
+    html += `<div class="sub gap">Today's Words${theme}</div>` + vocabList(today, lang);
   }
-  html += '<div class="sub">Vocabulary</div><ul class="vocab">';
-  words.forEach(w => {
-    html += `
-      <li>
-        <div class="kanji">${esc(w.word)}</div>
-        <div>
-          <div class="romaji">${esc(w.romanization)}</div>
-          <div class="meaning">${esc(w.meaning)}</div>
-        </div>
-        ${listenBtn(w.word, 'ko-KR')}
-      </li>`;
-  });
-  html += '</ul><div class="sub" style="margin-top:28px">Phrases</div><ol class="sentences">';
-  sentences.forEach(s => {
-    html += `
-      <li>
-        <div>
-          <div class="jp-line">${esc(s.korean)}</div>
-          <div class="romaji">${esc(s.romanization)}</div>
-          <div class="en-line">${esc(s.english)}</div>
-        </div>
-        ${listenBtn(s.korean, 'ko-KR')}
-      </li>`;
-  });
-  el.innerHTML = html + '</ol>';
+  if (work.length) html += '<div class="sub gap">At Work</div>' + vocabList(work, lang);
+  if (sentences.length) html += '<div class="sub gap">Phrases</div>' + sentenceList(sentences, lang);
+  el.innerHTML = html;
 }
 
 function parseDateStr(s) {
@@ -458,8 +456,8 @@ function refreshData() {
     })
     .then(data => {
       setDateline(data);
-      renderJapanese(data.japanese);
-      renderKorean(data.korean);
+      renderLesson('japanese', 'Section A', 'Japanese Lesson', data.japanese, 'ja-JP');
+      renderLesson('korean',   'Section B', 'Korean Lesson',   data.korean,   'ko-KR');
       renderNews(data.ai_news,     'ai-news',     'Section C', 'Artificial Intelligence');
       renderNews(data.sfdc_news,   'sfdc-news',   'Section D', 'Salesforce, Braze &amp; Amplitude');
       renderNews(data.claude_news, 'claude-news', 'Section E', 'Claude &amp; Anthropic');

@@ -1,0 +1,349 @@
+{
+  "date": "20261229",
+  "date_display": "December 29, 2026",
+  "japanese": {
+    "words": [
+      {
+        "word": "帽子",
+        "reading": "ぼうし",
+        "romaji": "bōshi",
+        "meaning": "hat"
+      },
+      {
+        "word": "眼鏡",
+        "reading": "めがね",
+        "romaji": "megane",
+        "meaning": "glasses"
+      },
+      {
+        "word": "時計",
+        "reading": "とけい",
+        "romaji": "tokei",
+        "meaning": "watch / clock"
+      },
+      {
+        "word": "鞄",
+        "reading": "かばん",
+        "romaji": "kaban",
+        "meaning": "bag"
+      },
+      {
+        "word": "服",
+        "reading": "ふく",
+        "romaji": "fuku",
+        "meaning": "clothes"
+      }
+    ],
+    "today": {
+      "theme": "Year-end travel rush",
+      "words": [
+        {
+          "word": "渋滞",
+          "reading": "じゅうたい",
+          "romaji": "jūtai",
+          "meaning": "traffic jam",
+          "note": "Expressway jams usually peak around 29–30 December as people head home."
+        },
+        {
+          "word": "新幹線",
+          "reading": "しんかんせん",
+          "romaji": "shinkansen",
+          "meaning": "bullet train",
+          "note": "Reserved seats sell out quickly for year-end travel."
+        },
+        {
+          "word": "お年玉",
+          "reading": "おとしだま",
+          "romaji": "otoshidama",
+          "meaning": "New Year money gift for children"
+        },
+        {
+          "word": "書き初め",
+          "reading": "かきぞめ",
+          "romaji": "kakizome",
+          "meaning": "first calligraphy of the New Year",
+          "note": "Traditionally done on 2 January."
+        },
+        {
+          "word": "二十九日",
+          "reading": "にじゅうくにち",
+          "romaji": "nijūkunichi",
+          "meaning": "the 29th (of the month)",
+          "note": "Many avoid putting up New Year decorations today because 9 (ku) sounds like 苦 'suffering'."
+        }
+      ]
+    },
+    "work": {
+      "words": [
+        {
+          "word": "引き継ぎ",
+          "reading": "ひきつぎ",
+          "romaji": "hikitsugi",
+          "meaning": "handover (of work)",
+          "note": "Done before going on leave or changing roles."
+        },
+        {
+          "word": "先日は",
+          "reading": "せんじつは",
+          "romaji": "senjitsu wa",
+          "meaning": "the other day…",
+          "note": "Opens an email referring to a recent meeting, e.g. 先日はありがとうございました."
+        },
+        {
+          "word": "ご教示ください",
+          "reading": "ごきょうじください",
+          "romaji": "go-kyōji kudasai",
+          "meaning": "please advise / please let me know",
+          "note": "Formal way to ask for information or guidance."
+        },
+        {
+          "word": "差し支えなければ",
+          "reading": "さしつかえなければ",
+          "romaji": "sashitsukae nakereba",
+          "meaning": "if you don't mind",
+          "note": "Softens a request, e.g. asking for a call or a document."
+        },
+        {
+          "word": "担当者",
+          "reading": "たんとうしゃ",
+          "romaji": "tantōsha",
+          "meaning": "person in charge",
+          "note": "Used when asking who handles a task or system."
+        }
+      ]
+    },
+    "sentences": [
+      {
+        "japanese": "この帽子はいくらですか。",
+        "reading": "このぼうしはいくらですか。",
+        "romaji": "Kono bōshi wa ikura desu ka.",
+        "english": "How much is this hat?"
+      },
+      {
+        "japanese": "眼鏡をなくしました。",
+        "reading": "めがねをなくしました。",
+        "romaji": "Megane wo nakushimashita.",
+        "english": "I lost my glasses."
+      },
+      {
+        "japanese": "高速道路が渋滞しています。",
+        "reading": "こうそくどうろがじゅうたいしています。",
+        "romaji": "Kōsoku dōro ga jūtai shite imasu.",
+        "english": "The expressway is jammed."
+      },
+      {
+        "japanese": "引き継ぎの資料を作ります。",
+        "reading": "ひきつぎのしりょうをつくります。",
+        "romaji": "Hikitsugi no shiryō wo tsukurimasu.",
+        "english": "I'll prepare the handover documents."
+      },
+      {
+        "japanese": "担当者はどなたですか。",
+        "reading": "たんとうしゃはどなたですか。",
+        "romaji": "Tantōsha wa donata desu ka.",
+        "english": "Who is the person in charge?"
+      }
+    ]
+  },
+  "korean": {
+    "words": [
+      {
+        "word": "모자",
+        "romanization": "moja",
+        "meaning": "hat"
+      },
+      {
+        "word": "안경",
+        "romanization": "angyeong",
+        "meaning": "glasses"
+      },
+      {
+        "word": "시계",
+        "romanization": "sigye",
+        "meaning": "watch / clock"
+      },
+      {
+        "word": "가방",
+        "romanization": "gabang",
+        "meaning": "bag"
+      },
+      {
+        "word": "옷",
+        "romanization": "ot",
+        "meaning": "clothes"
+      }
+    ],
+    "today": {
+      "theme": "Winter days at year-end in Korea",
+      "words": [
+        {
+          "word": "교통 체증",
+          "romanization": "gyotong chejeung",
+          "meaning": "traffic jam"
+        },
+        {
+          "word": "세뱃돈",
+          "romanization": "sebaetdon",
+          "meaning": "New Year money gift",
+          "note": "Given to children after they bow to elders, mainly at Seollal."
+        },
+        {
+          "word": "시상식",
+          "romanization": "sisangsik",
+          "meaning": "awards ceremony",
+          "note": "TV networks hold big year-end awards shows in late December."
+        },
+        {
+          "word": "붕어빵",
+          "romanization": "bungeoppang",
+          "meaning": "fish-shaped pastry with red bean filling",
+          "note": "A classic winter street snack."
+        },
+        {
+          "word": "핫팩",
+          "romanization": "hatpaek",
+          "meaning": "disposable hand warmer"
+        }
+      ]
+    },
+    "work": {
+      "words": [
+        {
+          "word": "인수인계",
+          "romanization": "insuingye",
+          "meaning": "handover (of work)",
+          "note": "Done before leave, resignation or role changes."
+        },
+        {
+          "word": "지난번에",
+          "romanization": "jinanbeone",
+          "meaning": "last time / the other day",
+          "note": "Refers back to a previous meeting or email."
+        },
+        {
+          "word": "괜찮으시다면",
+          "romanization": "gwaenchaneusidamyeon",
+          "meaning": "if it's okay with you",
+          "note": "Softens a request politely."
+        },
+        {
+          "word": "담당자",
+          "romanization": "damdangja",
+          "meaning": "person in charge",
+          "note": "Used when asking who handles a task, e.g. 담당자분 성함이 어떻게 되세요?"
+        },
+        {
+          "word": "의견",
+          "romanization": "uigyeon",
+          "meaning": "opinion, feedback",
+          "note": "e.g. 의견 주시면 감사하겠습니다 = I'd appreciate your feedback."
+        }
+      ]
+    },
+    "sentences": [
+      {
+        "korean": "이 모자 얼마예요?",
+        "romanization": "I moja eolmayeyo?",
+        "english": "How much is this hat?"
+      },
+      {
+        "korean": "안경을 새로 샀어요.",
+        "romanization": "Angyeongeul saero sasseoyo.",
+        "english": "I bought new glasses."
+      },
+      {
+        "korean": "고속도로가 많이 막혀요.",
+        "romanization": "Gosokdoroga mani makhyeoyo.",
+        "english": "The expressway is very congested."
+      },
+      {
+        "korean": "담당자가 누구예요?",
+        "romanization": "Damdangjaga nuguyeyo?",
+        "english": "Who is the person in charge?"
+      },
+      {
+        "korean": "인수인계 자료를 준비하겠습니다.",
+        "romanization": "Insuingye jaryoreul junbihagetseumnida.",
+        "english": "I'll prepare the handover materials."
+      }
+    ]
+  },
+  "ai_news": [
+    {
+      "title": "OpenAI reportedly running behind its fourth-quarter sales targets",
+      "source": "Crypto Briefing (FT report)",
+      "published_date": "December 28, 2026",
+      "summary": "The Financial Times reports OpenAI is behind its own sales targets for the fourth quarter and burned about $13.5 billion in cash in its latest quarter. The company is still planning an IPO in 2027 at a valuation above $1 trillion.",
+      "url": "https://cryptobriefing.com/openai-behind-fourth-quarter-sales-targets/",
+      "relevance": "Pressure on AI vendors' revenue may bring price changes in 2027; keep AI integrations flexible enough to switch providers."
+    },
+    {
+      "title": "India opens consultation on AI rules, including who pays when AI agents overstep",
+      "source": "Tech Times",
+      "published_date": "December 25, 2026",
+      "summary": "India's IT ministry (MeitY) released a consultation paper asking how liability should be shared when AI agents make payments, share personal data or act beyond the authority a user gave them. Proposed safeguards include verifiable agent identities, revocable permissions and action logs, with comments due January 31, 2027.",
+      "url": "https://www.techtimes.com/articles/332985/20261225/ai-agent-liability-india-opens-consultation-who-pays-when-agents-exceed-user-authority",
+      "relevance": "Asian regulators are starting to define rules for agentic commerce, relevant if AI agents ever handle payments or customer data across our markets."
+    },
+    {
+      "title": "Google DeepMind adds a real-time security oversight agent for AI agents",
+      "source": "Google DeepMind",
+      "published_date": "December 21, 2026",
+      "summary": "DeepMind described a built-in oversight agent that checks AI agents' actions before they run, which in Gray Swan testing cut successful prompt-injection attacks by roughly 2–3x. About 99% of actions in Google's internal workflows pass through without interruption.",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "relevance": "A useful model for securing our own AI agents: add a check step before any action that writes to CRM, sends messages or moves data."
+    },
+    {
+      "title": "Google Flow agent can now plan and produce 60-second videos (early access)",
+      "source": "Google Blog",
+      "published_date": "December 15, 2026",
+      "summary": "Google's redesigned Flow agent plans, generates, scores and edits multi-shot videos up to 60 seconds long in one chat, with synced narration. It is in early access for Google AI Ultra subscribers on desktop web, with a wider rollout planned for early 2027.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "relevance": "AI-made short videos could speed up social and campaign content production; brand, rights and approval rules will matter."
+    }
+  ],
+  "sfdc_news": [
+    {
+      "title": "IBM and Salesforce see an AI 'reckoning' in 2027",
+      "source": "The Manila Times",
+      "published_date": "December 27, 2026",
+      "summary": "IBM's ASEAN leaders predict that AI's authority will grow faster than security and governance in 2027, while Salesforce's 2027 predictions cite Gartner's estimate that more than 40% of agentic AI projects will be cancelled by the end of 2027. Both point to a shake-out where only well-governed AI projects survive.",
+      "url": "https://manilatimes.net/2026/12/27/business/sunday-business-it/ibm-salesforce-see-ai-reckoning-in-2027/2497691",
+      "relevance": "Good framing for 2027 planning: prioritise a few Agentforce or AI use cases with clear owners, data quality and governance rather than many pilots."
+    },
+    {
+      "title": "Braze director files to sell about $14.2M of shares ahead of Salesforce deal vote (reported)",
+      "source": "Kalkine",
+      "published_date": "December 24, 2026",
+      "summary": "A Form 144 notice reported by Kalkine shows Braze director Neeraj Agrawal proposing to sell 304,120 shares, worth about $14.2 million. A Form 144 is a notice of intent, not a completed sale, and we could not find the filing on EDGAR to confirm it.",
+      "url": "https://kalkine.com/news/announcements/braze-director-neeraj-agrawal-files-to-sell-304120-shares",
+      "relevance": "Minor in itself, but a reminder the Salesforce–Braze deal is progressing toward the January 12 vote."
+    }
+  ],
+  "claude_news": [
+    {
+      "title": "Anthropic disables a device-check scanner in Claude Desktop after privacy backlash (reported)",
+      "source": "BleepingComputer",
+      "published_date": "December 2026",
+      "summary": "BleepingComputer reports Anthropic removed a device-fingerprinting check from the Claude Desktop app on Windows and macOS after a researcher found it collecting system information. Anthropic reportedly said it was an experiment to block account resellers on some accounts.",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "relevance": "Keep Claude Desktop updated and check with IT security which data AI desktop apps collect before approving them on work machines."
+    },
+    {
+      "title": "Structured Outputs v2: Claude Opus 5.6 and Sonnet 5.6 no longer guarantee schema-matching JSON",
+      "source": "Claude Changelog",
+      "published_date": "December 21, 2026",
+      "summary": "Anthropic's changelog says Opus 5.6 and Sonnet 5.6 use Structured Outputs v2, a breaking change: the API no longer guarantees that JSON outputs or strict tool calls match your schema. In rare cases a response may not match, and a stop reason tells you when.",
+      "url": "https://claude.com/changelog/structured-outputs-v2",
+      "relevance": "Any integration that parses Claude's JSON (e.g. to update SFDC or Braze) must validate output and handle failures before switching to the 5.6 models."
+    },
+    {
+      "title": "Anthropic launches Explore for sharing tools built with Claude at work",
+      "source": "9to5Mac",
+      "published_date": "December 15, 2026",
+      "summary": "Explore is a new page in Claude where colleagues can find and reuse tools and artifacts others have built with Claude. It is on by default for Team accounts, while Enterprise owners must turn it on.",
+      "url": "https://9to5mac.com/2026/12/15/anthropic-launches-explore-for-sharing-claude-tools-at-work/",
+      "relevance": "Could help teams share useful prompts and mini-tools (e.g. UAT case generators), but admins should check sharing settings so sensitive work isn't exposed."
+    }
+  ]
+}

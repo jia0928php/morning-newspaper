@@ -1,349 +1,352 @@
 {
-  "date": "20261229",
-  "date_display": "December 29, 2026",
+  "date": "20261230",
+  "date_display": "December 30, 2026",
   "japanese": {
     "words": [
       {
-        "word": "帽子",
-        "reading": "ぼうし",
-        "romaji": "bōshi",
-        "meaning": "hat"
+        "word": "椅子",
+        "reading": "いす",
+        "romaji": "isu",
+        "meaning": "chair"
       },
       {
-        "word": "眼鏡",
-        "reading": "めがね",
-        "romaji": "megane",
-        "meaning": "glasses"
+        "word": "電話",
+        "reading": "でんわ",
+        "romaji": "denwa",
+        "meaning": "telephone"
       },
       {
-        "word": "時計",
-        "reading": "とけい",
-        "romaji": "tokei",
-        "meaning": "watch / clock"
+        "word": "冷蔵庫",
+        "reading": "れいぞうこ",
+        "romaji": "reizōko",
+        "meaning": "refrigerator"
       },
       {
-        "word": "鞄",
-        "reading": "かばん",
-        "romaji": "kaban",
-        "meaning": "bag"
+        "word": "靴",
+        "reading": "くつ",
+        "romaji": "kutsu",
+        "meaning": "shoes"
       },
       {
-        "word": "服",
-        "reading": "ふく",
-        "romaji": "fuku",
-        "meaning": "clothes"
+        "word": "手袋",
+        "reading": "てぶくろ",
+        "romaji": "tebukuro",
+        "meaning": "gloves"
       }
     ],
     "today": {
-      "theme": "Year-end travel rush",
+      "theme": "Getting ready for New Year's Eve",
       "words": [
         {
-          "word": "渋滞",
-          "reading": "じゅうたい",
-          "romaji": "jūtai",
-          "meaning": "traffic jam",
-          "note": "Expressway jams usually peak around 29–30 December as people head home."
+          "word": "年の瀬",
+          "reading": "としのせ",
+          "romaji": "toshi no se",
+          "meaning": "the last days of the year",
+          "note": "A seasonal phrase for the busy final days of December."
         },
         {
-          "word": "新幹線",
-          "reading": "しんかんせん",
-          "romaji": "shinkansen",
-          "meaning": "bullet train",
-          "note": "Reserved seats sell out quickly for year-end travel."
+          "word": "しめ縄",
+          "reading": "しめなわ",
+          "romaji": "shimenawa",
+          "meaning": "sacred straw rope decoration",
+          "note": "Hung over doors to welcome the New Year god; usually put up by the 30th."
         },
         {
-          "word": "お年玉",
-          "reading": "おとしだま",
-          "romaji": "otoshidama",
-          "meaning": "New Year money gift for children"
+          "word": "黒豆",
+          "reading": "くろまめ",
+          "romaji": "kuromame",
+          "meaning": "sweet black soybeans",
+          "note": "An osechi dish wishing for a year of hard, healthy work."
         },
         {
-          "word": "書き初め",
-          "reading": "かきぞめ",
-          "romaji": "kakizome",
-          "meaning": "first calligraphy of the New Year",
-          "note": "Traditionally done on 2 January."
+          "word": "数の子",
+          "reading": "かずのこ",
+          "romaji": "kazunoko",
+          "meaning": "herring roe",
+          "note": "Another osechi dish, a wish for many children and prosperity."
         },
         {
-          "word": "二十九日",
-          "reading": "にじゅうくにち",
-          "romaji": "nijūkunichi",
-          "meaning": "the 29th (of the month)",
-          "note": "Many avoid putting up New Year decorations today because 9 (ku) sounds like 苦 'suffering'."
+          "word": "買い出し",
+          "reading": "かいだし",
+          "romaji": "kaidashi",
+          "meaning": "stocking-up shopping trip",
+          "note": "Supermarkets are busiest on 30–31 December as people stock up before shops close."
         }
       ]
     },
     "work": {
       "words": [
         {
-          "word": "引き継ぎ",
-          "reading": "ひきつぎ",
-          "romaji": "hikitsugi",
-          "meaning": "handover (of work)",
-          "note": "Done before going on leave or changing roles."
+          "word": "自動返信",
+          "reading": "じどうへんしん",
+          "romaji": "jidō henshin",
+          "meaning": "automatic reply (out-of-office)",
+          "note": "Set one before the holidays so senders know when you are back."
         },
         {
-          "word": "先日は",
-          "reading": "せんじつは",
-          "romaji": "senjitsu wa",
-          "meaning": "the other day…",
-          "note": "Opens an email referring to a recent meeting, e.g. 先日はありがとうございました."
+          "word": "引き続き",
+          "reading": "ひきつづき",
+          "romaji": "hikitsuzuki",
+          "meaning": "continuing / going forward",
+          "note": "引き続きよろしくお願いいたします — 'thank you for your continued support'."
         },
         {
-          "word": "ご教示ください",
-          "reading": "ごきょうじください",
-          "romaji": "go-kyōji kudasai",
-          "meaning": "please advise / please let me know",
-          "note": "Formal way to ask for information or guidance."
+          "word": "見積もり",
+          "reading": "みつもり",
+          "romaji": "mitsumori",
+          "meaning": "quotation / estimate",
+          "note": "見積もりをお願いします — 'please send a quotation'; common with vendors."
         },
         {
-          "word": "差し支えなければ",
-          "reading": "さしつかえなければ",
-          "romaji": "sashitsukae nakereba",
-          "meaning": "if you don't mind",
-          "note": "Softens a request, e.g. asking for a call or a document."
+          "word": "来期",
+          "reading": "らいき",
+          "romaji": "raiki",
+          "meaning": "next (fiscal) period",
+          "note": "Used in planning: 来期の予算 means next period's budget."
         },
         {
-          "word": "担当者",
-          "reading": "たんとうしゃ",
-          "romaji": "tantōsha",
-          "meaning": "person in charge",
-          "note": "Used when asking who handles a task or system."
+          "word": "本番環境",
+          "reading": "ほんばんかんきょう",
+          "romaji": "honban kankyō",
+          "meaning": "production environment",
+          "note": "Opposite of テスト環境 (test environment); key word during change freezes."
         }
       ]
     },
     "sentences": [
       {
-        "japanese": "この帽子はいくらですか。",
-        "reading": "このぼうしはいくらですか。",
-        "romaji": "Kono bōshi wa ikura desu ka.",
-        "english": "How much is this hat?"
+        "japanese": "この椅子に座ってもいいですか。",
+        "reading": "このいすにすわってもいいですか。",
+        "romaji": "Kono isu ni suwatte mo ii desu ka.",
+        "english": "May I sit on this chair?"
       },
       {
-        "japanese": "眼鏡をなくしました。",
-        "reading": "めがねをなくしました。",
-        "romaji": "Megane wo nakushimashita.",
-        "english": "I lost my glasses."
+        "japanese": "寒いので、手袋を忘れないでください。",
+        "reading": "さむいので、てぶくろをわすれないでください。",
+        "romaji": "Samui node, tebukuro o wasurenaide kudasai.",
+        "english": "It's cold, so please don't forget your gloves."
       },
       {
-        "japanese": "高速道路が渋滞しています。",
-        "reading": "こうそくどうろがじゅうたいしています。",
-        "romaji": "Kōsoku dōro ga jūtai shite imasu.",
-        "english": "The expressway is jammed."
+        "japanese": "年の瀬はスーパーが混んでいます。",
+        "reading": "としのせはスーパーがこんでいます。",
+        "romaji": "Toshi no se wa sūpā ga konde imasu.",
+        "english": "Supermarkets are crowded at the end of the year."
       },
       {
-        "japanese": "引き継ぎの資料を作ります。",
-        "reading": "ひきつぎのしりょうをつくります。",
-        "romaji": "Hikitsugi no shiryō wo tsukurimasu.",
-        "english": "I'll prepare the handover documents."
+        "japanese": "一月四日まで自動返信を設定しました。",
+        "reading": "いちがつよっかまでじどうへんしんをせっていしました。",
+        "romaji": "Ichigatsu yokka made jidō henshin o settei shimashita.",
+        "english": "I have set an automatic reply until January 4."
       },
       {
-        "japanese": "担当者はどなたですか。",
-        "reading": "たんとうしゃはどなたですか。",
-        "romaji": "Tantōsha wa donata desu ka.",
-        "english": "Who is the person in charge?"
+        "japanese": "年末年始は本番環境の変更を控えてください。",
+        "reading": "ねんまつねんしはほんばんかんきょうのへんこうをひかえてください。",
+        "romaji": "Nenmatsu nenshi wa honban kankyō no henkō o hikaete kudasai.",
+        "english": "Please avoid changes to the production environment over the New Year holidays."
       }
     ]
   },
   "korean": {
     "words": [
       {
-        "word": "모자",
-        "romanization": "moja",
-        "meaning": "hat"
+        "word": "의자",
+        "romanization": "uija",
+        "meaning": "chair"
       },
       {
-        "word": "안경",
-        "romanization": "angyeong",
-        "meaning": "glasses"
+        "word": "전화기",
+        "romanization": "jeonhwagi",
+        "meaning": "telephone"
       },
       {
-        "word": "시계",
-        "romanization": "sigye",
-        "meaning": "watch / clock"
+        "word": "냉장고",
+        "romanization": "naengjanggo",
+        "meaning": "refrigerator"
       },
       {
-        "word": "가방",
-        "romanization": "gabang",
-        "meaning": "bag"
+        "word": "신발",
+        "romanization": "sinbal",
+        "meaning": "shoes"
       },
       {
-        "word": "옷",
-        "romanization": "ot",
-        "meaning": "clothes"
+        "word": "장갑",
+        "romanization": "janggap",
+        "meaning": "gloves"
       }
     ],
     "today": {
-      "theme": "Winter days at year-end in Korea",
+      "theme": "Getting ready for New Year's Eve",
       "words": [
         {
-          "word": "교통 체증",
-          "romanization": "gyotong chejeung",
-          "meaning": "traffic jam"
+          "word": "한 해 마무리",
+          "romanization": "han hae mamuri",
+          "meaning": "wrapping up the year",
+          "note": "Common in year-end greetings: 한 해 마무리 잘 하세요."
         },
         {
-          "word": "세뱃돈",
-          "romanization": "sebaetdon",
-          "meaning": "New Year money gift",
-          "note": "Given to children after they bow to elders, mainly at Seollal."
+          "word": "장보기",
+          "romanization": "jangbogi",
+          "meaning": "grocery shopping",
+          "note": "Markets get busy before New Year as families buy food."
         },
         {
-          "word": "시상식",
-          "romanization": "sisangsik",
-          "meaning": "awards ceremony",
-          "note": "TV networks hold big year-end awards shows in late December."
+          "word": "귀성길",
+          "romanization": "gwiseonggil",
+          "meaning": "the trip back to one's hometown",
+          "note": "Mostly used for Seollal and Chuseok, when highways are packed."
         },
         {
-          "word": "붕어빵",
-          "romanization": "bungeoppang",
-          "meaning": "fish-shaped pastry with red bean filling",
-          "note": "A classic winter street snack."
+          "word": "덕담",
+          "romanization": "deokdam",
+          "meaning": "words of good wishes",
+          "note": "Elders give 덕담 to younger people at New Year."
         },
         {
-          "word": "핫팩",
-          "romanization": "hatpaek",
-          "meaning": "disposable hand warmer"
+          "word": "카운트다운",
+          "romanization": "kaunteudaun",
+          "meaning": "countdown",
+          "note": "A loanword from English."
         }
       ]
     },
     "work": {
       "words": [
         {
-          "word": "인수인계",
-          "romanization": "insuingye",
-          "meaning": "handover (of work)",
-          "note": "Done before leave, resignation or role changes."
+          "word": "자동 응답",
+          "romanization": "jadong eungdap",
+          "meaning": "automatic reply (out-of-office)",
+          "note": "Set one before the holidays so senders know when you are back."
         },
         {
-          "word": "지난번에",
-          "romanization": "jinanbeone",
-          "meaning": "last time / the other day",
-          "note": "Refers back to a previous meeting or email."
+          "word": "계속해서",
+          "romanization": "gyesokaeseo",
+          "meaning": "continuously / going forward",
+          "note": "계속해서 잘 부탁드립니다 — 'thank you for your continued support'."
         },
         {
-          "word": "괜찮으시다면",
-          "romanization": "gwaenchaneusidamyeon",
-          "meaning": "if it's okay with you",
-          "note": "Softens a request politely."
+          "word": "견적서",
+          "romanization": "gyeonjeokseo",
+          "meaning": "quotation (document)",
+          "note": "견적서 보내 주세요 — 'please send a quotation'."
         },
         {
-          "word": "담당자",
-          "romanization": "damdangja",
-          "meaning": "person in charge",
-          "note": "Used when asking who handles a task, e.g. 담당자분 성함이 어떻게 되세요?"
+          "word": "내년도",
+          "romanization": "naenyeondo",
+          "meaning": "next (fiscal) year",
+          "note": "Used for budgets and plans: 내년도 예산."
         },
         {
-          "word": "의견",
-          "romanization": "uigyeon",
-          "meaning": "opinion, feedback",
-          "note": "e.g. 의견 주시면 감사하겠습니다 = I'd appreciate your feedback."
+          "word": "운영 환경",
+          "romanization": "unyeong hwangyeong",
+          "meaning": "production environment",
+          "note": "Opposite of 테스트 환경 (test environment)."
         }
       ]
     },
     "sentences": [
       {
-        "korean": "이 모자 얼마예요?",
-        "romanization": "I moja eolmayeyo?",
-        "english": "How much is this hat?"
+        "korean": "이 의자에 앉아도 돼요?",
+        "romanization": "I uija-e anjado dwaeyo?",
+        "english": "May I sit on this chair?"
       },
       {
-        "korean": "안경을 새로 샀어요.",
-        "romanization": "Angyeongeul saero sasseoyo.",
-        "english": "I bought new glasses."
+        "korean": "추우니까 장갑을 꼭 챙기세요.",
+        "romanization": "Chuunikka janggabeul kkok chaenggiseyo.",
+        "english": "It's cold, so be sure to bring your gloves."
       },
       {
-        "korean": "고속도로가 많이 막혀요.",
-        "romanization": "Gosokdoroga mani makhyeoyo.",
-        "english": "The expressway is very congested."
+        "korean": "연말이라 마트가 붐벼요.",
+        "romanization": "Yeonmarira mateuga bumbyeoyo.",
+        "english": "It's the end of the year, so the supermarket is crowded."
       },
       {
-        "korean": "담당자가 누구예요?",
-        "romanization": "Damdangjaga nuguyeyo?",
-        "english": "Who is the person in charge?"
+        "korean": "1월 4일까지 자동 응답을 설정했어요.",
+        "romanization": "Irwol sail kkaji jadong eungdabeul seoljeonghaesseoyo.",
+        "english": "I set an automatic reply until January 4."
       },
       {
-        "korean": "인수인계 자료를 준비하겠습니다.",
-        "romanization": "Insuingye jaryoreul junbihagetseumnida.",
-        "english": "I'll prepare the handover materials."
+        "korean": "연말연시에는 운영 환경 변경을 자제해 주세요.",
+        "romanization": "Yeonmaryeonsieneun unyeong hwangyeong byeongyeongeul jajehae juseyo.",
+        "english": "Please avoid changes to the production environment over the year-end holidays."
       }
     ]
   },
   "ai_news": [
     {
-      "title": "OpenAI reportedly running behind its fourth-quarter sales targets",
-      "source": "Crypto Briefing (FT report)",
-      "published_date": "December 28, 2026",
-      "summary": "The Financial Times reports OpenAI is behind its own sales targets for the fourth quarter and burned about $13.5 billion in cash in its latest quarter. The company is still planning an IPO in 2027 at a valuation above $1 trillion.",
-      "url": "https://cryptobriefing.com/openai-behind-fourth-quarter-sales-targets/",
-      "relevance": "Pressure on AI vendors' revenue may bring price changes in 2027; keep AI integrations flexible enough to switch providers."
+      "title": "Google says hackers stole code for its Gemini 4 models in a Christmas-week breach",
+      "source": "CNBC",
+      "published_date": "December 29, 2026",
+      "summary": "Google disclosed in an SEC filing that an attacker accessed its systems on December 24–25 and took code related to its Gemini 4 'Hydrogen' and 'Carbon' models. The company said it is investigating and has notified authorities.",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "relevance": "A reminder to review vendor security notices and access logs for AI tools your CRM and marketing teams rely on, especially over holiday change freezes."
     },
     {
-      "title": "India opens consultation on AI rules, including who pays when AI agents overstep",
-      "source": "Tech Times",
-      "published_date": "December 25, 2026",
-      "summary": "India's IT ministry (MeitY) released a consultation paper asking how liability should be shared when AI agents make payments, share personal data or act beyond the authority a user gave them. Proposed safeguards include verifiable agent identities, revocable permissions and action logs, with comments due January 31, 2027.",
-      "url": "https://www.techtimes.com/articles/332985/20261225/ai-agent-liability-india-opens-consultation-who-pays-when-agents-exceed-user-authority",
-      "relevance": "Asian regulators are starting to define rules for agentic commerce, relevant if AI agents ever handle payments or customer data across our markets."
+      "title": "Meta's AI chief privately predicted AI will replace workers, contradicting Zuckerberg (NYT report)",
+      "source": "Investing.com (citing The New York Times)",
+      "published_date": "December 29, 2026",
+      "summary": "A recording obtained by The New York Times has Meta chief AI officer Alexandr Wang saying AI will become better than humans at most jobs and replace many workers. That clashes with Mark Zuckerberg's public line that AI will mainly support people.",
+      "url": "https://investing.com/news/stock-market-news/meta-ai-chief-said-ai-will-be-better-than-humans-contradicted-zuckerberg--nyt-5106493",
+      "relevance": "Useful context for change-management talks with store and CRM teams worried about what AI automation means for their roles."
     },
     {
-      "title": "Google DeepMind adds a real-time security oversight agent for AI agents",
-      "source": "Google DeepMind",
-      "published_date": "December 21, 2026",
-      "summary": "DeepMind described a built-in oversight agent that checks AI agents' actions before they run, which in Gray Swan testing cut successful prompt-injection attacks by roughly 2–3x. About 99% of actions in Google's internal workflows pass through without interruption.",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "relevance": "A useful model for securing our own AI agents: add a check step before any action that writes to CRM, sends messages or moves data."
-    },
-    {
-      "title": "Google Flow agent can now plan and produce 60-second videos (early access)",
-      "source": "Google Blog",
-      "published_date": "December 15, 2026",
-      "summary": "Google's redesigned Flow agent plans, generates, scores and edits multi-shot videos up to 60 seconds long in one chat, with synced narration. It is in early access for Google AI Ultra subscribers on desktop web, with a wider rollout planned for early 2027.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "relevance": "AI-made short videos could speed up social and campaign content production; brand, rights and approval rules will matter."
+      "title": "Microsoft AI chief Suleyman predicts AI will match humans on most knowledge work in 2027",
+      "source": "IBTimes UK",
+      "published_date": "December 2026",
+      "summary": "Mustafa Suleyman said he expects AI systems to reach human-level performance on most professional, computer-based tasks during 2027. He made the prediction at a Fortune event; the exact date of the remarks was not clear from coverage.",
+      "url": "https://www.ibtimes.co.uk/microsoft-ai-chief-predicts-human-level-skills-2027-1839568",
+      "relevance": "Signals that Copilot-style agents will push deeper into office work in 2027, worth factoring into next year's application roadmap and budget."
     }
   ],
   "sfdc_news": [
     {
-      "title": "IBM and Salesforce see an AI 'reckoning' in 2027",
-      "source": "The Manila Times",
-      "published_date": "December 27, 2026",
-      "summary": "IBM's ASEAN leaders predict that AI's authority will grow faster than security and governance in 2027, while Salesforce's 2027 predictions cite Gartner's estimate that more than 40% of agentic AI projects will be cancelled by the end of 2027. Both point to a shake-out where only well-governed AI projects survive.",
-      "url": "https://manilatimes.net/2026/12/27/business/sunday-business-it/ibm-salesforce-see-ai-reckoning-in-2027/2497691",
-      "relevance": "Good framing for 2027 planning: prioritise a few Agentforce or AI use cases with clear owners, data quality and governance rather than many pilots."
+      "title": "Salesforce works with Philippine companies on Filipino and Taglish customer-service AI agents",
+      "source": "BusinessWorld",
+      "published_date": "December 29, 2026",
+      "summary": "Salesforce is partnering with Philippine enterprises to build Agentforce service agents that understand Filipino and Taglish, the everyday mix of Tagalog and English. The goal is more natural customer conversations in local languages.",
+      "url": "https://bworldonline.com/corporate/2026/12/29/803788/salesforce-taps-philippine-enterprises-for-filipino-taglish-ai-agents",
+      "relevance": "Shows Agentforce moving toward Southeast Asian languages and code-mixing, relevant if you serve customers in Singlish, Malay or other regional markets."
     },
     {
-      "title": "Braze director files to sell about $14.2M of shares ahead of Salesforce deal vote (reported)",
-      "source": "Kalkine",
-      "published_date": "December 24, 2026",
-      "summary": "A Form 144 notice reported by Kalkine shows Braze director Neeraj Agrawal proposing to sell 304,120 shares, worth about $14.2 million. A Form 144 is a notice of intent, not a completed sale, and we could not find the filing on EDGAR to confirm it.",
-      "url": "https://kalkine.com/news/announcements/braze-director-neeraj-agrawal-files-to-sell-304120-shares",
-      "relevance": "Minor in itself, but a reminder the Salesforce–Braze deal is progressing toward the January 12 vote."
+      "title": "Benioff: attempts to steal Salesforce customer data up 12x since October",
+      "source": "Benzinga",
+      "published_date": "December 2026",
+      "summary": "Marc Benioff said attempts to steal customer data have risen about twelvefold since October as attackers use AI. He added that around 93% of Salesforce and Slack public endpoints now use hybrid post-quantum (ML-KEM) encryption.",
+      "url": "https://benzinga.com/markets/tech/26/12/64470151/salesforce-marc-benioff-ai-cybersecurity",
+      "relevance": "A prompt to recheck connected-app permissions, API user access and MFA on your Salesforce org before the new year."
+    },
+    {
+      "title": "Salesforce's Koa Decisions model tops an independent decision-making benchmark",
+      "source": "Artificial Analysis",
+      "published_date": "December 17, 2026",
+      "summary": "Salesforce's Koa Decisions (Preview) scored 81 on the Artificial Analysis Decision Index, the top result, with a median response time of about 251 ms. It is free to try in preview through the Agentforce Labs API.",
+      "url": "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview",
+      "relevance": "Fast decision models could power real-time routing and next-best-action in Service Cloud, worth a sandbox test before committing budget."
     }
   ],
   "claude_news": [
     {
-      "title": "Anthropic disables a device-check scanner in Claude Desktop after privacy backlash (reported)",
-      "source": "BleepingComputer",
-      "published_date": "December 2026",
-      "summary": "BleepingComputer reports Anthropic removed a device-fingerprinting check from the Claude Desktop app on Windows and macOS after a researcher found it collecting system information. Anthropic reportedly said it was an experiment to block account resellers on some accounts.",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-      "relevance": "Keep Claude Desktop updated and check with IT security which data AI desktop apps collect before approving them on work machines."
+      "title": "Anthropic confirms it ended the 'Umber Finch' device test in Claude Desktop and is deleting the data",
+      "source": "PYMNTS",
+      "published_date": "December 29, 2026",
+      "summary": "Update to yesterday's story: Anthropic confirmed the fraud-prevention test ran from December 15 to 27 on under 10% of Free, Pro, Max and Ultra accounts, and that it has stopped the test and is deleting the data. It also turned the check off in the iOS and Android apps.",
+      "url": "https://pymnts.com/news/artificial-intelligence/2026/anthropic-pulls-anti-fraud-test-over-privacy-worries",
+      "relevance": "Gives IT a clear answer for any staff who asked about Claude Desktop scanning their devices; consider noting it in your AI-tool risk register."
     },
     {
-      "title": "Structured Outputs v2: Claude Opus 5.6 and Sonnet 5.6 no longer guarantee schema-matching JSON",
-      "source": "Claude Changelog",
-      "published_date": "December 21, 2026",
-      "summary": "Anthropic's changelog says Opus 5.6 and Sonnet 5.6 use Structured Outputs v2, a breaking change: the API no longer guarantees that JSON outputs or strict tool calls match your schema. In rare cases a response may not match, and a stop reason tells you when.",
-      "url": "https://claude.com/changelog/structured-outputs-v2",
-      "relevance": "Any integration that parses Claude's JSON (e.g. to update SFDC or Braze) must validate output and handle failures before switching to the 5.6 models."
+      "title": "Insiders call Anthropic's six-week pause 'meaningless' (Axios scoop)",
+      "source": "Axios",
+      "published_date": "December 22, 2026",
+      "summary": "Axios reports that people inside Anthropic describe the company's announced six-week pause as having little real effect on safety work. Anthropic has not confirmed this characterisation.",
+      "url": "https://axios.com/2026/12/22/anthropic-ai-pause-safety-research",
+      "relevance": "Worth tracking for vendor-risk reviews, since pauses or policy shifts could affect Claude roadmaps your team depends on."
     },
     {
-      "title": "Anthropic launches Explore for sharing tools built with Claude at work",
-      "source": "9to5Mac",
-      "published_date": "December 15, 2026",
-      "summary": "Explore is a new page in Claude where colleagues can find and reuse tools and artifacts others have built with Claude. It is on by default for Team accounts, while Enterprise owners must turn it on.",
-      "url": "https://9to5mac.com/2026/12/15/anthropic-launches-explore-for-sharing-claude-tools-at-work/",
-      "relevance": "Could help teams share useful prompts and mini-tools (e.g. UAT case generators), but admins should check sharing settings so sensitive work isn't exposed."
+      "title": "Claude can now save website logins for browser tasks (beta, US)",
+      "source": "Claude changelog",
+      "published_date": "December 18, 2026",
+      "summary": "Saved Logins lets Claude sign in to websites during browser tasks without seeing the password field; passwords cannot be viewed or exported. It is rolling out to Pro, Max and Ultra users in the US, with an 'Always allow' mode for unattended scheduled tasks.",
+      "url": "https://claude.com/changelog/saved-logins-for-browser-tasks",
+      "relevance": "Could let agents log in to tools like Braze or Amplitude dashboards, so set a policy on which business accounts staff may store before it reaches Singapore."
     }
   ]
 }

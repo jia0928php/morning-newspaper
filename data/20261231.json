@@ -1,0 +1,360 @@
+{
+  "date": "20261231",
+  "date_display": "December 31, 2026",
+  "japanese": {
+    "words": [
+      {
+        "word": "階段",
+        "reading": "かいだん",
+        "romaji": "kaidan",
+        "meaning": "stairs"
+      },
+      {
+        "word": "台所",
+        "reading": "だいどころ",
+        "romaji": "daidokoro",
+        "meaning": "kitchen"
+      },
+      {
+        "word": "歯ブラシ",
+        "reading": "はブラシ",
+        "romaji": "haburashi",
+        "meaning": "toothbrush"
+      },
+      {
+        "word": "皿",
+        "reading": "さら",
+        "romaji": "sara",
+        "meaning": "plate / dish"
+      },
+      {
+        "word": "布団",
+        "reading": "ふとん",
+        "romaji": "futon",
+        "meaning": "futon bedding"
+      }
+    ],
+    "today": {
+      "theme": "New Year's Eve",
+      "words": [
+        {
+          "word": "良いお年を",
+          "reading": "よいおとしを",
+          "romaji": "yoi otoshi o",
+          "meaning": "Have a good New Year (said before 1 January)",
+          "note": "Only used before the New Year; from 1 January you say あけましておめでとうございます."
+        },
+        {
+          "word": "振り返る",
+          "reading": "ふりかえる",
+          "romaji": "furikaeru",
+          "meaning": "to look back on",
+          "note": "今年を振り返る — 'look back on this year'; common in year-end posts and meetings."
+        },
+        {
+          "word": "カウントダウン",
+          "reading": "かうんとだうん",
+          "romaji": "kauntodaun",
+          "meaning": "countdown",
+          "note": "Big countdown events are held in Shibuya and at theme parks."
+        },
+        {
+          "word": "晴れ着",
+          "reading": "はれぎ",
+          "romaji": "haregi",
+          "meaning": "festive best clothes (often kimono)",
+          "note": "Worn for the first shrine visit and New Year celebrations."
+        },
+        {
+          "word": "新年",
+          "reading": "しんねん",
+          "romaji": "shinnen",
+          "meaning": "the New Year",
+          "note": "Formal word, as in 新年会 (New Year party) and 新年のご挨拶."
+        }
+      ]
+    },
+    "work": {
+      "words": [
+        {
+          "word": "本年中は大変お世話になりました",
+          "reading": "ほんねんちゅうはたいへんおせわになりました",
+          "romaji": "honnenchū wa taihen osewa ni narimashita",
+          "meaning": "Thank you for all your help this year",
+          "note": "Standard closing line in year-end emails to clients and partners."
+        },
+        {
+          "word": "営業開始",
+          "reading": "えいぎょうかいし",
+          "romaji": "eigyō kaishi",
+          "meaning": "business resumes / opening",
+          "note": "Used in holiday notices: 一月四日より営業開始."
+        },
+        {
+          "word": "休業",
+          "reading": "きゅうぎょう",
+          "romaji": "kyūgyō",
+          "meaning": "closed for business",
+          "note": "年末年始休業 — 'closed for the year-end holidays'; for company or store notices."
+        },
+        {
+          "word": "申し送り",
+          "reading": "もうしおくり",
+          "romaji": "mōshiokuri",
+          "meaning": "handover notes",
+          "note": "Notes passed to the next person or shift, e.g. for on-call cover over holidays."
+        },
+        {
+          "word": "締め切り",
+          "reading": "しめきり",
+          "romaji": "shimekiri",
+          "meaning": "deadline",
+          "note": "締め切りは一月八日です — 'the deadline is January 8'."
+        }
+      ]
+    },
+    "sentences": [
+      {
+        "japanese": "階段に気をつけてください。",
+        "reading": "かいだんにきをつけてください。",
+        "romaji": "Kaidan ni ki o tsukete kudasai.",
+        "english": "Please be careful on the stairs."
+      },
+      {
+        "japanese": "台所でお皿を洗います。",
+        "reading": "だいどころでおさらをあらいます。",
+        "romaji": "Daidokoro de osara o araimasu.",
+        "english": "I wash the dishes in the kitchen."
+      },
+      {
+        "japanese": "今年一年を振り返りましょう。",
+        "reading": "ことしいちねんをふりかえりましょう。",
+        "romaji": "Kotoshi ichinen o furikaerimashō.",
+        "english": "Let's look back on this past year."
+      },
+      {
+        "japanese": "一月四日から営業開始です。",
+        "reading": "いちがつよっかからえいぎょうかいしです。",
+        "romaji": "Ichigatsu yokka kara eigyō kaishi desu.",
+        "english": "We reopen for business from January 4."
+      },
+      {
+        "japanese": "良いお年をお迎えください。",
+        "reading": "よいおとしをおむかえください。",
+        "romaji": "Yoi otoshi o omukae kudasai.",
+        "english": "Please have a wonderful New Year."
+      }
+    ]
+  },
+  "korean": {
+    "words": [
+      {
+        "word": "계단",
+        "romanization": "gyedan",
+        "meaning": "stairs"
+      },
+      {
+        "word": "부엌",
+        "romanization": "bueok",
+        "meaning": "kitchen"
+      },
+      {
+        "word": "칫솔",
+        "romanization": "chitsol",
+        "meaning": "toothbrush"
+      },
+      {
+        "word": "접시",
+        "romanization": "jeopsi",
+        "meaning": "plate / dish"
+      },
+      {
+        "word": "이불",
+        "romanization": "ibul",
+        "meaning": "blanket / duvet"
+      }
+    ],
+    "today": {
+      "theme": "New Year's Eve",
+      "words": [
+        {
+          "word": "보신각",
+          "romanization": "Bosingak",
+          "meaning": "Bosingak bell pavilion (Seoul)",
+          "note": "Crowds gather here on 31 December to hear the midnight bell."
+        },
+        {
+          "word": "타종 행사",
+          "romanization": "tajong haengsa",
+          "meaning": "bell-ringing ceremony",
+          "note": "The bell is struck 33 times at midnight to welcome the New Year."
+        },
+        {
+          "word": "새해 복 많이 받으세요",
+          "romanization": "saehae bok mani badeuseyo",
+          "meaning": "Happy New Year (lit. receive lots of luck)",
+          "note": "The standard New Year greeting; fine from today onwards."
+        },
+        {
+          "word": "마지막 날",
+          "romanization": "majimak nal",
+          "meaning": "the last day",
+          "note": "올해 마지막 날 — 'the last day of this year'."
+        },
+        {
+          "word": "돌아보다",
+          "romanization": "doraboda",
+          "meaning": "to look back on",
+          "note": "Common in year-end reflections: 한 해를 돌아보다."
+        }
+      ]
+    },
+    "work": {
+      "words": [
+        {
+          "word": "그동안 감사했습니다",
+          "romanization": "geudongan gamsahaetseumnida",
+          "meaning": "Thank you for everything so far",
+          "note": "Polite closing for year-end emails or when a project ends."
+        },
+        {
+          "word": "업무 시작",
+          "romanization": "eommu sijak",
+          "meaning": "work resumes",
+          "note": "Used in holiday notices: 1월 4일 업무 시작."
+        },
+        {
+          "word": "휴무",
+          "romanization": "humu",
+          "meaning": "closed / day off",
+          "note": "연말 휴무 — 'closed for year-end'; for office or store notices."
+        },
+        {
+          "word": "마감일",
+          "romanization": "magamil",
+          "meaning": "deadline (date)",
+          "note": "마감일은 1월 8일입니다 — 'the deadline is January 8'."
+        },
+        {
+          "word": "시무식",
+          "romanization": "simusik",
+          "meaning": "New Year work-opening ceremony",
+          "note": "Held on the first workday of January in many Korean companies."
+        }
+      ]
+    },
+    "sentences": [
+      {
+        "korean": "계단 조심하세요.",
+        "romanization": "Gyedan josimhaseyo.",
+        "english": "Please watch the stairs."
+      },
+      {
+        "korean": "부엌에서 접시를 씻어요.",
+        "romanization": "Bueogeseo jeopsireul ssiseoyo.",
+        "english": "I wash the plates in the kitchen."
+      },
+      {
+        "korean": "올해를 돌아보는 시간을 가져요.",
+        "romanization": "Olhaereul doraboneun siganeul gajyeoyo.",
+        "english": "Let's take time to look back on this year."
+      },
+      {
+        "korean": "1월 4일부터 업무를 시작합니다.",
+        "romanization": "Irwol sail buteo eommureul sijakamnida.",
+        "english": "Work resumes from January 4."
+      },
+      {
+        "korean": "모두 새해 복 많이 받으세요.",
+        "romanization": "Modu saehae bok mani badeuseyo.",
+        "english": "Happy New Year, everyone."
+      }
+    ]
+  },
+  "ai_news": [
+    {
+      "title": "Oracle reportedly lines up to $15.7 billion from Broadcom to buy OpenAI's custom chips",
+      "source": "CNBC (citing The Information)",
+      "published_date": "December 30, 2026",
+      "summary": "Oracle has reportedly arranged to borrow up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeño inference chips, with funds available through 2029 at a fixed 5.5% rate. The deal could reduce OpenAI's reliance on Nvidia; the companies have not confirmed the details.",
+      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "relevance": "Shows how much money is going into AI compute, which will shape the price and availability of the AI features built into tools like Salesforce and Braze."
+    },
+    {
+      "title": "Meta's AI chief apologises for a slur in leaked audio but stands by his AI predictions",
+      "source": "CNN",
+      "published_date": "December 30, 2026",
+      "summary": "Follow-up to yesterday's story: Alexandr Wang apologised for using a slur to describe 'stupid' humans in a private recording published by The New York Times. He said his words were taken out of context but did not withdraw his view that AI will replace many workers.",
+      "url": "https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk",
+      "relevance": "A reminder that how leaders talk about AI and jobs affects staff trust, worth keeping in mind when introducing AI tools to store and CRM teams."
+    },
+    {
+      "title": "Microsoft AI chief Suleyman warns a disaster could force a global AI pause in 2027",
+      "source": "Benzinga",
+      "published_date": "December 2026",
+      "summary": "Mustafa Suleyman predicted that AI-driven cyberattacks and rogue agents will cause disasters in 2027 that push world leaders to pause AI. He said self-improving AI needs regulation and a coordinated slowdown now; these are his predictions, not Microsoft policy.",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64497203/microsoft-ai-ceo-predicts-disaster-will-force-world-leaders-to-pause-ai",
+      "relevance": "Supports building approval steps and kill switches into any AI agents you connect to customer data in 2027."
+    }
+  ],
+  "sfdc_news": [
+    {
+      "title": "Braze files fresh reminder urging shareholders to approve the Salesforce merger",
+      "source": "Kalkine Media",
+      "published_date": "December 30, 2026",
+      "summary": "Braze filed additional proxy materials (DEFA14A) on December 30 urging stockholders to vote for its proposed merger with Salesforce, saying the special meeting is fast approaching. Law firms have announced investigations into whether the $47.50-per-share cash offer is fair.",
+      "url": "https://kalkine.com/news/announcements/braze-stockholders-urged-to-vote-on-salesforce-merger",
+      "relevance": "The vote is a key step before Braze becomes part of Salesforce, so start noting which Braze contracts, APIs and roadmap items you need to confirm after the deal."
+    },
+    {
+      "title": "Braze director completes about $14.2M share sale",
+      "source": "Investing.com",
+      "published_date": "December 30, 2026",
+      "summary": "Follow-up to the planned-sale filing in the December 29 edition: director Neeraj Agrawal sold a combined 304,120 Braze shares from a family trust on December 28 and 29 at around $46.70 each. The price sits just below Salesforce's $47.50 offer.",
+      "url": "https://investing.com/news/insider-trading-news/braze-director-neeraj-agrawal-sells-142m-in-company-stock-93CH-5108093",
+      "relevance": "Insiders selling close to the offer price suggests the market expects the Salesforce deal to close, so plan for it."
+    },
+    {
+      "title": "Salesforce shares edge up but are still down about 21% over the past month",
+      "source": "JKN News",
+      "published_date": "December 30, 2026",
+      "summary": "Salesforce stock closed at $158.01 on December 30, up 1.1%, amid continued volatility in software stocks. The shares are still down about 21% over the past month as investors worry about AI's impact on software makers.",
+      "url": "https://news.jkn.co.kr/editions/english/post/1213345",
+      "relevance": "Pressure on Salesforce's share price can lead to pricing and packaging changes, so watch for this at your next CRM renewal."
+    }
+  ],
+  "claude_news": [
+    {
+      "title": "Anthropic reportedly blocked hacking attempts similar to the Google breach",
+      "source": "Investing.com",
+      "published_date": "December 30, 2026",
+      "summary": "Anthropic reportedly detected and blocked attempted intrusions into its systems similar to the one Google disclosed this week, and found no evidence that anything was stolen. Anthropic's own statement on this had not been published at the time of the report, so treat the details as reported, not confirmed.",
+      "url": "https://www.investing.com/news/stock-market-news/anthropic-foiled-hack-attempts-similar-to-google-breach--report-5107716",
+      "relevance": "Attackers are targeting AI vendors directly, so make sure your vendor-risk reviews cover how AI providers protect your data."
+    },
+    {
+      "title": "Claude Desktop privacy backlash tests Anthropic's safety pitch",
+      "source": "CNBC",
+      "published_date": "December 30, 2026",
+      "summary": "Follow-up to this week's coverage: CNBC notes this is the second time in six months that Anthropic has removed data-collection code after outside researchers found it. Critics say it undercuts the company's image as the safety-focused AI lab, and Anthropic has promised more transparency about future tests.",
+      "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+      "relevance": "Useful background if your company is deciding which desktop AI apps staff may install on work laptops."
+    },
+    {
+      "title": "Anthropic shares up 66% in a month as Rosenblatt raises its price target",
+      "source": "24/7 Wall St.",
+      "published_date": "December 30, 2026",
+      "summary": "Anthropic stock has risen about 66% over the past month, and Rosenblatt has raised its price target. The article also quotes Elon Musk commenting on his past dispute with Anthropic over access to Claude.",
+      "url": "https://247wallst.com/investing/2026/12/30/to-be-clear-they-did-not-cut-us-off-i-cut-them-off-says-elon-musk-anthropic-is-up-66-in-a-month-as-rosenblatt-lifts-its-target/",
+      "relevance": "Strong investor backing suggests Anthropic will keep investing in enterprise features, which matters if you use Claude for work."
+    },
+    {
+      "title": "Claude desktop update bundles Claude Code 2.1.358 with SSH, memory and admin-control improvements",
+      "source": "Releasebot (release tracker)",
+      "published_date": "December 30, 2026",
+      "summary": "A Claude desktop update bundles Claude Code 2.1.358, with more reliable SSH sessions, browser and task fixes, expanded memory and media support, and new admin controls. The date and details come from a third-party release tracker.",
+      "url": "https://releasebot.io/updates/anthropic/claude",
+      "relevance": "New admin controls help IT manage how Claude Code is used if developers or analysts on your team adopt it."
+    }
+  ]
+}

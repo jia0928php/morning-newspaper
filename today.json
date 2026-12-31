@@ -1,360 +1,360 @@
 {
-  "date": "20261231",
-  "date_display": "December 31, 2026",
+  "date": "20270101",
+  "date_display": "January 1, 2027",
   "japanese": {
     "words": [
       {
-        "word": "階段",
-        "reading": "かいだん",
-        "romaji": "kaidan",
-        "meaning": "stairs"
+        "word": "公園",
+        "reading": "こうえん",
+        "romaji": "kōen",
+        "meaning": "park"
       },
       {
-        "word": "台所",
-        "reading": "だいどころ",
-        "romaji": "daidokoro",
-        "meaning": "kitchen"
+        "word": "雪",
+        "reading": "ゆき",
+        "romaji": "yuki",
+        "meaning": "snow"
       },
       {
-        "word": "歯ブラシ",
-        "reading": "はブラシ",
-        "romaji": "haburashi",
-        "meaning": "toothbrush"
+        "word": "花",
+        "reading": "はな",
+        "romaji": "hana",
+        "meaning": "flower"
       },
       {
-        "word": "皿",
-        "reading": "さら",
-        "romaji": "sara",
-        "meaning": "plate / dish"
+        "word": "犬",
+        "reading": "いぬ",
+        "romaji": "inu",
+        "meaning": "dog"
       },
       {
-        "word": "布団",
-        "reading": "ふとん",
-        "romaji": "futon",
-        "meaning": "futon bedding"
+        "word": "猫",
+        "reading": "ねこ",
+        "romaji": "neko",
+        "meaning": "cat"
       }
     ],
     "today": {
-      "theme": "New Year's Eve",
+      "theme": "New Year's Day (Ganjitsu)",
       "words": [
         {
-          "word": "良いお年を",
-          "reading": "よいおとしを",
-          "romaji": "yoi otoshi o",
-          "meaning": "Have a good New Year (said before 1 January)",
-          "note": "Only used before the New Year; from 1 January you say あけましておめでとうございます."
+          "word": "元日",
+          "reading": "がんじつ",
+          "romaji": "ganjitsu",
+          "meaning": "New Year's Day (1 January)",
+          "note": "元旦 (gantan) means the morning of 1 January."
         },
         {
-          "word": "振り返る",
-          "reading": "ふりかえる",
-          "romaji": "furikaeru",
-          "meaning": "to look back on",
-          "note": "今年を振り返る — 'look back on this year'; common in year-end posts and meetings."
+          "word": "あけましておめでとうございます",
+          "reading": "あけましておめでとうございます",
+          "romaji": "akemashite omedetō gozaimasu",
+          "meaning": "Happy New Year",
+          "note": "Said from 1 January, usually until around mid-January."
         },
         {
-          "word": "カウントダウン",
-          "reading": "かうんとだうん",
-          "romaji": "kauntodaun",
-          "meaning": "countdown",
-          "note": "Big countdown events are held in Shibuya and at theme parks."
+          "word": "初日の出",
+          "reading": "はつひので",
+          "romaji": "hatsuhinode",
+          "meaning": "first sunrise of the year",
+          "note": "People climb mountains or go to the coast to watch it."
         },
         {
-          "word": "晴れ着",
-          "reading": "はれぎ",
-          "romaji": "haregi",
-          "meaning": "festive best clothes (often kimono)",
-          "note": "Worn for the first shrine visit and New Year celebrations."
+          "word": "年賀状",
+          "reading": "ねんがじょう",
+          "romaji": "nengajō",
+          "meaning": "New Year greeting card",
+          "note": "Posted in December and delivered on 1 January."
         },
         {
-          "word": "新年",
-          "reading": "しんねん",
-          "romaji": "shinnen",
-          "meaning": "the New Year",
-          "note": "Formal word, as in 新年会 (New Year party) and 新年のご挨拶."
+          "word": "雑煮",
+          "reading": "ぞうに",
+          "romaji": "zōni",
+          "meaning": "New Year rice-cake soup",
+          "note": "Each region has its own style, such as clear or miso broth."
         }
       ]
     },
     "work": {
       "words": [
         {
-          "word": "本年中は大変お世話になりました",
-          "reading": "ほんねんちゅうはたいへんおせわになりました",
-          "romaji": "honnenchū wa taihen osewa ni narimashita",
-          "meaning": "Thank you for all your help this year",
-          "note": "Standard closing line in year-end emails to clients and partners."
+          "word": "今年もよろしくお願いいたします",
+          "reading": "ことしもよろしくおねがいいたします",
+          "romaji": "kotoshi mo yoroshiku onegai itashimasu",
+          "meaning": "I look forward to working with you again this year",
+          "note": "The standard line in the first emails and meetings of January."
         },
         {
-          "word": "営業開始",
-          "reading": "えいぎょうかいし",
-          "romaji": "eigyō kaishi",
-          "meaning": "business resumes / opening",
-          "note": "Used in holiday notices: 一月四日より営業開始."
+          "word": "仕事始め",
+          "reading": "しごとはじめ",
+          "romaji": "shigoto hajime",
+          "meaning": "first workday of the year",
+          "note": "Usually 4 January for many Japanese companies."
         },
         {
-          "word": "休業",
-          "reading": "きゅうぎょう",
-          "romaji": "kyūgyō",
-          "meaning": "closed for business",
-          "note": "年末年始休業 — 'closed for the year-end holidays'; for company or store notices."
+          "word": "抱負",
+          "reading": "ほうふ",
+          "romaji": "hōfu",
+          "meaning": "aspirations / New Year resolution",
+          "note": "新年の抱負 — often asked in the first team meeting."
         },
         {
-          "word": "申し送り",
-          "reading": "もうしおくり",
-          "romaji": "mōshiokuri",
-          "meaning": "handover notes",
-          "note": "Notes passed to the next person or shift, e.g. for on-call cover over holidays."
+          "word": "目標",
+          "reading": "もくひょう",
+          "romaji": "mokuhyō",
+          "meaning": "goal / target",
+          "note": "Used in planning: 今年の目標 (this year's goals)."
         },
         {
-          "word": "締め切り",
-          "reading": "しめきり",
-          "romaji": "shimekiri",
-          "meaning": "deadline",
-          "note": "締め切りは一月八日です — 'the deadline is January 8'."
+          "word": "改めまして",
+          "reading": "あらためまして",
+          "romaji": "aratamemashite",
+          "meaning": "once again / formally",
+          "note": "Starts a formal greeting, e.g. 改めまして、今年もよろしくお願いいたします。"
         }
       ]
     },
     "sentences": [
       {
-        "japanese": "階段に気をつけてください。",
-        "reading": "かいだんにきをつけてください。",
-        "romaji": "Kaidan ni ki o tsukete kudasai.",
-        "english": "Please be careful on the stairs."
+        "japanese": "公園で犬と散歩します。",
+        "reading": "こうえんでいぬとさんぽします。",
+        "romaji": "Kōen de inu to sanpo shimasu.",
+        "english": "I walk my dog in the park."
       },
       {
-        "japanese": "台所でお皿を洗います。",
-        "reading": "だいどころでおさらをあらいます。",
-        "romaji": "Daidokoro de osara o araimasu.",
-        "english": "I wash the dishes in the kitchen."
+        "japanese": "外は雪が降っています。",
+        "reading": "そとはゆきがふっています。",
+        "romaji": "Soto wa yuki ga futte imasu.",
+        "english": "It is snowing outside."
       },
       {
-        "japanese": "今年一年を振り返りましょう。",
-        "reading": "ことしいちねんをふりかえりましょう。",
-        "romaji": "Kotoshi ichinen o furikaerimashō.",
-        "english": "Let's look back on this past year."
+        "japanese": "元日に初日の出を見ました。",
+        "reading": "がんじつにはつひのでをみました。",
+        "romaji": "Ganjitsu ni hatsuhinode o mimashita.",
+        "english": "I watched the first sunrise on New Year's Day."
       },
       {
-        "japanese": "一月四日から営業開始です。",
-        "reading": "いちがつよっかからえいぎょうかいしです。",
-        "romaji": "Ichigatsu yokka kara eigyō kaishi desu.",
-        "english": "We reopen for business from January 4."
+        "japanese": "四日が仕事始めです。",
+        "reading": "よっかがしごとはじめです。",
+        "romaji": "Yokka ga shigoto hajime desu.",
+        "english": "The 4th is our first workday of the year."
       },
       {
-        "japanese": "良いお年をお迎えください。",
-        "reading": "よいおとしをおむかえください。",
-        "romaji": "Yoi otoshi o omukae kudasai.",
-        "english": "Please have a wonderful New Year."
+        "japanese": "今年の目標は何ですか。",
+        "reading": "ことしのもくひょうはなんですか。",
+        "romaji": "Kotoshi no mokuhyō wa nan desu ka.",
+        "english": "What is your goal for this year?"
       }
     ]
   },
   "korean": {
     "words": [
       {
-        "word": "계단",
-        "romanization": "gyedan",
-        "meaning": "stairs"
+        "word": "공원",
+        "romanization": "gongwon",
+        "meaning": "park"
       },
       {
-        "word": "부엌",
-        "romanization": "bueok",
-        "meaning": "kitchen"
+        "word": "눈",
+        "romanization": "nun",
+        "meaning": "snow (also 'eye')"
       },
       {
-        "word": "칫솔",
-        "romanization": "chitsol",
-        "meaning": "toothbrush"
+        "word": "꽃",
+        "romanization": "kkot",
+        "meaning": "flower"
       },
       {
-        "word": "접시",
-        "romanization": "jeopsi",
-        "meaning": "plate / dish"
+        "word": "강아지",
+        "romanization": "gangaji",
+        "meaning": "puppy / dog"
       },
       {
-        "word": "이불",
-        "romanization": "ibul",
-        "meaning": "blanket / duvet"
+        "word": "고양이",
+        "romanization": "goyangi",
+        "meaning": "cat"
       }
     ],
     "today": {
-      "theme": "New Year's Eve",
+      "theme": "New Year's Day",
       "words": [
         {
-          "word": "보신각",
-          "romanization": "Bosingak",
-          "meaning": "Bosingak bell pavilion (Seoul)",
-          "note": "Crowds gather here on 31 December to hear the midnight bell."
+          "word": "첫날",
+          "romanization": "cheonnal",
+          "meaning": "the first day",
+          "note": "올해 첫날 — 'the first day of this year'."
         },
         {
-          "word": "타종 행사",
-          "romanization": "tajong haengsa",
-          "meaning": "bell-ringing ceremony",
-          "note": "The bell is struck 33 times at midnight to welcome the New Year."
+          "word": "일출",
+          "romanization": "ilchul",
+          "meaning": "sunrise",
+          "note": "A more formal word; many people go out to watch the first sunrise."
         },
         {
-          "word": "새해 복 많이 받으세요",
-          "romanization": "saehae bok mani badeuseyo",
-          "meaning": "Happy New Year (lit. receive lots of luck)",
-          "note": "The standard New Year greeting; fine from today onwards."
+          "word": "정동진",
+          "romanization": "Jeongdongjin",
+          "meaning": "Jeongdongjin (famous sunrise spot)",
+          "note": "An east-coast beach near Gangneung, packed on 1 January."
         },
         {
-          "word": "마지막 날",
-          "romanization": "majimak nal",
-          "meaning": "the last day",
-          "note": "올해 마지막 날 — 'the last day of this year'."
+          "word": "다짐",
+          "romanization": "dajim",
+          "meaning": "resolution / pledge",
+          "note": "새해 다짐 — 'New Year's resolution'."
         },
         {
-          "word": "돌아보다",
-          "romanization": "doraboda",
-          "meaning": "to look back on",
-          "note": "Common in year-end reflections: 한 해를 돌아보다."
+          "word": "나이",
+          "romanization": "nai",
+          "meaning": "age",
+          "note": "Koreans traditionally say everyone gets a year older at New Year."
         }
       ]
     },
     "work": {
       "words": [
         {
-          "word": "그동안 감사했습니다",
-          "romanization": "geudongan gamsahaetseumnida",
-          "meaning": "Thank you for everything so far",
-          "note": "Polite closing for year-end emails or when a project ends."
+          "word": "올해도 잘 부탁드립니다",
+          "romanization": "olhaedo jal butakdeurimnida",
+          "meaning": "I look forward to working with you again this year",
+          "note": "Used in the first emails and meetings of January."
         },
         {
-          "word": "업무 시작",
-          "romanization": "eommu sijak",
-          "meaning": "work resumes",
-          "note": "Used in holiday notices: 1월 4일 업무 시작."
+          "word": "신년사",
+          "romanization": "sinnyeonsa",
+          "meaning": "New Year's address",
+          "note": "The CEO's New Year message to employees."
         },
         {
-          "word": "휴무",
-          "romanization": "humu",
-          "meaning": "closed / day off",
-          "note": "연말 휴무 — 'closed for year-end'; for office or store notices."
+          "word": "목표",
+          "romanization": "mokpyo",
+          "meaning": "goal / target",
+          "note": "올해 목표 — 'this year's goals'."
         },
         {
-          "word": "마감일",
-          "romanization": "magamil",
-          "meaning": "deadline (date)",
-          "note": "마감일은 1월 8일입니다 — 'the deadline is January 8'."
+          "word": "업무 계획",
+          "romanization": "eommu gyehoek",
+          "meaning": "work plan",
+          "note": "Often shared at the start of the year or quarter."
         },
         {
-          "word": "시무식",
-          "romanization": "simusik",
-          "meaning": "New Year work-opening ceremony",
-          "note": "Held on the first workday of January in many Korean companies."
+          "word": "새롭게",
+          "romanization": "saeropge",
+          "meaning": "anew / freshly",
+          "note": "새롭게 시작하겠습니다 — 'we will start afresh'."
         }
       ]
     },
     "sentences": [
       {
-        "korean": "계단 조심하세요.",
-        "romanization": "Gyedan josimhaseyo.",
-        "english": "Please watch the stairs."
+        "korean": "공원에서 강아지와 산책해요.",
+        "romanization": "Gongwoneseo gangajiwa sanchaekaeyo.",
+        "english": "I take a walk with my dog in the park."
       },
       {
-        "korean": "부엌에서 접시를 씻어요.",
-        "romanization": "Bueogeseo jeopsireul ssiseoyo.",
-        "english": "I wash the plates in the kitchen."
+        "korean": "밖에 눈이 와요.",
+        "romanization": "Bakke nuni wayo.",
+        "english": "It is snowing outside."
       },
       {
-        "korean": "올해를 돌아보는 시간을 가져요.",
-        "romanization": "Olhaereul doraboneun siganeul gajyeoyo.",
-        "english": "Let's take time to look back on this year."
+        "korean": "정동진에서 일출을 봤어요.",
+        "romanization": "Jeongdongjineseo ilchureul bwasseoyo.",
+        "english": "I watched the sunrise at Jeongdongjin."
       },
       {
-        "korean": "1월 4일부터 업무를 시작합니다.",
-        "romanization": "Irwol sail buteo eommureul sijakamnida.",
-        "english": "Work resumes from January 4."
+        "korean": "올해 목표가 뭐예요?",
+        "romanization": "Olhae mokpyoga mwoyeyo?",
+        "english": "What is your goal for this year?"
       },
       {
-        "korean": "모두 새해 복 많이 받으세요.",
-        "romanization": "Modu saehae bok mani badeuseyo.",
-        "english": "Happy New Year, everyone."
+        "korean": "업무 계획을 다음 주에 보내 드리겠습니다.",
+        "romanization": "Eommu gyehoegeul daeum jue bonae deurigetseumnida.",
+        "english": "I will send you the work plan next week."
       }
     ]
   },
   "ai_news": [
     {
-      "title": "Oracle reportedly lines up to $15.7 billion from Broadcom to buy OpenAI's custom chips",
-      "source": "CNBC (citing The Information)",
-      "published_date": "December 30, 2026",
-      "summary": "Oracle has reportedly arranged to borrow up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeño inference chips, with funds available through 2029 at a fixed 5.5% rate. The deal could reduce OpenAI's reliance on Nvidia; the companies have not confirmed the details.",
-      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-      "relevance": "Shows how much money is going into AI compute, which will shape the price and availability of the AI features built into tools like Salesforce and Braze."
+      "title": "A wave of US state AI laws takes effect on January 1",
+      "source": "UNILAD Tech",
+      "published_date": "December 31, 2026",
+      "summary": "Hundreds of new US state laws take effect on January 1, including several AI laws covering automated decision-making, workplace AI and chatbots, in states such as Colorado, California and Illinois. Trackers disagree on exactly how many AI laws start today, and some, like Colorado's, still face legal challenges.",
+      "url": "https://www.uniladtech.com/news/new-laws-take-effect-us-ai-technology-148668-20261231",
+      "relevance": "US rules on automated decisions and chatbots are becoming a template for global vendors, so expect Salesforce and Braze to add more AI disclosure and consent settings."
     },
     {
-      "title": "Meta's AI chief apologises for a slur in leaked audio but stands by his AI predictions",
-      "source": "CNN",
-      "published_date": "December 30, 2026",
-      "summary": "Follow-up to yesterday's story: Alexandr Wang apologised for using a slur to describe 'stupid' humans in a private recording published by The New York Times. He said his words were taken out of context but did not withdraw his view that AI will replace many workers.",
-      "url": "https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk",
-      "relevance": "A reminder that how leaders talk about AI and jobs affects staff trust, worth keeping in mind when introducing AI tools to store and CRM teams."
-    },
-    {
-      "title": "Microsoft AI chief Suleyman warns a disaster could force a global AI pause in 2027",
-      "source": "Benzinga",
+      "title": "OpenAI reportedly weighs 'full vertical integration', possibly including its own chip factory",
+      "source": "Yahoo Finance (citing Semafor)",
       "published_date": "December 2026",
-      "summary": "Mustafa Suleyman predicted that AI-driven cyberattacks and rogue agents will cause disasters in 2027 that push world leaders to pause AI. He said self-improving AI needs regulation and a coordinated slowdown now; these are his predictions, not Microsoft policy.",
-      "url": "https://www.benzinga.com/markets/tech/26/12/64497203/microsoft-ai-ceo-predicts-disaster-will-force-world-leaders-to-pause-ai",
-      "relevance": "Supports building approval steps and kill switches into any AI agents you connect to customer data in 2027."
+      "summary": "Semafor reports that OpenAI is considering more control over its hardware supply chain, possibly including its own chip fabrication plant, with its Jalapeño chip set for an Ohio facility planned for 2028. Hardware VP Richard Ho reportedly did not rule out building a fab; OpenAI has not announced any such plan.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/openai-reportedly-weighs-full-vertical-230928350.html",
+      "relevance": "Big AI providers controlling more of their own hardware could affect future AI pricing and capacity for the SaaS tools you buy."
+    },
+    {
+      "title": "Meta shares fall for a third day after AI chief's leaked remarks",
+      "source": "The Outpost",
+      "published_date": "December 2026",
+      "summary": "Follow-up with new information: Meta's stock fell for a third straight day after leaked audio of chief AI officer Alexandr Wang and his apology. The controversy adds scrutiny ahead of Mark Zuckerberg's February 9 congressional hearing.",
+      "url": "https://theoutpost.ai/news-story/meta-stock-falls-for-a-third-straight-day-after-ai-chief-s-leaked-remarks-38920",
+      "relevance": "Shows how quickly AI leadership controversies hit company value, a useful point when advising on public messaging about AI at your brand."
     }
   ],
   "sfdc_news": [
     {
-      "title": "Braze files fresh reminder urging shareholders to approve the Salesforce merger",
-      "source": "Kalkine Media",
-      "published_date": "December 30, 2026",
-      "summary": "Braze filed additional proxy materials (DEFA14A) on December 30 urging stockholders to vote for its proposed merger with Salesforce, saying the special meeting is fast approaching. Law firms have announced investigations into whether the $47.50-per-share cash offer is fair.",
-      "url": "https://kalkine.com/news/announcements/braze-stockholders-urged-to-vote-on-salesforce-merger",
-      "relevance": "The vote is a key step before Braze becomes part of Salesforce, so start noting which Braze contracts, APIs and roadmap items you need to confirm after the deal."
+      "title": "Spring '27 for Service Cloud: milestone alerts in chat, 'Service Replies' and a Service Catalog retirement",
+      "source": "Salesforce Ben",
+      "published_date": "December 2026",
+      "summary": "Salesforce Ben's review of the Spring '27 preview notes highlights a beta card that warns reps in chat when a case milestone nears its deadline, better meaning-based Knowledge matching, and Einstein Reply Recommendations renamed Service Replies. Service Catalog will retire in Spring '28, with Unified Catalog as the replacement.",
+      "url": "https://www.salesforceben.com/top-salesforce-spring-27-features-for-service-cloud/",
+      "relevance": "If your customer service team uses Service Catalog or reply recommendations, add them to your Spring '27 sandbox test plan (preview from January 8)."
     },
     {
-      "title": "Braze director completes about $14.2M share sale",
-      "source": "Investing.com",
-      "published_date": "December 30, 2026",
-      "summary": "Follow-up to the planned-sale filing in the December 29 edition: director Neeraj Agrawal sold a combined 304,120 Braze shares from a family trust on December 28 and 29 at around $46.70 each. The price sits just below Salesforce's $47.50 offer.",
-      "url": "https://investing.com/news/insider-trading-news/braze-director-neeraj-agrawal-sells-142m-in-company-stock-93CH-5108093",
-      "relevance": "Insiders selling close to the offer price suggests the market expects the Salesforce deal to close, so plan for it."
+      "title": "Spring '27 for Sales Cloud: prospect approval step, custom deal insights and Pipeline Inspection updates",
+      "source": "Salesforce Ben",
+      "published_date": "December 2026",
+      "summary": "Spring '27 adds a review step so users can approve new prospects before the Prospecting Agent creates records, plus custom deal insights and more Pipeline Inspection improvements. Admins can also test autopilot field updates on a real record before they go live.",
+      "url": "https://www.salesforceben.com/top-salesforce-spring-27-features-for-sales/",
+      "relevance": "The new approval and test-before-live steps are useful guardrails if you plan to let Agentforce update CRM records automatically."
     },
     {
-      "title": "Salesforce shares edge up but are still down about 21% over the past month",
-      "source": "JKN News",
-      "published_date": "December 30, 2026",
-      "summary": "Salesforce stock closed at $158.01 on December 30, up 1.1%, amid continued volatility in software stocks. The shares are still down about 21% over the past month as investors worry about AI's impact on software makers.",
-      "url": "https://news.jkn.co.kr/editions/english/post/1213345",
-      "relevance": "Pressure on Salesforce's share price can lead to pricing and packaging changes, so watch for this at your next CRM renewal."
+      "title": "Salesforce down 40% this year, but Agentforce and Data 360 revenue is up 210%",
+      "source": "24/7 Wall St.",
+      "published_date": "December 28, 2026",
+      "summary": "Salesforce shares are down about 40% year to date after a weak fourth-quarter revenue forecast of 8–10% growth. Annual recurring revenue from Agentforce plus Data 360 reached about $3.9 billion, up 210%, and several analysts see big upside.",
+      "url": "https://247wallst.com/investing/2026/12/28/salesforce-suffers-40-year-to-date-downturn-multiple-analysts-express-conviction-that-90-gains-emerge-from-here/",
+      "relevance": "Salesforce is betting its growth on Agentforce and Data 360, so expect strong sales pushes for both at your next renewal."
     }
   ],
   "claude_news": [
     {
-      "title": "Anthropic reportedly blocked hacking attempts similar to the Google breach",
-      "source": "Investing.com",
-      "published_date": "December 30, 2026",
-      "summary": "Anthropic reportedly detected and blocked attempted intrusions into its systems similar to the one Google disclosed this week, and found no evidence that anything was stolen. Anthropic's own statement on this had not been published at the time of the report, so treat the details as reported, not confirmed.",
-      "url": "https://www.investing.com/news/stock-market-news/anthropic-foiled-hack-attempts-similar-to-google-breach--report-5107716",
-      "relevance": "Attackers are targeting AI vendors directly, so make sure your vendor-risk reviews cover how AI providers protect your data."
+      "title": "Amodei confirms Anthropic blocked an attempted cyberattack after the Google breach",
+      "source": "Euronews",
+      "published_date": "December 31, 2026",
+      "summary": "Update to yesterday's reported story: CEO Dario Amodei confirmed that Anthropic blocked an attempted cyberattack, a day after Google disclosed the theft of Gemini model code. He urged the AI industry to invest more in cybersecurity.",
+      "url": "https://www.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft",
+      "relevance": "Confirms AI vendors are active targets, so make sure vendor security reviews cover the AI providers behind your CRM and marketing tools."
     },
     {
-      "title": "Claude Desktop privacy backlash tests Anthropic's safety pitch",
-      "source": "CNBC",
-      "published_date": "December 30, 2026",
-      "summary": "Follow-up to this week's coverage: CNBC notes this is the second time in six months that Anthropic has removed data-collection code after outside researchers found it. Critics say it undercuts the company's image as the safety-focused AI lab, and Anthropic has promised more transparency about future tests.",
-      "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-      "relevance": "Useful background if your company is deciding which desktop AI apps staff may install on work laptops."
+      "title": "Anthropic shares fall about 4% amid lawsuit worries and an upcoming share unlock",
+      "source": "Invezz",
+      "published_date": "December 31, 2026",
+      "summary": "Anthropic stock fell as much as 5% on Thursday morning, weighed down by talk of legal action over the Claude Desktop device-scanning test, an upcoming insider share unlock and a weak market. Reports of a class-action lawsuit over the scanner are unconfirmed; earlier coverage said only that one was possible.",
+      "url": "https://invezz.com/news/2026/12/31/why-anthropic-shares-are-tumbling-on-thursday/",
+      "relevance": "Ongoing privacy fallout is worth noting in your AI vendor risk register if staff use Claude Desktop."
     },
     {
-      "title": "Anthropic shares up 66% in a month as Rosenblatt raises its price target",
+      "title": "Amazon's Anthropic stake is now valued at about $297 billion",
       "source": "24/7 Wall St.",
-      "published_date": "December 30, 2026",
-      "summary": "Anthropic stock has risen about 66% over the past month, and Rosenblatt has raised its price target. The article also quotes Elon Musk commenting on his past dispute with Anthropic over access to Claude.",
-      "url": "https://247wallst.com/investing/2026/12/30/to-be-clear-they-did-not-cut-us-off-i-cut-them-off-says-elon-musk-anthropic-is-up-66-in-a-month-as-rosenblatt-lifts-its-target/",
-      "relevance": "Strong investor backing suggests Anthropic will keep investing in enterprise features, which matters if you use Claude for work."
+      "published_date": "December 31, 2026",
+      "summary": "24/7 Wall St. estimates that Amazon's stake in Anthropic is worth about $297 billion after Anthropic's share-price rally since its November IPO. Amazon is also Anthropic's main cloud partner through AWS and Bedrock.",
+      "url": "https://247wallst.com/investing/2026/12/31/amazon-is-sitting-on-a-297-billion-anthropic-jackpot/",
+      "relevance": "Close AWS ties mean Claude is likely to stay well supported on Bedrock, an option if your integration stack runs on AWS."
     },
     {
-      "title": "Claude desktop update bundles Claude Code 2.1.358 with SSH, memory and admin-control improvements",
-      "source": "Releasebot (release tracker)",
-      "published_date": "December 30, 2026",
-      "summary": "A Claude desktop update bundles Claude Code 2.1.358, with more reliable SSH sessions, browser and task fixes, expanded memory and media support, and new admin controls. The date and details come from a third-party release tracker.",
-      "url": "https://releasebot.io/updates/anthropic/claude",
-      "relevance": "New admin controls help IT manage how Claude Code is used if developers or analysts on your team adopt it."
+      "title": "Reminder: Claude's double-usage holiday promotion ends January 3",
+      "source": "iTechify",
+      "published_date": "December 22, 2026",
+      "summary": "Anthropic is counting usage at half the normal rate for Pro, Max, Ultra, Team and seat-based Enterprise plans from December 21 until January 3 at 4pm PT. Free plans and pay-per-token API usage are not included.",
+      "url": "https://itechify.com/2026/12/22/claude-usage-reset-december-24/",
+      "relevance": "Teams relying on the higher limits over the holidays may hit usage caps from January 4, so plan heavy Claude work accordingly."
     }
   ]
 }

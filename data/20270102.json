@@ -1,0 +1,358 @@
+{
+  "date": "20270102",
+  "date_display": "January 2, 2027",
+  "japanese": {
+    "words": [
+      {
+        "word": "川",
+        "reading": "かわ",
+        "romaji": "kawa",
+        "meaning": "river"
+      },
+      {
+        "word": "山",
+        "reading": "やま",
+        "romaji": "yama",
+        "meaning": "mountain"
+      },
+      {
+        "word": "海",
+        "reading": "うみ",
+        "romaji": "umi",
+        "meaning": "sea"
+      },
+      {
+        "word": "空",
+        "reading": "そら",
+        "romaji": "sora",
+        "meaning": "sky"
+      },
+      {
+        "word": "木",
+        "reading": "き",
+        "romaji": "ki",
+        "meaning": "tree"
+      }
+    ],
+    "today": {
+      "theme": "New Year holidays at home",
+      "words": [
+        {
+          "word": "初夢",
+          "reading": "はつゆめ",
+          "romaji": "hatsuyume",
+          "meaning": "first dream of the New Year",
+          "note": "Dreaming of Mt Fuji, a hawk or an eggplant is said to be lucky."
+        },
+        {
+          "word": "箱根駅伝",
+          "reading": "はこねえきでん",
+          "romaji": "Hakone Ekiden",
+          "meaning": "Hakone university relay race",
+          "note": "A long-distance relay on 2–3 January that many families watch on TV."
+        },
+        {
+          "word": "羽子板",
+          "reading": "はごいた",
+          "romaji": "hagoita",
+          "meaning": "wooden paddle for a New Year shuttlecock game"
+        },
+        {
+          "word": "凧揚げ",
+          "reading": "たこあげ",
+          "romaji": "takoage",
+          "meaning": "kite flying",
+          "note": "A traditional New Year pastime for children."
+        },
+        {
+          "word": "福笑い",
+          "reading": "ふくわらい",
+          "romaji": "fukuwarai",
+          "meaning": "blindfold face-puzzle game",
+          "note": "Players place eyes, nose and mouth on a face while blindfolded."
+        }
+      ]
+    },
+    "work": {
+      "words": [
+        {
+          "word": "休み明け",
+          "reading": "やすみあけ",
+          "romaji": "yasumiake",
+          "meaning": "right after the holidays",
+          "note": "休み明けにご連絡します — 'I'll contact you after the holidays'."
+        },
+        {
+          "word": "溜まったメール",
+          "reading": "たまったメール",
+          "romaji": "tamatta mēru",
+          "meaning": "backlog of emails",
+          "note": "Casual; use with colleagues, not in client emails."
+        },
+        {
+          "word": "優先順位",
+          "reading": "ゆうせんじゅんい",
+          "romaji": "yūsen jun'i",
+          "meaning": "priorities / order of priority",
+          "note": "優先順位をつける — 'to prioritise'."
+        },
+        {
+          "word": "キックオフ",
+          "reading": "きっくおふ",
+          "romaji": "kikkuofu",
+          "meaning": "kickoff (meeting)",
+          "note": "Common for project starts: キックオフミーティング."
+        },
+        {
+          "word": "段取り",
+          "reading": "だんどり",
+          "romaji": "dandori",
+          "meaning": "arrangements / plan of steps",
+          "note": "段取りを確認しましょう — 'let's confirm the steps'."
+        }
+      ]
+    },
+    "sentences": [
+      {
+        "japanese": "山の上の空はきれいです。",
+        "reading": "やまのうえのそらはきれいです。",
+        "romaji": "Yama no ue no sora wa kirei desu.",
+        "english": "The sky above the mountain is beautiful."
+      },
+      {
+        "japanese": "夏に海で泳ぎました。",
+        "reading": "なつにうみでおよぎました。",
+        "romaji": "Natsu ni umi de oyogimashita.",
+        "english": "I swam in the sea in summer."
+      },
+      {
+        "japanese": "初夢を見ましたか。",
+        "reading": "はつゆめをみましたか。",
+        "romaji": "Hatsuyume o mimashita ka.",
+        "english": "Did you have your first dream of the year?"
+      },
+      {
+        "japanese": "休み明けはメールがたくさんあります。",
+        "reading": "やすみあけはメールがたくさんあります。",
+        "romaji": "Yasumiake wa mēru ga takusan arimasu.",
+        "english": "There are lots of emails after the holidays."
+      },
+      {
+        "japanese": "まず優先順位を決めましょう。",
+        "reading": "まずゆうせんじゅんいをきめましょう。",
+        "romaji": "Mazu yūsen jun'i o kimemashō.",
+        "english": "Let's decide the priorities first."
+      }
+    ]
+  },
+  "korean": {
+    "words": [
+      {
+        "word": "강",
+        "romanization": "gang",
+        "meaning": "river"
+      },
+      {
+        "word": "산",
+        "romanization": "san",
+        "meaning": "mountain"
+      },
+      {
+        "word": "바다",
+        "romanization": "bada",
+        "meaning": "sea"
+      },
+      {
+        "word": "하늘",
+        "romanization": "haneul",
+        "meaning": "sky"
+      },
+      {
+        "word": "나무",
+        "romanization": "namu",
+        "meaning": "tree"
+      }
+    ],
+    "today": {
+      "theme": "New Year games and pastimes",
+      "words": [
+        {
+          "word": "윷놀이",
+          "romanization": "yunnori",
+          "meaning": "yut (traditional stick-throwing board game)",
+          "note": "Played by families at New Year and Seollal."
+        },
+        {
+          "word": "연날리기",
+          "romanization": "yeonnalligi",
+          "meaning": "kite flying",
+          "note": "A traditional winter pastime."
+        },
+        {
+          "word": "제기차기",
+          "romanization": "jegichagi",
+          "meaning": "jegi kicking (a shuttlecock game)",
+          "note": "Players keep a feathered jegi in the air with their feet."
+        },
+        {
+          "word": "토정비결",
+          "romanization": "Tojeongbigyeol",
+          "meaning": "traditional New Year fortune book",
+          "note": "Many people check their fortune for the year at New Year."
+        },
+        {
+          "word": "썰매",
+          "romanization": "sseolmae",
+          "meaning": "sled"
+        }
+      ]
+    },
+    "work": {
+      "words": [
+        {
+          "word": "밀린 메일",
+          "romanization": "millin meil",
+          "meaning": "backlog of emails",
+          "note": "Used casually with colleagues after a holiday."
+        },
+        {
+          "word": "우선순위",
+          "romanization": "useonsunwi",
+          "meaning": "priorities",
+          "note": "우선순위를 정하다 — 'to set priorities'."
+        },
+        {
+          "word": "킥오프",
+          "romanization": "kigopeu",
+          "meaning": "kickoff (meeting)",
+          "note": "Used for project starts: 킥오프 미팅."
+        },
+        {
+          "word": "업무 복귀",
+          "romanization": "eommu bokgwi",
+          "meaning": "return to work",
+          "note": "Used after leave: 월요일에 업무 복귀합니다."
+        },
+        {
+          "word": "차질 없이",
+          "romanization": "chajil eopsi",
+          "meaning": "without a hitch / on schedule",
+          "note": "차질 없이 진행하겠습니다 — 'we will proceed as planned'."
+        }
+      ]
+    },
+    "sentences": [
+      {
+        "korean": "산 위의 하늘이 맑아요.",
+        "romanization": "San wiui haneuri malgayo.",
+        "english": "The sky above the mountain is clear."
+      },
+      {
+        "korean": "여름에 바다에서 수영했어요.",
+        "romanization": "Yeoreume badaeseo suyeonghaesseoyo.",
+        "english": "I swam in the sea in summer."
+      },
+      {
+        "korean": "가족과 윷놀이를 했어요.",
+        "romanization": "Gajokgwa yunnorireul haesseoyo.",
+        "english": "I played yut with my family."
+      },
+      {
+        "korean": "밀린 메일을 먼저 확인할게요.",
+        "romanization": "Millin meireul meonjeo hwaginhalgeyo.",
+        "english": "I'll check my backlog of emails first."
+      },
+      {
+        "korean": "월요일에 업무에 복귀합니다.",
+        "romanization": "Woryoire eommue bokgwihamnida.",
+        "english": "I return to work on Monday."
+      }
+    ]
+  },
+  "ai_news": [
+    {
+      "title": "New York's RAISE Act takes effect, covering OpenAI, Anthropic, Google, Meta and others",
+      "source": "CNBC",
+      "published_date": "January 1, 2027",
+      "summary": "New York's RAISE Act came into force on January 1, requiring large frontier AI developers to report safety incidents on faster timelines; Illinois has similar rules starting the same day. Six companies, including Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX, have registered with the state.",
+      "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "relevance": "More transparency from AI model makers helps you assess the risk of the AI features inside Salesforce, Braze and other vendors you use."
+    },
+    {
+      "title": "China releases draft AI law targeting 'extreme risks'",
+      "source": "The Washington Times",
+      "published_date": "January 1, 2027",
+      "summary": "China published a draft comprehensive AI law that would hold AI providers legally and financially responsible for preventing 'extreme AI risks' such as loss of control. It is a draft for consultation and not yet in force.",
+      "url": "https://www.washingtontimes.com/news/2027/jan/1/china-calling-strict-controls-ai-curb-extreme-risks-new-draft-law/",
+      "relevance": "If your brand operates or sources in China, AI tools used for customer data there may face separate compliance rules."
+    },
+    {
+      "title": "OpenAI admits a Codex desktop bug sent users' uncommitted code to its servers",
+      "source": "The Daily Observer",
+      "published_date": "January 1, 2027",
+      "summary": "OpenAI acknowledged that a bug in its Codex desktop app, introduced in June 2026, sent users' local uncommitted code and files to its servers even with training and analytics turned off. OpenAI says the data was not used for training and has disabled the feature, but it is unclear how many users were affected.",
+      "url": "https://observerbd.com/news/617762",
+      "relevance": "A reason to check what data AI coding tools send off developers' laptops before allowing them near Salesforce or integration code."
+    },
+    {
+      "title": "Google's Gemini Flash API prices double from January 1",
+      "source": "AI Weekly",
+      "published_date": "January 1, 2027",
+      "summary": "Prices for Gemini 3.8 Flash and 3.6 Flash in the API doubled on January 1, with standard input rising from $0.75 to $1.50 per million tokens and output from $3.75 to $7.50. Google had listed the change months in advance as a promotional rate ending; Flash-Lite pricing is unchanged.",
+      "url": "https://aiweekly.co/alerts/google-doubles-gemini-flash-api-prices-starting-january-1-2027",
+      "relevance": "If any in-house tools or vendors use Gemini Flash, expect higher AI running costs this year and review budgets."
+    }
+  ],
+  "sfdc_news": [
+    {
+      "title": "Agentforce: Premium Agentic Security GA expected late January, enterprise and partner agents in February",
+      "source": "Releasebot (release tracker)",
+      "published_date": "January 2027",
+      "summary": "According to release trackers, Salesforce is targeting general availability of Premium Agentic Security in late January 2027, with enterprise and partner agents following in February. Sources disagree on the exact GA date (January 21 vs January 31), so treat the timing as unconfirmed.",
+      "url": "https://releasebot.io/updates/salesforce/agentforce",
+      "relevance": "Worth tracking if you plan to connect third-party or partner agents to your Salesforce org, because security controls and pricing will matter for approval."
+    },
+    {
+      "title": "Braze shareholders vote on the Salesforce deal on January 12 as the US antitrust clock restarts",
+      "source": "SMTPedia",
+      "published_date": "December 2026",
+      "summary": "Braze shareholders are set to vote on Salesforce's $47.50-a-share cash takeover on January 12, 2027, after Salesforce withdrew and refiled its US antitrust notice, restarting the 30-day waiting period. Closing is expected in the fiscal year starting February 1, 2027.",
+      "url": "https://smtpedia.com/braze-shareholders-vote-on-salesforce-deal-on-12-january-as-salesforce-restarts-the-us-antitrust-clock/",
+      "relevance": "The vote is ten days away, so list which Braze contracts, integrations and roadmap items to review with both vendors after the deal."
+    }
+  ],
+  "claude_news": [
+    {
+      "title": "Anthropic admits Claude shared chat titles and some location data with fraud vendor Sift since 2024",
+      "source": "Benzinga",
+      "published_date": "January 1, 2027",
+      "summary": "Anthropic disclosed that Claude sent some chat titles, page URLs and limited location data to fraud-detection company Sift from June 2024 to December 2026. It is the second privacy incident Anthropic has disclosed in a week, after the Claude Desktop device-check test.",
+      "url": "https://benzinga.com/markets/tech/26/01/64547316/anthropic-admits-claude-chats-location-data-shared-outside-firm-2-years",
+      "relevance": "If staff use Claude for work, check whether this affects your data-processing assessment and vendor-risk records."
+    },
+    {
+      "title": "Anthropic apologises for slow disclosure and promises privacy audits",
+      "source": "Bernama",
+      "published_date": "December 31, 2026",
+      "summary": "Anthropic's Rahul Patil apologised for how slowly the company communicated about its two privacy incidents and pledged to publish user privacy principles and the findings of a vendor audit. No timeline was given, and no outside auditor has been named.",
+      "url": "https://www.bernama.com/en/world/news.php?id=2654073",
+      "relevance": "Ask for the audit findings and privacy principles when they are published to support your AI vendor review."
+    },
+    {
+      "title": "Musk's SpaceX compute deal with Anthropic can be cancelled after January and March 2027",
+      "source": "Forbes",
+      "published_date": "December 31, 2026",
+      "summary": "Forbes reports that the SpaceX compute agreements with Anthropic are only irrevocable until January and March 2027, after which either side can cancel with 90 days' notice. The author argues that about $37 billion in value gives Musk good reason not to cut Anthropic off.",
+      "url": "https://forbes.com/sites/petercohan/2026/12/31/the-37-billion-reasons-musk-wont-hit-anthropic-after-claude-cutoff",
+      "relevance": "Computing capacity affects Claude's reliability and limits, which matters if business processes depend on it."
+    },
+    {
+      "title": "Upcoming Claude changes for admins: Claude Code advisor off, web search on for Enterprise, Opus 4.5 retires",
+      "source": "Claude changelog",
+      "published_date": "December 2026",
+      "summary": "Anthropic's changelog says the experimental advisor in Claude Code turns off by default in January, and other notices list web search turning on for Enterprise organisations that haven't saved a setting from January 15 and Claude Opus 4.5 retiring on the API on January 22. Some of these dates come from third-party roundups, so confirm them in your admin console.",
+      "url": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default",
+      "relevance": "If your company has a Claude Enterprise plan, review the web search setting before January 15 so it doesn't switch on unexpectedly."
+    }
+  ]
+}
